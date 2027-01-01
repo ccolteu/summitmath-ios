@@ -110,6 +110,7 @@ struct TestScreen: View {
         let minutes = model.weeklyTest?.minutes ?? model.course?.testInfo?.minutes ?? 45
         let questionCount = model.weeklyTest?.questions.count ?? model.course?.testInfo?.questions ?? 34
         VStack(spacing: 0) {
+            ScreenBar(title: "Timed test")
             ScrollView {
                 VStack(alignment: .leading, spacing: 12) {
                     ChallengeBanner()
@@ -119,7 +120,7 @@ struct TestScreen: View {
                         return "Week \(pair.0), \(pair.1)"
                     }()
                     SummitCard {
-                        Text("Timed test - \(weekLabel)").font(.system(size: 20, weight: .semibold)).foregroundColor(Palette.ink)
+                        Text(weekLabel).font(.system(size: 20, weight: .semibold)).foregroundColor(Palette.ink)
                         Text(weeklyTestCountdownLine()).foregroundColor(Palette.muted).padding(.top, 8)
                         Text("\(questionCount) questions · \(minutes) minutes · 4 choices each").foregroundColor(Palette.muted).padding(.top, 8)
                         Text("Work at a steady pace. There is no penalty for guessing, so answer every question.").padding(.top, 8)

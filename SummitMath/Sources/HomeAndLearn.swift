@@ -134,7 +134,7 @@ struct HomeScreen: View {
         return SummitCard(onClick: onOpenTest) {
             SectionLabel(text: "New test every week")
             ChallengeBanner()
-            Text("Timed test - \(weekLabel)").font(.system(size: 20, weight: .semibold)).foregroundColor(Palette.ink).padding(.top, 12)
+            Text(weekLabel).font(.system(size: 20, weight: .semibold)).foregroundColor(Palette.ink).padding(.top, 12)
             Text(weeklyTestCountdownLine()).foregroundColor(Palette.muted).padding(.top, 6)
             if let lastTest {
                 Text("Last score: \(lastTest.score)/\(lastTest.total)").foregroundColor(Palette.muted).padding(.top, 6)
