@@ -225,6 +225,7 @@ struct LearnScreen: View {
                                     progress: unitProgress,
                                     done: done,
                                     last: index == loaded.units.count - 1,
+                                    grades: unitGrades(unitLessons),
                                     onClick: { onOpenUnit(unit.id) }
                                 )
                             }
@@ -246,6 +247,9 @@ struct LearnScreen: View {
                 VStack(alignment: .leading, spacing: 2) {
                     Text(lesson.title).font(.system(size: 16, weight: .semibold)).foregroundColor(Palette.ink)
                     Text(done ? "Completed" : "Learn, examples, practice").foregroundColor(Palette.muted)
+                    if !lesson.grades.isEmpty {
+                        GradeChip(grades: lesson.grades).padding(.top, 6)
+                    }
                 }
             }
         }
@@ -277,6 +281,7 @@ struct UnitScreen: View {
                                 progress: lessonCompletion(model.progress.lessons[lesson.id]),
                                 done: done,
                                 last: index == lessons.count - 1,
+                                grades: lesson.grades,
                                 onClick: { onOpenLesson(lesson.id) }
                             )
                         }

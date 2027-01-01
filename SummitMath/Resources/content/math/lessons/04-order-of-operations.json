@@ -3,6 +3,7 @@
   "number": 4,
   "title": "The Order of Operations",
   "unitId": "number-sense",
+  "grades": [6],
   "summary": "An expression with more than one operation is worked in a fixed order: grouping symbols first, then exponents, then multiplication and division from left to right, then addition and subtraction from left to right. Multiplication does not outrank division, and addition does not outrank subtraction. Treating PEMDAS as six separate ranks hides those left-to-right pairs.",
   "estimatedMinutes": 15,
   "objectives": [
@@ -47,6 +48,7 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "What should you do first in $6 + 3 \\times 4$?",
       "choices": [
         { "id": "a", "text": "Add $6 + 3$, because addition is written first." },
@@ -61,6 +63,7 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "Compute $18 - 6 + 2$.",
       "choices": [
         { "id": "a", "text": "$10$" },
@@ -75,6 +78,7 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "Compute $\\frac{24}{4} \\times 3$.",
       "choices": [
         { "id": "a", "text": "$2$" },
@@ -89,6 +93,7 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "What should you do first in $8 + 2 \\times 5$?",
       "choices": [
         { "id": "a", "text": "Add $8 + 2$, because addition is written first." },
@@ -103,6 +108,7 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "Compute $5 + (9 - 3) \\times 2$.",
       "choices": [
         { "id": "a", "text": "$17$" },
@@ -117,6 +123,7 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "A student computes $16 \\div 4 \\times 2$ by doing $4 \\times 2$ first, getting $16 \\div 8 = 2$. What is the correct value, and why?",
       "choices": [
         { "id": "a", "text": "$2$, because multiplication always comes before division." },
@@ -131,6 +138,7 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "Compute $30 - \\frac{18}{3} + 4 \\times 2$.",
       "choices": [
         { "id": "a", "text": "$32$" },
@@ -145,6 +153,7 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "Compute $4 + 6 \\times (3 + 1)$.",
       "choices": [
         { "id": "a", "text": "$40$" },
@@ -159,6 +168,7 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "Compute $40 - \\frac{24}{6} \\times 3 + (8 - 5)$.",
       "choices": [
         { "id": "a", "text": "$31$" },
@@ -173,6 +183,7 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "Which expression has value $10$?",
       "choices": [
         { "id": "a", "text": "$2 + 4 \\times 3 - 4$" },
@@ -187,6 +198,7 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "Compute $18 - \\frac{12}{3} \\times 2 + (7 - 4)$.",
       "choices": [
         { "id": "a", "text": "$13$" },
@@ -201,6 +213,7 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "A student computes $20 - 8 \\div 2$ as $(20 - 8) \\div 2 = 6$. What is the correct value, and why?",
       "choices": [
         { "id": "a", "text": "$6$, because subtraction always comes first." },

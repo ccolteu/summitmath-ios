@@ -3,6 +3,7 @@
   "number": 28,
   "title": "Parallel lines",
   "unitId": "geometry",
+  "grades": [8],
   "summary": "Parallel lines lie in one plane and never meet. When a transversal crosses two parallel lines, corresponding angles, alternate interior angles, and alternate exterior angles are equal, and same-side interior angles are supplementary. The converse lets you prove that lines are parallel from equal angles.",
   "estimatedMinutes": 20,
   "objectives": [
@@ -78,6 +79,7 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [8],
       "prompt": "Parallel lines are lines that do which of the following?",
       "choices": [
         {
@@ -104,6 +106,7 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [8],
       "prompt": "A transversal is which of the following?",
       "choices": [
         {
@@ -130,6 +133,7 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [8],
       "prompt": "When a transversal crosses two parallel lines, corresponding angles are which of the following?",
       "choices": [
         {
@@ -156,6 +160,7 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [8],
       "prompt": "When a transversal crosses two parallel lines, alternate interior angles are which of the following?",
       "choices": [
         {
@@ -182,6 +187,7 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [8],
       "prompt": "Two parallel lines are cut by a transversal. One interior angle measures $73^\\circ$. What is the measure of its alternate interior angle?",
       "choices": [
         {
@@ -208,6 +214,7 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [8],
       "prompt": "Two parallel lines are cut by a transversal. A same-side interior angle measures $118^\\circ$. What is the measure of the other same-side interior angle?",
       "choices": [
         {
@@ -234,6 +241,7 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [8],
       "prompt": "A transversal crosses lines $\\ell$ and $m$. A pair of corresponding angles both measure $64^\\circ$. What can you conclude?",
       "choices": [
         {
@@ -260,6 +268,7 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [8],
       "prompt": "Two parallel lines are cut by a transversal. One angle measures $41^\\circ$. What is the measure of its corresponding angle?",
       "choices": [
         {
@@ -286,6 +295,7 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [8],
       "prompt": "In the numbered parallel-lines diagram, angle $3$ measures $108^\\circ$ and lines $\\ell$ and $m$ are parallel. What is the measure of angle $6$?",
       "choices": [
         {
@@ -327,6 +337,7 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [8],
       "prompt": "A transversal crosses lines $p$ and $q$. Alternate interior angles measure $(2x + 14)^\\circ$ and $(4x - 20)^\\circ$. The lines are parallel. What is the measure of each of those alternate interior angles?",
       "choices": [
         {
@@ -353,6 +364,7 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [8],
       "prompt": "In the numbered parallel-lines diagram, angle $4$ measures $67^\\circ$ and lines $\\ell$ and $m$ are parallel. What is the measure of angle $6$?",
       "choices": [
         {
@@ -394,6 +406,7 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [8],
       "prompt": "A transversal crosses lines $r$ and $s$. Corresponding angles measure $(3x + 5)^\\circ$ and $(5x - 15)^\\circ$. The corresponding angles are equal. What can you conclude, and what is $x$?",
       "choices": [
         {

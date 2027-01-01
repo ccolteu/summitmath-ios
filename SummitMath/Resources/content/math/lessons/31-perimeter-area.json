@@ -3,6 +3,7 @@
   "number": 31,
   "title": "Perimeter and Area",
   "unitId": "geometry",
+  "grades": [6, 7],
   "summary": "Perimeter is the distance around a plane figure, and area is the amount of surface it covers. Height is the perpendicular distance to the base line, not the length of a slanted side. This lesson states the area formulas for a rectangle, parallelogram, triangle, and trapezoid, and shows why those formulas work.",
   "estimatedMinutes": 20,
   "objectives": [
@@ -505,6 +506,7 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6, 7],
       "prompt": "A rectangle is 9 cm long and 4 cm wide. What is its perimeter?",
       "choices": [
         {
@@ -531,6 +533,7 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6, 7],
       "prompt": "A triangle has base 10 in and height 6 in. What is its area?",
       "choices": [
         {
@@ -557,6 +560,7 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6, 7],
       "prompt": "A parallelogram has base 12 ft and perpendicular height 5 ft. The slanted side is 7 ft. What is the area?",
       "choices": [
         {
@@ -583,6 +587,7 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6, 7],
       "prompt": "A square has side $6$ cm. What is its perimeter?",
       "choices": [
         {
@@ -609,6 +614,7 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6, 7],
       "prompt": "A trapezoid has bases 8 m and 14 m and height 6 m. What is its area?",
       "choices": [
         {
@@ -635,6 +641,7 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6, 7],
       "prompt": "A rectangular garden is 15 ft long and 8 ft wide. A bag of seed covers 20 square feet. How many bags are needed to cover the garden?",
       "choices": [
         {
@@ -661,6 +668,7 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6, 7],
       "prompt": "An obtuse triangle has base 9 cm. The height to the line containing that base is 4 cm, and that height falls outside the triangle. A slanted side is 5 cm. What is the area?",
       "choices": [
         {
@@ -687,6 +695,7 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6, 7],
       "prompt": "A triangle has base $14$ m and height $9$ m. What is its area?",
       "choices": [
         {
@@ -713,6 +722,7 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6, 7],
       "prompt": "A parallelogram has area 96 square inches and base 12 inches. What is the perpendicular height?",
       "choices": [
         {
@@ -739,6 +749,7 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [8],
       "prompt": "An isosceles trapezoid has bases 7 cm and 17 cm. Each non-parallel side is 13 cm. What is the area?",
       "choices": [
         {
@@ -765,6 +776,7 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6, 7],
       "prompt": "A triangle has area $40$ square inches and base $10$ inches. What is the height?",
       "choices": [
         {
@@ -791,6 +803,7 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6, 7],
       "prompt": "A right triangle has legs $9$ cm and $12$ cm. What is its area?",
       "choices": [
         {

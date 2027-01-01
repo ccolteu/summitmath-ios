@@ -59,7 +59,23 @@ final class AppModel: ObservableObject {
 
     func timedTestItems() async -> [PracticeItem] {
         if let weekly = await refreshWeeklyTest() {
-            return weekly.practiceItems(courseId: courseId())
+            let lessons = Dictionary(uniqueKeysWithValues: ((try? allLessons()) ?? []).map { ($0.id, $0) })
+            return weekly.practiceItems(courseId: courseId()).map { item in
+                if !item.exercise.grades.isEmpty { return item }
+                let lesson = lessons[item.lessonId]
+                let match = lesson?.exercises.first {
+                    item.exercise.id == $0.id || item.exercise.id == "\(item.lessonId)-\($0.id)"
+                }
+                var exercise = item.exercise
+                exercise.grades = !(match?.grades.isEmpty ?? true) ? (match?.grades ?? []) : (lesson?.grades ?? [])
+                return PracticeItem(
+                    courseId: item.courseId,
+                    lessonId: item.lessonId,
+                    lessonTitle: item.lessonTitle,
+                    unitId: item.unitId,
+                    exercise: exercise
+                )
+            }
         }
         let questionCount = course?.testInfo?.questions ?? 34
         return Array(((try? practiceItems()) ?? []).shuffled().prefix(questionCount))

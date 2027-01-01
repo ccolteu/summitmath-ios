@@ -240,7 +240,10 @@ struct QuestionSession: View {
                         HStack {
                             Text(item.lessonTitle).foregroundColor(Palette.muted)
                             Spacer()
-                            DifficultyChip(difficulty: item.exercise.difficulty)
+                            HStack(spacing: 8) {
+                                GradeChip(grades: item.exercise.grades)
+                                DifficultyChip(difficulty: item.exercise.difficulty)
+                            }
                         }
                         MathText(text: item.exercise.prompt).padding(.top, 6)
                         if let figure = item.exercise.figure {
@@ -269,7 +272,10 @@ struct QuestionSession: View {
                 HStack {
                     Text("Question \(index + 1) of \(items.count)").foregroundColor(Palette.muted)
                     Spacer()
-                    DifficultyChip(difficulty: item.exercise.difficulty)
+                    HStack(spacing: 8) {
+                        GradeChip(grades: item.exercise.grades)
+                        DifficultyChip(difficulty: item.exercise.difficulty)
+                    }
                 }
                 if let setLabel, !setLabel.isEmpty {
                     Text(setLabel).foregroundColor(Palette.navy)

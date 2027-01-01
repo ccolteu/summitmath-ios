@@ -3,6 +3,7 @@
   "number": 34,
   "title": "Congruence, Similarity, and Moving a Figure",
   "unitId": "geometry",
+  "grades": [8],
   "summary": "Congruent figures match exactly after slides, turns, and flips. Similar figures have the same shape, and matching sides share one scale factor. This lesson also covers how lengths, areas, and volumes scale, the rigid motions and dilations, and the tests that prove triangles congruent or similar.",
   "estimatedMinutes": 22,
   "objectives": [
@@ -393,6 +394,7 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [8],
       "prompt": "Two figures are congruent. Which statement must be true?",
       "choices": [
         {
@@ -419,6 +421,7 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [8],
       "prompt": "A figure is translated 4 units right. What is true of the image?",
       "choices": [
         {
@@ -445,6 +448,7 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [8],
       "prompt": "Two similar pentagons have scale factor 3 from the smaller to the larger. A side of the smaller pentagon is 4. What is the matching side of the larger pentagon?",
       "choices": [
         {
@@ -471,6 +475,7 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [8],
       "prompt": "Two figures are similar. Which statement must be true?",
       "choices": [
         {
@@ -497,6 +502,7 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [8],
       "prompt": "Two similar triangles have side ratio 3:4. The smaller has area 18. What is the larger area?",
       "choices": [
         {
@@ -523,6 +529,7 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [8],
       "prompt": "Two triangles have two pairs of equal sides and the included angles equal. Which test proves the triangles congruent?",
       "choices": [
         {
@@ -549,6 +556,7 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [8],
       "prompt": "The point $(3, -2)$ is rotated 90° counterclockwise about the origin. What is the image?",
       "choices": [
         {
@@ -575,6 +583,7 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [8],
       "prompt": "The point $(-4, 1)$ is reflected across the $x$-axis. What is the image?",
       "choices": [
         {
@@ -601,6 +610,7 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [8],
       "prompt": "Two similar solids have corresponding lengths in the ratio 2:5. The smaller solid has volume 16. What is the volume of the larger solid?",
       "choices": [
         {
@@ -627,6 +637,7 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [8],
       "prompt": "Which information is not enough to prove that two triangles are congruent?",
       "choices": [
         {
@@ -653,6 +664,7 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [8],
       "prompt": "Two similar triangles have side ratio $2:5$. The larger has area $75$. What is the smaller area?",
       "choices": [
         {
@@ -679,6 +691,7 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [8],
       "prompt": "Two triangles have two pairs of equal angles. Which test proves the triangles similar?",
       "choices": [
         {

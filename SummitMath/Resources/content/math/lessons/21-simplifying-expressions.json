@@ -3,6 +3,7 @@
   "number": 21,
   "title": "Simplifying expressions",
   "unitId": "algebra",
+  "grades": [6, 7],
   "summary": "An expression is simpler when like terms are combined and parentheses are removed. You will use the distributive property forward to expand and backward to combine like terms, including a minus sign in front of parentheses.",
   "estimatedMinutes": 16,
   "objectives": [
@@ -46,6 +47,7 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6, 7],
       "prompt": "Simplify $4x + 9x$.",
       "choices": [
         { "id": "a", "text": "$13x$" },
@@ -60,6 +62,7 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6, 7],
       "prompt": "Which expression is already simple?",
       "choices": [
         { "id": "a", "text": "$2x + 5x$" },
@@ -74,6 +77,7 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6, 7],
       "prompt": "Use the distributive property to rewrite $5(x + 3)$.",
       "choices": [
         { "id": "a", "text": "$5x + 3$" },
@@ -88,6 +92,7 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6, 7],
       "prompt": "Simplify $7y - 2y$.",
       "choices": [
         { "id": "a", "text": "$5y$" },
@@ -102,6 +107,7 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6, 7],
       "prompt": "Simplify $-(2x - 7)$.",
       "choices": [
         { "id": "a", "text": "$-2x - 7$" },
@@ -116,6 +122,7 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6, 7],
       "prompt": "Simplify $6x + 4 - 2x + 9$.",
       "choices": [
         { "id": "a", "text": "$4x + 13$" },
@@ -130,6 +137,7 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6, 7],
       "prompt": "A rectangle has length $x + 4$ and width $3$. Its perimeter is $2(x + 4) + 2(3)$. Which simplified expression gives the perimeter?",
       "choices": [
         { "id": "a", "text": "$2x + 4$" },
@@ -144,6 +152,7 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6, 7],
       "prompt": "Simplify $3(2x - 4) + 5$.",
       "choices": [
         { "id": "a", "text": "$6x - 7$" },
@@ -158,6 +167,7 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6, 7],
       "prompt": "Simplify $4(3x - 1) - 2(x + 5)$.",
       "choices": [
         { "id": "a", "text": "$10x - 14$" },
@@ -172,6 +182,7 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6, 7],
       "prompt": "A student claims that $2(3x - 5) - (x - 4)$ simplifies to $5x - 14$. Which statement is correct?",
       "choices": [
         { "id": "a", "text": "The student is right, because $2 \\times 3x = 6x$ and $-5 - 4 = -9$, then a sign error is ignored." },
@@ -186,6 +197,7 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6, 7],
       "prompt": "Simplify $5(x - 2) - 3(2x + 1)$.",
       "choices": [
         { "id": "a", "text": "$-x - 13$" },
@@ -200,6 +212,7 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6, 7],
       "prompt": "A student claims that $4(2x - 3) - (x - 5)$ simplifies to $7x - 17$. Which statement is correct?",
       "choices": [
         { "id": "a", "text": "The student is right, because $8x - 12 - x - 5 = 7x - 17$." },

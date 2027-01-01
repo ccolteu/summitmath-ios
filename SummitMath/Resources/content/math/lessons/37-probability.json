@@ -3,6 +3,7 @@
   "number": 37,
   "title": "Probability",
   "unitId": "data-probability",
+  "grades": [7],
   "summary": "Probability measures how likely an event is, as a number from 0 to 1. When outcomes are equally likely, probability is favorable outcomes divided by possible outcomes. This lesson covers complements, independent and dependent events, the multiplication rule, and adding probabilities of events that share no outcome.",
   "estimatedMinutes": 25,
   "objectives": [
@@ -163,6 +164,7 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [7],
       "prompt": "A fair number cube has faces 1 through 6. What is the probability of rolling an odd number?",
       "choices": [
         { "id": "a", "text": "$\\frac{1}{6}$" },
@@ -177,6 +179,7 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [7],
       "prompt": "The probability that it rains tomorrow is $\\frac{2}{7}$. What is the probability that it does not rain tomorrow?",
       "choices": [
         { "id": "a", "text": "$\\frac{2}{7}$" },
@@ -191,6 +194,7 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [7],
       "prompt": "A fair number cube is rolled once. What is the probability of rolling a 1 or a 6?",
       "choices": [
         { "id": "a", "text": "$\\frac{1}{6}$" },
@@ -205,6 +209,7 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [7],
       "prompt": "A fair number cube has faces $1$ through $6$. What is the probability of rolling a number greater than $4$?",
       "choices": [
         { "id": "a", "text": "$\\frac{1}{6}$" },
@@ -219,6 +224,7 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [7],
       "prompt": "A fair coin is flipped and a fair number cube is rolled. The two actions are independent. What is the probability of heads and then a 4?",
       "choices": [
         { "id": "a", "text": "$\\frac{1}{2}$" },
@@ -233,6 +239,7 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [7],
       "prompt": "A bag has 4 red marbles and 6 blue marbles. One marble is drawn and not put back. Then a second marble is drawn. What is the probability that both marbles are blue?",
       "choices": [
         { "id": "a", "text": "$\\frac{9}{25}$" },
@@ -247,6 +254,7 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [7],
       "prompt": "A bag holds 4 green marbles, 3 yellow marbles, and 5 purple marbles. One marble is drawn. Each marble is equally likely. What is the probability that the marble is not purple?",
       "choices": [
         { "id": "a", "text": "$\\frac{5}{12}$" },
@@ -261,6 +269,7 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [7],
       "prompt": "A bag has $3$ red marbles and $7$ blue marbles. One marble is drawn. Each marble is equally likely. What is the probability that the marble is red?",
       "choices": [
         { "id": "a", "text": "$\\frac{3}{7}$" },
@@ -275,6 +284,7 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [7],
       "prompt": "A fair number cube is rolled twice. The rolls are independent. What is the probability of rolling at least one 6?",
       "choices": [
         { "id": "a", "text": "$\\frac{1}{6}$" },
@@ -289,6 +299,7 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [7],
       "prompt": "A bag has 5 red marbles and 3 blue marbles. Two marbles are drawn without replacement. What is the probability that the first is red and the second is blue?",
       "choices": [
         { "id": "a", "text": "$\\frac{15}{64}$" },
@@ -303,6 +314,7 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [7],
       "prompt": "A fair coin is flipped twice. The flips are independent. What is the probability of getting two heads?",
       "choices": [
         { "id": "a", "text": "$\\frac{1}{2}$" },
@@ -317,6 +329,7 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [7],
       "prompt": "A bag has $4$ green marbles and $4$ yellow marbles. Two marbles are drawn without replacement. What is the probability that both marbles are green?",
       "choices": [
         { "id": "a", "text": "$\\frac{1}{4}$" },

@@ -3,6 +3,7 @@
   "number": 22,
   "title": "Equations",
   "unitId": "algebra",
+  "grades": [6, 7, 8],
   "summary": "An equation says that two expressions name the same amount. You will solve equations by using inverse operations and the equality properties, then check each solution in the original equation.",
   "estimatedMinutes": 20,
   "objectives": [
@@ -74,6 +75,7 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "Which operation undoes adding $6$?",
       "choices": [
         { "id": "a", "text": "Adding $6$" },
@@ -88,6 +90,7 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "Solve $x + 9 = 14$.",
       "choices": [
         { "id": "a", "text": "$x = 23$" },
@@ -102,6 +105,7 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "Is $x = 4$ a solution of $3x - 2 = 10$?",
       "choices": [
         { "id": "a", "text": "Yes, because $3 \\times 4 - 2 = 10$." },
@@ -116,6 +120,7 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "Solve $x - 5 = 9$.",
       "choices": [
         { "id": "a", "text": "$x = 4$" },
@@ -130,6 +135,7 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [7],
       "prompt": "Solve $4(x + 1) = 20$.",
       "choices": [
         { "id": "a", "text": "$x = 5$" },
@@ -144,6 +150,7 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [7],
       "prompt": "Solve $\\frac{3}{5}x = 9$.",
       "choices": [
         { "id": "a", "text": "$x = \\frac{27}{5}$" },
@@ -158,6 +165,7 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [7],
       "prompt": "Maya has $18$ dollars. She buys notebooks that cost $3$ dollars each and has $3$ dollars left. If $n$ is the number of notebooks, which equation matches the story, and what is $n$?",
       "choices": [
         { "id": "a", "text": "$3n + 3 = 15$, so $n = 4$" },
@@ -172,6 +180,7 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [7],
       "prompt": "Solve $\\frac{x}{4} - 3 = 5$.",
       "choices": [
         { "id": "a", "text": "$x = 8$" },
@@ -186,6 +195,7 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [8],
       "prompt": "Solve $7x - 4 = 3x + 12$.",
       "choices": [
         { "id": "a", "text": "$x = 2$" },
@@ -200,6 +210,7 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [7],
       "prompt": "Solve $2(x - 3) = 10$.",
       "choices": [
         { "id": "a", "text": "$x = 8$" },
@@ -214,6 +225,7 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [8],
       "prompt": "Solve $5x + 7 = 2x + 19$.",
       "choices": [
         { "id": "a", "text": "$x = 4$" },
@@ -228,6 +240,7 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [7],
       "prompt": "Solve $\\frac{x}{3} + 4 = 10$.",
       "choices": [
         { "id": "a", "text": "$x = 2$" },

@@ -3,6 +3,7 @@
   "number": 23,
   "title": "Inequalities",
   "unitId": "algebra",
+  "grades": [6, 7],
   "summary": "An inequality compares amounts that may be unequal, so it usually has many solutions. You will solve inequalities with the same inverse operations used for equations, reverse the sign when multiplying or dividing by a negative number, and graph the solutions on a number line.",
   "estimatedMinutes": 20,
   "objectives": [
@@ -69,6 +70,7 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "Which sentence matches the inequality $x \\geq 3$?",
       "choices": [
         { "id": "a", "text": "$x$ is less than $3$." },
@@ -83,6 +85,7 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "Which number is a solution of $x < 2$?",
       "choices": [
         { "id": "a", "text": "$2$" },
@@ -97,6 +100,7 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "Solve $x + 4 > 10$.",
       "choices": [
         { "id": "a", "text": "$x > 6$" },
@@ -111,6 +115,7 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "Which number is a solution of $x \\geq 4$?",
       "choices": [
         { "id": "a", "text": "$3$" },
@@ -125,6 +130,7 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [7],
       "prompt": "Solve $-3x \\leq 12$.",
       "choices": [
         { "id": "a", "text": "$x \\leq -4$" },
@@ -139,6 +145,7 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [7],
       "prompt": "The graph of an inequality has an open circle at $5$ and a ray going to the right. Which inequality matches the graph?",
       "figure": {
         "type": "number-line",
@@ -161,6 +168,7 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [7],
       "prompt": "A student needs at least $70$ points to pass. The student already has $46$ points and can earn $4$ points on each remaining quiz. If $q$ is the number of remaining quizzes, which inequality describes passing?",
       "choices": [
         { "id": "a", "text": "$46 + 4q \\geq 70$" },
@@ -175,6 +183,7 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "Solve $x - 6 < 2$.",
       "choices": [
         { "id": "a", "text": "$x < 8$" },
@@ -189,6 +198,7 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [7],
       "prompt": "Solve $5 - 2x < 11$.",
       "choices": [
         { "id": "a", "text": "$x < -3$" },
@@ -203,6 +213,7 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [7],
       "prompt": "Solve $-4x + 1 \\geq 9$, and choose the correct graph description.",
       "figure": {
         "type": "number-line",
@@ -225,6 +236,7 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [7],
       "prompt": "Solve $-2x + 3 > 11$.",
       "choices": [
         { "id": "a", "text": "$x > -4$" },
@@ -239,6 +251,7 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [7],
       "prompt": "A gym charges a $\\$20$ fee plus $\\$5$ for each visit. Luis can spend at most $\\$55$. If $v$ is the number of visits, which inequality describes the visits he can afford, and what is the greatest whole number of visits?",
       "choices": [
         { "id": "a", "text": "$20 + 5v \\leq 55$, so at most $7$ visits" },

@@ -3,6 +3,7 @@
   "number": 17,
   "title": "Percent",
   "unitId": "ratios-percent",
+  "grades": [6, 7],
   "summary": "Percent means per hundred. You will find a percent of a number, and you will use percents for tax, discount, tip, commission, markup, and percent change. Simple interest is $I = P \\times r \\times t$; compound interest is beyond this course.",
   "estimatedMinutes": 30,
   "objectives": [
@@ -174,6 +175,7 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "What is $30\\%$ written as a decimal?",
       "choices": [
         { "id": "a", "text": "$3.0$" },
@@ -188,6 +190,7 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "Find $20\\%$ of $80$.",
       "choices": [
         { "id": "a", "text": "$4$" },
@@ -202,6 +205,7 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [7],
       "prompt": "A $\\$50$ item has $6\\%$ sales tax. What is the tax?",
       "choices": [
         { "id": "a", "text": "$\\$3.00$" },
@@ -216,6 +220,7 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "What is $45\\%$ written as a decimal?",
       "choices": [
         { "id": "a", "text": "$4.5$" },
@@ -230,6 +235,7 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [7],
       "prompt": "A jacket costs $\\$90$. It is on sale at $20\\%$ off. What is the sale price?",
       "choices": [
         { "id": "a", "text": "$\\$18$" },
@@ -244,6 +250,7 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [7],
       "prompt": "A meal costs $\\$25$. The tip is $16\\%$ of the bill. What is the total, including the tip?",
       "choices": [
         { "id": "a", "text": "$\\$4$" },
@@ -258,6 +265,7 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [7],
       "prompt": "A price rises from $50$ to $60$. What is the percent increase?",
       "choices": [
         { "id": "a", "text": "$10\\%$" },
@@ -272,6 +280,7 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [7],
       "prompt": "A shirt costs $\\$40$. It is on sale at $25\\%$ off. What is the sale price?",
       "choices": [
         { "id": "a", "text": "$\\$10$" },
@@ -286,6 +295,7 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [7],
       "prompt": "A $\\$120$ coat is discounted $25\\%$, then $10\\%$ tax is charged on the sale price. What is the total?",
       "choices": [
         { "id": "a", "text": "$\\$90.00$" },
@@ -300,6 +310,7 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [7],
       "prompt": "$\\$500$ is deposited at $4\\%$ simple interest for $2$ years. What is the balance?",
       "choices": [
         { "id": "a", "text": "$\\$20$" },
@@ -314,6 +325,7 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [7],
       "prompt": "A $\\$80$ jacket is discounted $20\\%$, then $5\\%$ tax is charged on the sale price. What is the total?",
       "choices": [
         { "id": "a", "text": "$\\$64.00$" },
@@ -328,6 +340,7 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [7],
       "prompt": "A price rises from $80$ to $100$. What is the percent increase?",
       "choices": [
         { "id": "a", "text": "$20\\%$" },

@@ -3,6 +3,7 @@
   "number": 24,
   "title": "The coordinate plane, slope, and lines",
   "unitId": "algebra",
+  "grades": [6, 8],
   "summary": "The coordinate plane names every point with an ordered pair $(x, y)$. You will find slope from two points, read intercepts, write a line in slope-intercept form $y = mx + b$, and use slope to decide whether lines are parallel or perpendicular.",
   "estimatedMinutes": 24,
   "objectives": [
@@ -133,6 +134,7 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "Which point is $3$ units left of the origin and $4$ units up?",
       "choices": [
         { "id": "a", "text": "$(3, 4)$" },
@@ -147,6 +149,7 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [8],
       "prompt": "What is the slope of a horizontal line?",
       "choices": [
         { "id": "a", "text": "$1$" },
@@ -161,6 +164,7 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [8],
       "prompt": "The line $y = -3x + 5$ crosses the $y$-axis at which point?",
       "choices": [
         { "id": "a", "text": "$(0, 5)$" },
@@ -175,6 +179,7 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "Which point is $2$ units right of the origin and $5$ units down?",
       "choices": [
         { "id": "a", "text": "$(2, 5)$" },
@@ -189,6 +194,7 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [8],
       "prompt": "Find the slope of the line through $(-2, 1)$ and $(4, 7)$.",
       "choices": [
         { "id": "a", "text": "$\\frac{6}{2}$" },
@@ -203,6 +209,7 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [8],
       "prompt": "Which equation describes the line with slope $-4$ and $y$-intercept $2$?",
       "choices": [
         { "id": "a", "text": "$y = 2x - 4$" },
@@ -217,6 +224,7 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [8],
       "prompt": "Line $\\ell$ has slope $\\frac{2}{3}$. Which slope belongs to a line parallel to $\\ell$?",
       "choices": [
         { "id": "a", "text": "$-\\frac{2}{3}$" },
@@ -231,6 +239,7 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [8],
       "prompt": "Find the slope of the line through $(1, 4)$ and $(5, 12)$.",
       "choices": [
         { "id": "a", "text": "$2$" },
@@ -245,6 +254,7 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [8],
       "prompt": "A line passes through $(0, -2)$ and $(3, 4)$. What is its equation?",
       "choices": [
         { "id": "a", "text": "$y = 2x - 2$" },
@@ -259,6 +269,7 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [8],
       "prompt": "Line $p$ has slope $-\\frac{4}{5}$. What slope is perpendicular to line $p$?",
       "choices": [
         { "id": "a", "text": "$-\\frac{4}{5}$" },
@@ -273,6 +284,7 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [8],
       "prompt": "A line has slope $-3$ and passes through $(0, 4)$. What is its equation?",
       "choices": [
         { "id": "a", "text": "$y = -3x + 4$" },
@@ -287,6 +299,7 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [8],
       "prompt": "Line $q$ has slope $\\frac{2}{7}$. What slope is perpendicular to line $q$?",
       "choices": [
         { "id": "a", "text": "$\\frac{2}{7}$" },

@@ -3,6 +3,7 @@
   "number": 2,
   "title": "The Four Operations and Their Names",
   "unitId": "number-sense",
+  "grades": [6],
   "summary": "Addition, subtraction, multiplication, and division each have names for the numbers they use and the results they produce. Multiplication is repeated addition, and division can leave a remainder smaller than the divisor. Division by zero is not allowed, because no number times zero can give a nonzero dividend, and zero divided by zero does not have one answer.",
   "estimatedMinutes": 16,
   "objectives": [
@@ -75,6 +76,7 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "In $9 + 6 = 15$, what is $15$ called?",
       "choices": [
         { "id": "a", "text": "the difference" },
@@ -89,6 +91,7 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "Which addition check shows that $18 - 7 = 11$ is correct?",
       "choices": [
         { "id": "a", "text": "$11 + 7 = 18$" },
@@ -103,6 +106,7 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "In $\\frac{20}{5} = 4$, which number is the divisor?",
       "choices": [
         { "id": "a", "text": "$20$" },
@@ -117,6 +121,7 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "In $7 \\times 8 = 56$, what is $56$ called?",
       "choices": [
         { "id": "a", "text": "the sum" },
@@ -131,6 +136,7 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "A teacher packs $17$ pencils into boxes that hold $5$ pencils each. How many full boxes can be packed, and how many pencils are left over?",
       "choices": [
         { "id": "a", "text": "$3$ full boxes and $2$ pencils left over" },
@@ -145,6 +151,7 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "Compute $28 \\times 15$ by breaking $15$ into $10 + 5$.",
       "choices": [
         { "id": "a", "text": "$280$" },
@@ -159,6 +166,7 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "Why is there no answer to $\\frac{8}{0}$?",
       "choices": [
         { "id": "a", "text": "Because $8 \\times 0 = 0$, so the quotient is $0$." },
@@ -173,6 +181,7 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "Compute $\\frac{405}{15}$.",
       "choices": [
         { "id": "a", "text": "$25$" },
@@ -187,6 +196,7 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "Compute $\\frac{532}{19}$.",
       "choices": [
         { "id": "a", "text": "$27$" },
@@ -201,6 +211,7 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "Which statement about $\\frac{0}{0}$ is correct?",
       "choices": [
         { "id": "a", "text": "$\\frac{0}{0} = 0$, because zero divided by any number is zero." },
@@ -215,6 +226,7 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "Compute $\\frac{728}{26}$.",
       "choices": [
         { "id": "a", "text": "$26$" },
@@ -229,6 +241,7 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "A baker has $50$ muffins and packs $6$ muffins in each box. How many full boxes can be packed, and how many muffins are left over?",
       "choices": [
         { "id": "a", "text": "$8$ full boxes and $2$ muffins left over" },

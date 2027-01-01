@@ -3,6 +3,7 @@
   "number": 3,
   "title": "Properties of Addition and Multiplication",
   "unitId": "number-sense",
+  "grades": [6],
   "summary": "Addition and multiplication can be reordered and regrouped without changing the result. Adding 0 or multiplying by 1 leaves a number unchanged, and any number times 0 is 0. The distributive property says multiplying a sum multiplies each addend, and a rectangle proof shows why that is true.",
   "estimatedMinutes": 18,
   "objectives": [
@@ -77,6 +78,7 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "Which equation shows the commutative property of addition?",
       "choices": [
         { "id": "a", "text": "$8 + 3 = 3 + 8$" },
@@ -91,6 +93,7 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "What is $14 \\times 0$?",
       "choices": [
         { "id": "a", "text": "$14$" },
@@ -105,6 +108,7 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "Which number is the additive identity?",
       "choices": [
         { "id": "a", "text": "$1$" },
@@ -119,6 +123,7 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "Which number is the multiplicative identity?",
       "choices": [
         { "id": "a", "text": "$0$" },
@@ -133,6 +138,7 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "Which equation shows the associative property of multiplication?",
       "choices": [
         { "id": "a", "text": "$5 \\times 9 = 9 \\times 5$" },
@@ -147,6 +153,7 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "Use the distributive property to rewrite $6 \\times (20 + 3)$.",
       "choices": [
         { "id": "a", "text": "$6 \\times 20 + 3$" },
@@ -161,6 +168,7 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "A rectangle has width $4$ and length $9 + 5$. The distributive proof cuts the rectangle into two smaller rectangles. What are the areas of those two smaller rectangles?",
       "choices": [
         { "id": "a", "text": "$4 \\times 9 = 36$ and $4 \\times 5 = 20$" },
@@ -175,6 +183,7 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "Which equation shows the commutative property of multiplication?",
       "choices": [
         { "id": "a", "text": "$4 \\times 7 = 7 \\times 4$" },
@@ -189,6 +198,7 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "Compute $8 \\times 37$ by breaking $37$ apart.",
       "choices": [
         { "id": "a", "text": "$240$" },
@@ -203,6 +213,7 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "Which computation correctly uses $a(b - c) = ab - ac$ for $9 \\times (50 - 2)$?",
       "choices": [
         { "id": "a", "text": "$9 \\times 50 - 2 = 450 - 2 = 448$" },
@@ -217,6 +228,7 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "Compute $7 \\times 48$ by breaking $48$ apart.",
       "choices": [
         { "id": "a", "text": "$336$" },
@@ -231,6 +243,7 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "Which statement correctly uses a property of addition or multiplication?",
       "choices": [
         { "id": "a", "text": "$5 + 8 = 8 + 5$, by the associative property of addition" },

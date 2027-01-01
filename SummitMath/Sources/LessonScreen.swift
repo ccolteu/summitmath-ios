@@ -93,6 +93,9 @@ private struct LearnTab: View {
                     }
                 }
                 MathText(text: lesson.summary)
+                if !lesson.grades.isEmpty {
+                    GradeChip(grades: lesson.grades).padding(.top, 8)
+                }
                 Text("About \(lesson.estimatedMinutes) minutes").foregroundColor(Palette.navy).padding(.top, 8)
                 if !lesson.objectives.isEmpty {
                     SummitCard {
@@ -236,7 +239,10 @@ private struct PracticeTab: View {
                     HStack {
                         Text("Question \(index + 1) of \(exercises.count)").foregroundColor(Palette.muted)
                         Spacer()
-                        DifficultyChip(difficulty: current.difficulty)
+                        HStack(spacing: 8) {
+                            GradeChip(grades: current.grades.isEmpty ? lesson.grades : current.grades)
+                            DifficultyChip(difficulty: current.difficulty)
+                        }
                     }
                     if retryIds != nil {
                         Text("Retry · \(exercises.count) \(exercises.count == 1 ? "question" : "questions")").foregroundColor(Palette.navy)

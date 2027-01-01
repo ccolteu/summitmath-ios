@@ -3,6 +3,7 @@
   "number": 32,
   "title": "Circles",
   "unitId": "geometry",
+  "grades": [7],
   "summary": "A circle is the set of all points in a plane at a fixed distance from a center. The number $\\pi$ is the circumference divided by the diameter, and it is the same for every circle. This lesson covers radius, diameter, circumference, area, sectors, and arcs, with the reason for the area formula.",
   "estimatedMinutes": 20,
   "objectives": [
@@ -230,6 +231,7 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [7],
       "prompt": "A circle has radius 7. What is the diameter?",
       "choices": [
         {
@@ -256,6 +258,7 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [7],
       "prompt": "A circle has diameter 10. What is the circumference?",
       "choices": [
         {
@@ -282,6 +285,7 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [7],
       "prompt": "A circle has radius 4. What is the area?",
       "choices": [
         {
@@ -308,6 +312,7 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [7],
       "prompt": "A circle has diameter $18$. What is the radius?",
       "choices": [
         {
@@ -334,6 +339,7 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [7],
       "prompt": "A circle has radius 6. What is the area of a $90^\\circ$ sector?",
       "choices": [
         {
@@ -360,6 +366,7 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [7],
       "prompt": "A circular track has radius 21 meters. A runner completes $\\frac{1}{3}$ of one lap. How far does the runner go? Leave the answer in terms of $\\pi$.",
       "choices": [
         {
@@ -386,6 +393,7 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [7],
       "prompt": "A circle has radius 9. What is the length of a $40^\\circ$ arc?",
       "choices": [
         {
@@ -412,6 +420,7 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [7],
       "prompt": "A circle has radius $5$. What is the area of a $180^\\circ$ sector?",
       "choices": [
         {
@@ -438,6 +447,7 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [7],
       "prompt": "A circle has circumference $30\\pi$. What is the area?",
       "choices": [
         {
@@ -464,6 +474,7 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [7],
       "prompt": "A circle has radius 12. A $120^\\circ$ sector is cut out. What is the area of the remaining part of the circle?",
       "choices": [
         {
@@ -490,6 +501,7 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [7],
       "prompt": "A circle has area $49\\pi$. What is the circumference?",
       "choices": [
         {
@@ -516,6 +528,7 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [7],
       "prompt": "A circle has radius $10$. A $72^\\circ$ sector is cut out. What is the area of the remaining part of the circle?",
       "choices": [
         {

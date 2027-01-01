@@ -3,6 +3,7 @@
   "number": 18,
   "title": "Exponents and square roots",
   "unitId": "exponents",
+  "grades": [6, 8],
   "summary": "A power $b^n$ means $n$ factors of the base $b$. You will use the exponent properties and their reasons, including zero and negative exponents, and you will find the nonnegative square root of a number.",
   "estimatedMinutes": 35,
   "objectives": [
@@ -230,6 +231,7 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "What is $3^4$?",
       "choices": [
         { "id": "a", "text": "$12$" },
@@ -244,6 +246,7 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [8],
       "prompt": "What is $7^0$?",
       "choices": [
         { "id": "a", "text": "$0$" },
@@ -258,6 +261,7 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [8],
       "prompt": "What is $\\sqrt{81}$?",
       "choices": [
         { "id": "a", "text": "$9$" },
@@ -272,6 +276,7 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "What is $2^5$?",
       "choices": [
         { "id": "a", "text": "$10$" },
@@ -286,6 +291,7 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [8],
       "prompt": "Simplify $2^3 \\times 2^4$.",
       "choices": [
         { "id": "a", "text": "$2^{12}$" },
@@ -300,6 +306,7 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [8],
       "prompt": "Simplify $(5^2)^3$.",
       "choices": [
         { "id": "a", "text": "$5^5$" },
@@ -314,6 +321,7 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [8],
       "prompt": "What is $4^{-2}$?",
       "choices": [
         { "id": "a", "text": "$-16$" },
@@ -328,6 +336,7 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [7, 8],
       "prompt": "What is $(-3)^4$?",
       "choices": [
         { "id": "a", "text": "$-81$" },
@@ -342,6 +351,7 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [8],
       "prompt": "Simplify $\\frac{2^3}{2^7}$.",
       "choices": [
         { "id": "a", "text": "$2^4$" },
@@ -356,6 +366,7 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [8],
       "prompt": "Simplify $\\frac{3^6}{3^2}$.",
       "choices": [
         { "id": "a", "text": "$3^4$" },
@@ -370,6 +381,7 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [8],
       "prompt": "What is $\\sqrt{144} + 5^0$?",
       "choices": [
         { "id": "a", "text": "$12$" },
@@ -384,6 +396,7 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [8],
       "prompt": "Simplify $(2^3)^2 \\times 2^{-4}$.",
       "choices": [
         { "id": "a", "text": "$2^2$" },

@@ -3,6 +3,7 @@
   "number": 15,
   "title": "Ratios, rates, and proportions",
   "unitId": "ratios-percent",
+  "grades": [6, 7],
   "summary": "A ratio compares two amounts by division, and a rate compares amounts in different units. A proportion is an equation of two ratios, and the cross-product theorem tells when two ratios are equal.",
   "estimatedMinutes": 30,
   "objectives": [
@@ -161,6 +162,7 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "Write the ratio $10$ to $15$ in simplest form.",
       "choices": [
         { "id": "a", "text": "$\\frac{2}{3}$" },
@@ -175,6 +177,7 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "A bag has $9$ red marbles and $6$ blue marbles. What is the ratio of red marbles to all marbles?",
       "choices": [
         { "id": "a", "text": "$\\frac{9}{6}$" },
@@ -189,6 +192,7 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "Are the ratios $\\frac{4}{10}$ and $\\frac{6}{15}$ equal?",
       "choices": [
         { "id": "a", "text": "No, because $4 \\times 15 = 60$ and $10 \\times 6 = 60$" },
@@ -203,6 +207,7 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "Write the ratio $8$ to $12$ in simplest form.",
       "choices": [
         { "id": "a", "text": "$\\frac{2}{3}$" },
@@ -217,6 +222,7 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6, 7],
       "prompt": "Solve $\\frac{5}{8} = \\frac{x}{24}$.",
       "choices": [
         { "id": "a", "text": "$x = 15$" },
@@ -231,6 +237,7 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "A team wins $8$ games and loses $4$ games. Every game was a win or a loss. What fraction of the games were wins?",
       "choices": [
         { "id": "a", "text": "$\\frac{8}{4}$" },
@@ -245,6 +252,7 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [7],
       "prompt": "Which is the better buy: $4$ notebooks for $\\$6$, or $6$ notebooks for $\\$8.40$?",
       "choices": [
         { "id": "a", "text": "$4$ notebooks for $\\$6$, at $\\$1.50$ each" },
@@ -259,6 +267,7 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6, 7],
       "prompt": "Solve $\\frac{3}{5} = \\frac{x}{20}$.",
       "choices": [
         { "id": "a", "text": "$x = 12$" },
@@ -273,6 +282,7 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [7],
       "prompt": "On a map, $1$ inch stands for $15$ miles. Two towns are $2\\frac{1}{3}$ inches apart on the map. How many miles apart are the towns?",
       "choices": [
         { "id": "a", "text": "$17\\frac{1}{3}$ miles" },
@@ -287,6 +297,7 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [7],
       "prompt": "A bus travels $180$ miles in $4$ hours at a steady speed. How far does it travel in $7$ hours at the same speed?",
       "choices": [
         { "id": "a", "text": "$315$ miles" },
@@ -301,6 +312,7 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [7],
       "prompt": "A recipe uses $3$ cups of flour for every $2$ cups of milk. How many cups of flour are needed for $8$ cups of milk?",
       "choices": [
         { "id": "a", "text": "$5\\frac{1}{3}$ cups" },
@@ -315,6 +327,7 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [7],
       "prompt": "A printer prints $45$ pages in $3$ minutes at a steady rate. How many pages does it print in $8$ minutes?",
       "choices": [
         { "id": "a", "text": "$15$ pages" },

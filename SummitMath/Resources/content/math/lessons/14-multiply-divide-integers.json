@@ -3,6 +3,7 @@
   "number": 14,
   "title": "Multiplying and dividing integers",
   "unitId": "integers",
+  "grades": [7],
   "summary": "The sign of a product or quotient depends on whether the factors have the same sign or different signs. You will use the sign-rule theorem and its proof, and you will multiply and divide integers, including a power of a negative base.",
   "estimatedMinutes": 20,
   "objectives": [
@@ -74,6 +75,7 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [7],
       "prompt": "Compute $(-7) \\times 3$.",
       "choices": [
         { "id": "a", "text": "$21$" },
@@ -88,6 +90,7 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [7],
       "prompt": "Compute $(-8) \\times (-2)$.",
       "choices": [
         { "id": "a", "text": "$-16$" },
@@ -102,6 +105,7 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [7],
       "prompt": "Compute $\\frac{24}{-6}$.",
       "choices": [
         { "id": "a", "text": "$4$" },
@@ -116,6 +120,7 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [7],
       "prompt": "Compute $(-5) \\times (-6)$.",
       "choices": [
         { "id": "a", "text": "$-30$" },
@@ -130,6 +135,7 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [7],
       "prompt": "Compute $\\frac{-36}{-9}$.",
       "choices": [
         { "id": "a", "text": "$-4$" },
@@ -144,6 +150,7 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [7],
       "prompt": "Compute $(-3)^2$.",
       "choices": [
         { "id": "a", "text": "$-9$" },
@@ -158,6 +165,7 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [7],
       "prompt": "Which statement about integer multiplication and division is true?",
       "choices": [
         { "id": "a", "text": "A negative times a negative is negative." },
@@ -172,6 +180,7 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [7],
       "prompt": "A hiker's elevation changes by $-40$ feet each hour for $3$ hours. What is the total change in elevation?",
       "choices": [
         { "id": "a", "text": "$120$ feet" },
@@ -186,6 +195,7 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [7],
       "prompt": "Compute $(-1)^5 \\times (-4)$.",
       "choices": [
         { "id": "a", "text": "$-4$" },
@@ -200,6 +210,7 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [7],
       "prompt": "Compute $\\frac{-48}{-8} + (-3) \\times 2$.",
       "choices": [
         { "id": "a", "text": "$0$" },
@@ -214,6 +225,7 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [7],
       "prompt": "Compute $(-2)^3 \\times (-5)$.",
       "choices": [
         { "id": "a", "text": "$-40$" },
@@ -228,6 +240,7 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [7],
       "prompt": "The temperature falls $4^\\circ$C each hour for $5$ hours. What is the total change in temperature?",
       "choices": [
         { "id": "a", "text": "$20^\\circ$C" },

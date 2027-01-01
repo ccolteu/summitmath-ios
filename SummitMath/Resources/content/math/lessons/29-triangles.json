@@ -3,6 +3,7 @@
   "number": 29,
   "title": "Triangles and the Pythagorean theorem",
   "unitId": "geometry",
+  "grades": [7, 8],
   "summary": "Triangles are classified by sides and angles. The interior angles add to 180 degrees, an exterior angle equals the sum of the two remote interior angles, and the Pythagorean theorem relates the sides of a right triangle. Special right triangles have side ratios worth remembering.",
   "estimatedMinutes": 22,
   "objectives": [
@@ -439,6 +440,7 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [7],
       "prompt": "A triangle has angles $40^\\circ$ and $65^\\circ$. What is the third angle?",
       "choices": [
         {
@@ -465,6 +467,7 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [7],
       "prompt": "In a right triangle, what is the hypotenuse?",
       "choices": [
         {
@@ -491,6 +494,7 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [7],
       "prompt": "Which set of lengths can be the sides of a triangle?",
       "choices": [
         {
@@ -517,6 +521,7 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [7],
       "prompt": "A triangle has angles $50^\\circ$ and $60^\\circ$. What is the third angle?",
       "choices": [
         {
@@ -543,6 +548,7 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [8],
       "prompt": "A right triangle has legs $5$ and $12$. What is the hypotenuse?",
       "choices": [
         {
@@ -569,6 +575,7 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [7],
       "prompt": "Two interior angles of a triangle measure $48^\\circ$ and $67^\\circ$. One side is extended to form an exterior angle next to the third interior angle. What is that exterior angle?",
       "choices": [
         {
@@ -595,6 +602,7 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [8],
       "prompt": "A $45$-$45$-$90$ triangle has legs of length $7$. What is the hypotenuse?",
       "choices": [
         {
@@ -621,6 +629,7 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [8],
       "prompt": "A right triangle has legs $6$ and $8$. What is the hypotenuse?",
       "choices": [
         {
@@ -647,6 +656,7 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [8],
       "prompt": "A right triangle has hypotenuse $15$ and one leg $9$. What is the other leg?",
       "choices": [
         {
@@ -673,6 +683,7 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [8],
       "prompt": "A triangle has sides $9$, $12$, and $16$. What can you conclude?",
       "choices": [
         {
@@ -699,6 +710,7 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [8],
       "prompt": "A right triangle has hypotenuse $17$ and one leg $8$. What is the other leg?",
       "choices": [
         {
@@ -725,6 +737,7 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [8],
       "prompt": "A triangle has sides $5$, $12$, and $13$. What can you conclude?",
       "choices": [
         {

@@ -107,6 +107,36 @@ struct KindChip: View {
     }
 }
 
+func unitGrades(_ lessons: [LessonRef]) -> [Int] {
+    Array(Set(lessons.flatMap(\.grades))).sorted()
+}
+
+func gradeChipLabel(_ grades: [Int]) -> String? {
+    let sorted = Array(Set(grades)).sorted()
+    if sorted.isEmpty { return nil }
+    if sorted.count == 1 { return "Grade \(sorted[0])" }
+    let consecutive = sorted.last! - sorted.first! + 1 == sorted.count
+    if consecutive {
+        return "Grades \(sorted.first!)–\(sorted.last!)"
+    }
+    return "Grades " + sorted.map(String.init).joined(separator: ", ")
+}
+
+struct GradeChip: View {
+    var grades: [Int]
+    var body: some View {
+        if let label = gradeChipLabel(grades) {
+            Text(label)
+                .font(.system(size: 14, weight: .semibold))
+                .foregroundColor(Palette.navy)
+                .padding(.horizontal, 10)
+                .padding(.vertical, 4)
+                .background(Palette.softNavy)
+                .clipShape(Capsule())
+        }
+    }
+}
+
 struct DifficultyChip: View {
     var difficulty: String
     var body: some View {
@@ -326,6 +356,7 @@ struct CoursePathStop: View {
     var progress: Double
     var done: Bool
     var last: Bool
+    var grades: [Int] = []
     var onClick: () -> Void
 
     var body: some View {
@@ -351,6 +382,9 @@ struct CoursePathStop: View {
                         }
                     }
                     Text(subtitle).font(.system(size: 14)).foregroundColor(Palette.muted)
+                    if !grades.isEmpty {
+                        GradeChip(grades: grades).padding(.top, 6)
+                    }
                     ProgressBar(value: progress, color: look.color)
                         .padding(.top, 6)
                 }

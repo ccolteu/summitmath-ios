@@ -3,6 +3,7 @@
   "number": 9,
   "title": "Multiplying and Dividing Fractions",
   "unitId": "fractions-decimals",
+  "grades": [6],
   "summary": "To multiply fractions, multiply the numerators and multiply the denominators. The reciprocal of a nonzero fraction turns the bar over, and a number times its reciprocal is 1. Dividing by a fraction is multiplying by its reciprocal, which follows from the meaning of division.",
   "estimatedMinutes": 18,
   "objectives": [
@@ -82,6 +83,7 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "Compute $\\frac{1}{2} \\times \\frac{3}{5}$.",
       "choices": [
         { "id": "a", "text": "$\\frac{4}{7}$" },
@@ -96,6 +98,7 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "What is the reciprocal of $\\frac{7}{3}$?",
       "choices": [
         { "id": "a", "text": "$\\frac{7}{3}$" },
@@ -110,6 +113,7 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "Why does $0$ have no reciprocal?",
       "choices": [
         { "id": "a", "text": "Because the reciprocal of $0$ is $1$." },
@@ -124,6 +128,7 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "Compute $\\frac{2}{3} \\times \\frac{3}{4}$. Write the product in simplest form.",
       "choices": [
         { "id": "a", "text": "$\\frac{5}{7}$" },
@@ -138,6 +143,7 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "Compute $\\frac{3}{8} \\times \\frac{4}{9}$. Write the product in simplest form.",
       "choices": [
         { "id": "a", "text": "$\\frac{3}{8}$" },
@@ -152,6 +158,7 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "Compute $\\frac{3}{4} \\div \\frac{9}{8}$.",
       "choices": [
         { "id": "a", "text": "$\\frac{27}{32}$" },
@@ -166,6 +173,7 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "A recipe uses $\\frac{2}{3}$ cup of flour for one batch. How much flour is needed for $\\frac{3}{4}$ of a batch?",
       "choices": [
         { "id": "a", "text": "$\\frac{5}{7}$ cup" },
@@ -180,6 +188,7 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "Compute $\\frac{5}{6} \\div \\frac{2}{3}$.",
       "choices": [
         { "id": "a", "text": "$\\frac{10}{18}$" },
@@ -194,6 +203,7 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "A tank holds $\\frac{5}{6}$ gallon of water. Each bottle holds $\\frac{1}{4}$ gallon. What is the exact number of bottles that can be filled, including any partial bottle?",
       "choices": [
         { "id": "a", "text": "$\\frac{5}{24}$" },
@@ -208,6 +218,7 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "Which proof step correctly shows why $\\frac{\\frac{a}{b}}{\\frac{c}{d}} = \\frac{a}{b} \\times \\frac{d}{c}$?",
       "choices": [
         { "id": "a", "text": "Let $q$ be the quotient. Then $q \\times \\frac{c}{d} = \\frac{a}{b}$. Multiply both sides by $\\frac{d}{c}$. The left side becomes $q$, so $q = \\frac{a}{b} \\times \\frac{d}{c}$." },
@@ -222,6 +233,7 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "A ribbon is $\\frac{7}{8}$ yard long. It is cut into pieces that are each $\\frac{1}{8}$ yard long. How many pieces are there?",
       "choices": [
         { "id": "a", "text": "$\\frac{7}{64}$" },
@@ -236,6 +248,7 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "Which check shows that $\\frac{2}{5} \\div \\frac{4}{15} = \\frac{3}{2}$ is correct?",
       "choices": [
         { "id": "a", "text": "$\\frac{3}{2} \\times \\frac{4}{15} = \\frac{2}{5}$" },

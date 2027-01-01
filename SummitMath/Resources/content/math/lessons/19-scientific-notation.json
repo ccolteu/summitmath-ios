@@ -3,6 +3,7 @@
   "number": 19,
   "title": "Scientific notation",
   "unitId": "exponents",
+  "grades": [8],
   "summary": "A positive number is in scientific notation when it is written as $a \\times 10^n$ with $1 \\le a < 10$ and $n$ an integer. You will write large and small numbers in this form and multiply numbers that are already in scientific notation.",
   "estimatedMinutes": 15,
   "objectives": [
@@ -62,6 +63,7 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [8],
       "prompt": "Which number is written in scientific notation?",
       "choices": [
         { "id": "a", "text": "$45 \\times 10^3$" },
@@ -76,6 +78,7 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [8],
       "prompt": "Write $32,000$ in scientific notation.",
       "choices": [
         { "id": "a", "text": "$32 \\times 10^3$" },
@@ -90,6 +93,7 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [8],
       "prompt": "Write $0.0045$ in scientific notation.",
       "choices": [
         { "id": "a", "text": "$4.5 \\times 10^{-3}$" },
@@ -104,6 +108,7 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [8],
       "prompt": "Write $5{,}600$ in scientific notation.",
       "choices": [
         { "id": "a", "text": "$56 \\times 10^2$" },
@@ -118,6 +123,7 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [8],
       "prompt": "Write $708,000$ in scientific notation.",
       "choices": [
         { "id": "a", "text": "$7.08 \\times 10^4$" },
@@ -132,6 +138,7 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [8],
       "prompt": "Compute $(4 \\times 10^2)(2 \\times 10^5)$.",
       "choices": [
         { "id": "a", "text": "$8 \\times 10^7$" },
@@ -146,6 +153,7 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [8],
       "prompt": "The number $6.02 \\times 10^4$ equals which ordinary number?",
       "choices": [
         { "id": "a", "text": "$602$" },
@@ -160,6 +168,7 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [8],
       "prompt": "A bacterium is $0.000003$ meter long. What is this length in scientific notation?",
       "choices": [
         { "id": "a", "text": "$3 \\times 10^{-5}$ meter" },
@@ -174,6 +183,7 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [8],
       "prompt": "Compute $(5 \\times 10^3)(4 \\times 10^4)$. Write the product in scientific notation.",
       "choices": [
         { "id": "a", "text": "$20 \\times 10^7$" },
@@ -188,6 +198,7 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [8],
       "prompt": "Compute $\\frac{8 \\times 10^6}{2 \\times 10^2}$. Write the quotient in scientific notation.",
       "choices": [
         { "id": "a", "text": "$4 \\times 10^4$" },
@@ -202,6 +213,7 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [8],
       "prompt": "A speck of dust is $0.000072$ meter wide. What is this width in scientific notation?",
       "choices": [
         { "id": "a", "text": "$7.2 \\times 10^{-5}$ meter" },
@@ -216,6 +228,7 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [8],
       "prompt": "Which comparison is correct?",
       "choices": [
         { "id": "a", "text": "$3.1 \\times 10^4 < 9.8 \\times 10^3$" },

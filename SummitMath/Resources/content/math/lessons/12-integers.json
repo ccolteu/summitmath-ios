@@ -3,6 +3,7 @@
   "number": 12,
   "title": "Integers",
   "unitId": "integers",
+  "grades": [6],
   "summary": "Integers include whole numbers, their opposites, and zero. You will find opposites and absolute values, and you will order integers on the number line, where numbers increase to the right.",
   "estimatedMinutes": 15,
   "objectives": [
@@ -60,6 +61,7 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "What is the opposite of $-9$?",
       "choices": [
         { "id": "a", "text": "$-9$" },
@@ -74,6 +76,7 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "What is $|-12|$?",
       "choices": [
         { "id": "a", "text": "$-12$" },
@@ -88,6 +91,7 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "Which comparison of integers is true?",
       "choices": [
         { "id": "a", "text": "$-4 > -1$" },
@@ -102,6 +106,7 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "At 6 a.m. the temperature is $-4^\\circ$F. At noon the temperature is $3^\\circ$F. Which statement is true?",
       "choices": [
         { "id": "a", "text": "The noon temperature is less than the morning temperature." },
@@ -116,6 +121,7 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "Which list is in order from least to greatest?",
       "choices": [
         { "id": "a", "text": "$-8, -3, 0, 2$" },
@@ -130,6 +136,7 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "Which number has the greatest absolute value?",
       "choices": [
         { "id": "a", "text": "$-2$" },
@@ -144,6 +151,7 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "The opposite of a number is $-6$. What is the number?",
       "choices": [
         { "id": "a", "text": "$-6$" },
@@ -158,6 +166,7 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "A submarine is $18$ meters below sea level. A drone is $7$ meters above sea level. Sea level is $0$. Which statement correctly compares their positions?",
       "choices": [
         { "id": "a", "text": "$-18 > 7$, because $18 > 7$" },
@@ -172,6 +181,7 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "Which list is in order from greatest to least?",
       "choices": [
         { "id": "a", "text": "$-7, -2, 0, 4$" },
@@ -186,6 +196,7 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "Which statement about $-8$ and $-3$ is true?",
       "choices": [
         { "id": "a", "text": "$|-8| < |-3|$" },
@@ -200,6 +211,7 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "The opposite of the opposite of $-11$ is which number?",
       "choices": [
         { "id": "a", "text": "$11$" },
@@ -214,6 +226,7 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "Point $A$ is at $-5$ on the number line. Point $B$ is at $2$. Which statement is true?",
       "choices": [
         { "id": "a", "text": "$A$ is to the right of $B$, and $|-5| < |2|$." },

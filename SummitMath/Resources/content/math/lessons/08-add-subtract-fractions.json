@@ -3,6 +3,7 @@
   "number": 8,
   "title": "Adding and Subtracting Fractions",
   "unitId": "fractions-decimals",
+  "grades": [6],
   "summary": "Fractions with the same denominator add and subtract by the numerators. If the denominators differ, first rewrite the fractions with a common denominator, and the smallest positive common denominator is the LCM of the denominators. Same-size pieces can be counted together; different-size pieces must be cut to a common size first.",
   "estimatedMinutes": 18,
   "objectives": [
@@ -70,6 +71,7 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "Compute $\\frac{2}{9} + \\frac{5}{9}$.",
       "choices": [
         { "id": "a", "text": "$\\frac{7}{18}$" },
@@ -84,6 +86,7 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "Compute $\\frac{7}{10} - \\frac{3}{10}$.",
       "choices": [
         { "id": "a", "text": "$\\frac{4}{0}$" },
@@ -98,6 +101,7 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "What is the least common denominator of $\\frac{1}{3}$ and $\\frac{1}{4}$?",
       "choices": [
         { "id": "a", "text": "$7$" },
@@ -112,6 +116,7 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "Compute $\\frac{3}{8} + \\frac{1}{8}$.",
       "choices": [
         { "id": "a", "text": "$\\frac{4}{16}$" },
@@ -126,6 +131,7 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "Compute $\\frac{1}{2} + \\frac{1}{3}$.",
       "choices": [
         { "id": "a", "text": "$\\frac{2}{5}$" },
@@ -140,6 +146,7 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "Compute $\\frac{5}{8} - \\frac{1}{6}$.",
       "choices": [
         { "id": "a", "text": "$\\frac{4}{2}$" },
@@ -154,6 +161,7 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "Lila walked $\\frac{2}{5}$ of a mile in the morning and $\\frac{1}{4}$ of a mile in the afternoon. How far did she walk in all?",
       "choices": [
         { "id": "a", "text": "$\\frac{3}{9}$ of a mile" },
@@ -168,6 +176,7 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "Compute $\\frac{2}{3} + \\frac{1}{6}$.",
       "choices": [
         { "id": "a", "text": "$\\frac{3}{9}$" },
@@ -182,6 +191,7 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "Compute $\\frac{7}{12} + \\frac{5}{8}$.",
       "choices": [
         { "id": "a", "text": "$\\frac{12}{20}$" },
@@ -196,6 +206,7 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "A recipe uses $\\frac{3}{4}$ cup of oats. Maya has already measured $\\frac{2}{5}$ cup. How much more oats does she need?",
       "choices": [
         { "id": "a", "text": "$\\frac{1}{1}$ cup" },
@@ -210,6 +221,7 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "Compute $\\frac{5}{6} - \\frac{3}{8}$.",
       "choices": [
         { "id": "a", "text": "$\\frac{2}{2}$" },
@@ -224,6 +236,7 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "Noah ran $\\frac{3}{5}$ of a mile, then walked $\\frac{1}{4}$ of a mile. How much farther did he run than walk?",
       "choices": [
         { "id": "a", "text": "$\\frac{2}{1}$ of a mile" },

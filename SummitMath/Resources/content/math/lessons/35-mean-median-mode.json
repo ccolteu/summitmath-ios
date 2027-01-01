@@ -3,6 +3,7 @@
   "number": 35,
   "title": "Mean, Median, Mode, and Range",
   "unitId": "data-probability",
+  "grades": [6],
   "summary": "Mean, median, and mode describe the center of a list of numbers, and they are not the same idea. The range measures spread: the largest number minus the smallest. This lesson shows how to compute each measure, including a median when the list has two middle numbers.",
   "estimatedMinutes": 16,
   "objectives": [
@@ -90,6 +91,7 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "What is the mean of 3, 7, 8, and 10?",
       "choices": [
         { "id": "a", "text": "$7$" },
@@ -104,6 +106,7 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "What is the range of 12, 5, 9, and 20?",
       "choices": [
         { "id": "a", "text": "$11.5$" },
@@ -118,6 +121,7 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "What is the mode of 5, 8, 5, 3, 8, 5, and 2?",
       "choices": [
         { "id": "a", "text": "$8$" },
@@ -132,6 +136,7 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "What is the mean of $6$, $8$, and $10$?",
       "choices": [
         { "id": "a", "text": "$8$" },
@@ -146,6 +151,7 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "What is the median of 11, 4, 7, 15, 6, and 9?",
       "choices": [
         { "id": "a", "text": "$7$" },
@@ -160,6 +166,7 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "A list is 2, 9, 4, 7, and 11. Which statement is true?",
       "choices": [
         { "id": "a", "text": "The mode is 2." },
@@ -174,6 +181,7 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "Five quiz scores are 8, 10, 7, 9, and 6. What score is the median?",
       "choices": [
         { "id": "a", "text": "$8$" },
@@ -188,6 +196,7 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "What is the median of $3$, $9$, $1$, $7$, and $5$?",
       "choices": [
         { "id": "a", "text": "$3$" },
@@ -202,6 +211,7 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "Four numbers have mean 12. Three of the numbers are 9, 14, and 11. What is the fourth number?",
       "choices": [
         { "id": "a", "text": "$12$" },
@@ -216,6 +226,7 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "The list 4, 5, 5, 6, and 30 has which pair of measures?",
       "choices": [
         { "id": "a", "text": "mean 10 and median 5" },
@@ -230,6 +241,7 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "Five numbers have mean $9$. Four of the numbers are $6$, $8$, $10$, and $12$. What is the fifth number?",
       "choices": [
         { "id": "a", "text": "$9$" },
@@ -244,6 +256,7 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "The list $2$, $2$, $3$, $4$, and $19$ has which pair of measures?",
       "choices": [
         { "id": "a", "text": "mean $6$ and median $3$" },

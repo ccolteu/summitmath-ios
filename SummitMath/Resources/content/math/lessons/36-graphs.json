@@ -3,6 +3,7 @@
   "number": 36,
   "title": "Graphs",
   "unitId": "data-probability",
+  "grades": [6, 8],
   "summary": "Graphs show data in pictures: bars for categories, histograms for grouped numbers, lines for change, circle graphs for parts of a whole, and scatter plots for paired numbers. A line of fit summarizes a scatter plot. This lesson also shows how to turn a fraction of a class into a central angle of a circle graph.",
   "estimatedMinutes": 18,
   "objectives": [
@@ -141,6 +142,7 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "Which graph uses the length of a bar to show an amount in a category?",
       "choices": [
         { "id": "a", "text": "line graph" },
@@ -155,6 +157,7 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "Why do the bars of a histogram touch?",
       "choices": [
         { "id": "a", "text": "The categories are favorite colors." },
@@ -169,6 +172,7 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "A circle graph shows that $\\frac{1}{6}$ of the students chose art. What is that central angle?",
       "choices": [
         { "id": "a", "text": "$30^\\circ$" },
@@ -183,6 +187,7 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "Which graph shows change over time by connecting points?",
       "choices": [
         { "id": "a", "text": "bar graph" },
@@ -197,6 +202,7 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "In a class, $\\frac{1}{5}$ of the students walk and $\\frac{1}{2}$ ride a bus. What fraction uses other ways?",
       "choices": [
         { "id": "a", "text": "$\\frac{3}{10}$" },
@@ -211,6 +217,7 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [8],
       "prompt": "A scatter plot shows hours of sleep and number of mistakes. As sleep hours increase, mistakes tend to decrease. What is the association?",
       "choices": [
         { "id": "a", "text": "positive" },
@@ -225,6 +232,7 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [8],
       "prompt": "A line of fit is drawn on a scatter plot of study hours and quiz scores. Which statement is true?",
       "choices": [
         { "id": "a", "text": "Every point must lie on the line." },
@@ -239,6 +247,7 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "A circle graph shows that 40% of a school’s students take the train. What is the central angle for the train part?",
       "choices": [
         { "id": "a", "text": "$40^\\circ$" },
@@ -253,6 +262,7 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "A circle graph of 180 students shows a $90^\\circ$ sector for students who play an instrument. How many students play an instrument?",
       "choices": [
         { "id": "a", "text": "$90$" },
@@ -267,6 +277,7 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "A circle graph shows that $25\\%$ of the students chose music. What is the central angle for the music part?",
       "choices": [
         { "id": "a", "text": "$25^\\circ$" },
@@ -281,6 +292,7 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [8],
       "prompt": "A scatter plot shows hours of practice and free-throw percentage. As practice hours increase, free-throw percentage tends to increase. What is the association?",
       "choices": [
         { "id": "a", "text": "negative" },
@@ -295,6 +307,7 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "A circle graph of $240$ students shows a $60^\\circ$ sector for students who ride a bike. How many students ride a bike?",
       "choices": [
         { "id": "a", "text": "$60$" },

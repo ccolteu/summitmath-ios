@@ -3,6 +3,7 @@
   "number": 5,
   "title": "Factors, Multiples, and Prime Numbers",
   "unitId": "number-sense",
+  "grades": [6],
   "summary": "A factor divides a whole number with remainder 0, and a prime has exactly two different factors: 1 and itself. Every whole number is even or odd, and divisibility tests use the last digit or the sum of the digits. The test for 3 works because every place except ones is a multiple of 3 plus 1, so a number and the sum of its digits leave the same remainder when divided by 3.",
   "estimatedMinutes": 18,
   "objectives": [
@@ -66,6 +67,7 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "Which list gives all the factors of $18$?",
       "choices": [
         { "id": "a", "text": "$1, 2, 3, 6, 9, 18$" },
@@ -80,6 +82,7 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "Which number is prime?",
       "choices": [
         { "id": "a", "text": "$1$" },
@@ -94,6 +97,7 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "Which number is divisible by $5$?",
       "choices": [
         { "id": "a", "text": "$42$" },
@@ -108,6 +112,7 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "Which number is composite?",
       "choices": [
         { "id": "a", "text": "$2$" },
@@ -122,6 +127,7 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "Is $246$ divisible by $3$? Use the digit-sum test.",
       "choices": [
         { "id": "a", "text": "Yes, because $2 + 4 + 6 = 12$, and $12$ is divisible by $3$." },
@@ -136,6 +142,7 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "What is the prime factorization of $84$?",
       "choices": [
         { "id": "a", "text": "$2 \\times 2 \\times 3 \\times 7$" },
@@ -150,6 +157,7 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "Why does $352$ leave the same remainder as $3 + 5 + 2$ when each is divided by $3$?",
       "choices": [
         { "id": "a", "text": "Because every digit of $352$ is already a multiple of $3$." },
@@ -164,6 +172,7 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "Is $1{,}245$ divisible by $5$? Use the last-digit test.",
       "choices": [
         { "id": "a", "text": "Yes, because the last digit is $5$." },
@@ -178,6 +187,7 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "A four-digit code is $7{,}2d4$, where $d$ is a digit. The code must be divisible by $9$. Which digit can $d$ be?",
       "choices": [
         { "id": "a", "text": "$2$" },
@@ -192,6 +202,7 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "Which statement about primes and odd numbers is true?",
       "choices": [
         { "id": "a", "text": "$1$ is prime, because its only factor is itself." },
@@ -206,6 +217,7 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "What is the prime factorization of $90$?",
       "choices": [
         { "id": "a", "text": "$2 \\times 3 \\times 3 \\times 5$" },
@@ -220,6 +232,7 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "A number is divisible by $10$. Which statement must be true?",
       "choices": [
         { "id": "a", "text": "The number is divisible by $2$ and by $5$." },

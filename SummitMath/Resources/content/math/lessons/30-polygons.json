@@ -3,6 +3,7 @@
   "number": 30,
   "title": "Polygons and Quadrilaterals",
   "unitId": "geometry",
+  "grades": [6, 7],
   "summary": "A polygon is a closed figure made of line segments. This lesson names the main quadrilaterals and lists the facts that follow from their sides, angles, and diagonals. You will also find the interior angle sum of any polygon and use exterior angles, which always add to 360°.",
   "estimatedMinutes": 20,
   "objectives": [
@@ -661,6 +662,7 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6, 7],
       "prompt": "Which statement is true of every parallelogram?",
       "choices": [
         {
@@ -687,6 +689,7 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6, 7],
       "prompt": "What is the sum of the interior angles of a hexagon?",
       "choices": [
         {
@@ -713,6 +716,7 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6, 7],
       "prompt": "A regular polygon has 9 sides. What is the measure of one exterior angle?",
       "choices": [
         {
@@ -739,6 +743,7 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6, 7],
       "prompt": "What is the sum of the interior angles of a pentagon?",
       "choices": [
         {
@@ -765,6 +770,7 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6, 7],
       "prompt": "In parallelogram $ABCD$, angle $A$ measures $68^\\circ$. What is the measure of angle $B$, the consecutive angle?",
       "choices": [
         {
@@ -791,6 +797,7 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6, 7],
       "prompt": "A school courtyard is a regular octagon. Each interior angle of a regular octagon is which measure?",
       "choices": [
         {
@@ -817,6 +824,7 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6, 7],
       "prompt": "Which figure must have perpendicular diagonals?",
       "choices": [
         {
@@ -843,6 +851,7 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6, 7],
       "prompt": "In parallelogram $ABCD$, angle $A$ measures $115^\\circ$. What is the measure of angle $C$, the opposite angle?",
       "choices": [
         {
@@ -869,6 +878,7 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6, 7],
       "prompt": "Each interior angle of a regular polygon measures $140^\\circ$. How many sides does the polygon have?",
       "choices": [
         {
@@ -895,6 +905,7 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6, 7],
       "prompt": "A convex polygon has interior angle sum $1620^\\circ$. How many triangles are formed when you draw every diagonal from one vertex?",
       "choices": [
         {
@@ -921,6 +932,7 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6, 7],
       "prompt": "Each exterior angle of a regular polygon measures $24^\\circ$. How many sides does the polygon have?",
       "choices": [
         {
@@ -947,6 +959,7 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6, 7],
       "prompt": "A convex polygon has $11$ sides. How many triangles are formed when you draw every diagonal from one vertex?",
       "choices": [
         {

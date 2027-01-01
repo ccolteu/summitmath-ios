@@ -3,6 +3,7 @@
   "number": 33,
   "title": "Surface Area and Volume",
   "unitId": "geometry",
+  "grades": [6, 7, 8],
   "summary": "Volume measures the space a solid fills, in cubic units. Surface area is the total area of the outer faces. This lesson gives the formulas for prisms, cylinders, pyramids, cones, spheres, boxes, and cubes, and it shows when to use slant height instead of height.",
   "estimatedMinutes": 22,
   "objectives": [
@@ -231,6 +232,7 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "A rectangular box has edges 5, 3, and 2. What is the volume?",
       "choices": [
         {
@@ -257,6 +259,7 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "A cube has edge 5. What is the surface area?",
       "choices": [
         {
@@ -283,6 +286,7 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [8],
       "prompt": "A cylinder has radius 2 and height 7. What is the volume?",
       "choices": [
         {
@@ -309,6 +313,7 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "A cube has edge $4$. What is the volume?",
       "choices": [
         {
@@ -335,6 +340,7 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [7, 8],
       "prompt": "A square pyramid has base edge 6 and height 5. What is the volume?",
       "choices": [
         {
@@ -361,6 +367,7 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [8],
       "prompt": "A cone has radius 5 and height 12. What is the slant height?",
       "choices": [
         {
@@ -387,6 +394,7 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [8],
       "prompt": "A cylindrical can has radius 3 cm and height 10 cm. What is the lateral area? Leave the answer in terms of $\\pi$.",
       "choices": [
         {
@@ -413,6 +421,7 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [8],
       "prompt": "A sphere has radius 3. What is the volume?",
       "choices": [
         {
@@ -439,6 +448,7 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [8],
       "prompt": "A cube has surface area 150. What is the space diagonal?",
       "choices": [
         {
@@ -465,6 +475,7 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [8],
       "prompt": "A cone has radius $3$ and height $4$. What is the volume? Leave the answer in terms of $\\pi$.",
       "choices": [
         {
@@ -491,6 +502,7 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [7, 8],
       "prompt": "A square pyramid has base edge $5$ and height $9$. What is the volume?",
       "choices": [
         {
@@ -517,6 +529,7 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [8],
       "prompt": "A sphere has radius $6$. What is the surface area? Leave the answer in terms of $\\pi$.",
       "choices": [
         {

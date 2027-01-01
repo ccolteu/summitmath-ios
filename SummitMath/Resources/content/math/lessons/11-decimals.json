@@ -3,6 +3,7 @@
   "number": 11,
   "title": "Decimals",
   "unitId": "fractions-decimals",
+  "grades": [6],
   "summary": "A decimal uses a decimal point to extend place value to pieces smaller than 1. You will add, subtract, multiply, and divide decimals, and you will decide when a fraction becomes a terminating decimal or a repeating decimal.",
   "estimatedMinutes": 20,
   "objectives": [
@@ -63,6 +64,7 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "What is the value of the digit 6 in $4.067$?",
       "choices": [
         { "id": "a", "text": "$6$ tenths" },
@@ -77,6 +79,7 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "Which fraction equals $3.25$?",
       "choices": [
         { "id": "a", "text": "$\\frac{325}{10}$" },
@@ -91,6 +94,7 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "Compute $5.6 + 2.47$.",
       "choices": [
         { "id": "a", "text": "$7.07$" },
@@ -105,6 +109,7 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "A runner covers $2.75$ kilometers on Monday and $1.8$ kilometers on Tuesday. How many kilometers does the runner cover in all?",
       "choices": [
         { "id": "a", "text": "$3.55$ kilometers" },
@@ -119,6 +124,7 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "Compute $3.2 \\times 0.15$.",
       "choices": [
         { "id": "a", "text": "$4.8$" },
@@ -133,6 +139,7 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "Compute $\\frac{7.2}{0.9}$.",
       "choices": [
         { "id": "a", "text": "$0.8$" },
@@ -147,6 +154,7 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "Which fraction becomes a terminating decimal?",
       "choices": [
         { "id": "a", "text": "$\\frac{5}{6}$" },
@@ -161,6 +169,7 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "A store sells ribbon for $\\$1.25$ per meter. Maya buys $3.6$ meters. How much does she pay?",
       "choices": [
         { "id": "a", "text": "$\\$4.50$" },
@@ -175,6 +184,7 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "Compute $4.08 \\times 2.5$.",
       "choices": [
         { "id": "a", "text": "$10.2$" },
@@ -189,6 +199,7 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "Compute $\\frac{6.3}{0.07}$.",
       "choices": [
         { "id": "a", "text": "$0.9$" },
@@ -203,6 +214,7 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "Which fraction becomes a repeating decimal?",
       "choices": [
         { "id": "a", "text": "$\\frac{1}{2}$" },
@@ -217,6 +229,7 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "A hose fills $0.75$ liter in one minute. How many liters does it fill in $4.2$ minutes?",
       "choices": [
         { "id": "a", "text": "$3.15$ liters" },

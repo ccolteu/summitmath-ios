@@ -3,6 +3,7 @@
   "number": 16,
   "title": "Units of measure and conversions",
   "unitId": "ratios-percent",
+  "grades": [6],
   "summary": "A measurement is a number written together with its unit. You will use customary and metric facts for length, weight or mass, capacity, time, and money, and you will convert with factors equal to 1, including square and cubic units.",
   "estimatedMinutes": 35,
   "objectives": [
@@ -194,6 +195,7 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "How many inches are in $4$ feet?",
       "choices": [
         { "id": "a", "text": "$16$ inches" },
@@ -208,6 +210,7 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "How many grams are in $2$ kilograms?",
       "choices": [
         { "id": "a", "text": "$200$ grams" },
@@ -222,6 +225,7 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "How many minutes are in $3$ hours?",
       "choices": [
         { "id": "a", "text": "$180$ minutes" },
@@ -236,6 +240,7 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "How many centimeters are in $3$ meters?",
       "choices": [
         { "id": "a", "text": "$30$ centimeters" },
@@ -250,6 +255,7 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "Convert $4$ yards to inches.",
       "choices": [
         { "id": "a", "text": "$12$ inches" },
@@ -264,6 +270,7 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "A ribbon is $3$ feet long. A second ribbon is $10$ inches long. What is the total length?",
       "choices": [
         { "id": "a", "text": "$13$ inches" },
@@ -278,6 +285,7 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "Convert $2$ gallons to quarts.",
       "choices": [
         { "id": "a", "text": "$4$ quarts" },
@@ -292,6 +300,7 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "A movie lasts $150$ minutes. How long is the movie in hours and minutes?",
       "choices": [
         { "id": "a", "text": "$2$ hours and $30$ minutes" },
@@ -306,6 +315,7 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "A poster covers $2$ square feet. How many square inches does it cover?",
       "choices": [
         { "id": "a", "text": "$24$ square inches" },
@@ -320,6 +330,7 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "A tank holds $3$ gallons. How many pints does it hold?",
       "choices": [
         { "id": "a", "text": "$6$ pints" },
@@ -334,6 +345,7 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "A rug covers $3$ square yards. How many square feet does it cover?",
       "choices": [
         { "id": "a", "text": "$9$ square feet" },
@@ -348,6 +360,7 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "A board is $2$ yards $1$ foot long. A second board is $18$ inches long. What is the total length in inches?",
       "choices": [
         { "id": "a", "text": "$21$ inches" },

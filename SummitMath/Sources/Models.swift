@@ -46,23 +46,11 @@ struct LessonRef: Codable, Identifiable {
     var number: Int
     var title: String
     var unitId: String
+    var grades: [Int]
     var file: String
-}
-
-struct Lesson: Codable, Identifiable {
-    var id: String
-    var number: Int
-    var title: String
-    var unitId: String
-    var summary: String
-    var estimatedMinutes: Int
-    var objectives: [String]
-    var theory: [TheoryBlock]
-    var examples: [WorkedExample]
-    var exercises: [Exercise]
 
     enum CodingKeys: String, CodingKey {
-        case id, number, title, unitId, summary, estimatedMinutes, objectives, theory, examples, exercises
+        case id, number, title, unitId, grades, file
     }
 
     init(from decoder: Decoder) throws {
@@ -71,6 +59,35 @@ struct Lesson: Codable, Identifiable {
         number = try c.decode(Int.self, forKey: .number)
         title = try c.decode(String.self, forKey: .title)
         unitId = try c.decode(String.self, forKey: .unitId)
+        grades = try c.decodeIfPresent([Int].self, forKey: .grades) ?? []
+        file = try c.decode(String.self, forKey: .file)
+    }
+}
+
+struct Lesson: Codable, Identifiable {
+    var id: String
+    var number: Int
+    var title: String
+    var unitId: String
+    var grades: [Int]
+    var summary: String
+    var estimatedMinutes: Int
+    var objectives: [String]
+    var theory: [TheoryBlock]
+    var examples: [WorkedExample]
+    var exercises: [Exercise]
+
+    enum CodingKeys: String, CodingKey {
+        case id, number, title, unitId, grades, summary, estimatedMinutes, objectives, theory, examples, exercises
+    }
+
+    init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        id = try c.decode(String.self, forKey: .id)
+        number = try c.decode(Int.self, forKey: .number)
+        title = try c.decode(String.self, forKey: .title)
+        unitId = try c.decode(String.self, forKey: .unitId)
+        grades = try c.decodeIfPresent([Int].self, forKey: .grades) ?? []
         summary = try c.decode(String.self, forKey: .summary)
         estimatedMinutes = try c.decode(Int.self, forKey: .estimatedMinutes)
         objectives = try c.decodeIfPresent([String].self, forKey: .objectives) ?? []
@@ -100,11 +117,51 @@ struct Exercise: Codable, Identifiable {
     var id: String
     var type: String
     var difficulty: String
+    var grades: [Int]
     var prompt: String
     var choices: [Choice]
     var answerId: String
     var explanation: String
     var figure: Figure?
+
+    enum CodingKeys: String, CodingKey {
+        case id, type, difficulty, grades, prompt, choices, answerId, explanation, figure
+    }
+
+    init(
+        id: String,
+        type: String,
+        difficulty: String,
+        grades: [Int] = [],
+        prompt: String,
+        choices: [Choice],
+        answerId: String,
+        explanation: String,
+        figure: Figure? = nil
+    ) {
+        self.id = id
+        self.type = type
+        self.difficulty = difficulty
+        self.grades = grades
+        self.prompt = prompt
+        self.choices = choices
+        self.answerId = answerId
+        self.explanation = explanation
+        self.figure = figure
+    }
+
+    init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        id = try c.decode(String.self, forKey: .id)
+        type = try c.decode(String.self, forKey: .type)
+        difficulty = try c.decode(String.self, forKey: .difficulty)
+        grades = try c.decodeIfPresent([Int].self, forKey: .grades) ?? []
+        prompt = try c.decode(String.self, forKey: .prompt)
+        choices = try c.decode([Choice].self, forKey: .choices)
+        answerId = try c.decode(String.self, forKey: .answerId)
+        explanation = try c.decode(String.self, forKey: .explanation)
+        figure = try c.decodeIfPresent(Figure.self, forKey: .figure)
+    }
 }
 
 struct Choice: Codable, Identifiable {
@@ -159,6 +216,7 @@ struct WeeklyTest: Codable {
                     id: question.id,
                     type: "multiple-choice",
                     difficulty: question.difficulty,
+                    grades: question.grades,
                     prompt: question.prompt,
                     choices: question.choices,
                     answerId: question.answerId,
@@ -176,11 +234,31 @@ struct WeeklyQuestion: Codable {
     var lessonTitle: String
     var unitId: String
     var difficulty: String
+    var grades: [Int]
     var prompt: String
     var choices: [Choice]
     var answerId: String
     var explanation: String
     var figure: Figure?
+
+    enum CodingKeys: String, CodingKey {
+        case id, lessonId, lessonTitle, unitId, difficulty, grades, prompt, choices, answerId, explanation, figure
+    }
+
+    init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        id = try c.decode(String.self, forKey: .id)
+        lessonId = try c.decode(String.self, forKey: .lessonId)
+        lessonTitle = try c.decode(String.self, forKey: .lessonTitle)
+        unitId = try c.decode(String.self, forKey: .unitId)
+        difficulty = try c.decode(String.self, forKey: .difficulty)
+        grades = try c.decodeIfPresent([Int].self, forKey: .grades) ?? []
+        prompt = try c.decode(String.self, forKey: .prompt)
+        choices = try c.decode([Choice].self, forKey: .choices)
+        answerId = try c.decode(String.self, forKey: .answerId)
+        explanation = try c.decode(String.self, forKey: .explanation)
+        figure = try c.decodeIfPresent(Figure.self, forKey: .figure)
+    }
 }
 
 struct Figure: Codable {

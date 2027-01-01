@@ -3,6 +3,7 @@
   "number": 13,
   "title": "Adding and subtracting integers",
   "unitId": "integers",
+  "grades": [7],
   "summary": "Adding a positive number moves right on the number line, and adding a negative number moves left. Subtracting a number is adding its opposite, so the same sign rules cover both operations.",
   "estimatedMinutes": 20,
   "objectives": [
@@ -79,6 +80,7 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [7],
       "prompt": "Compute $-6 + (-4)$.",
       "choices": [
         { "id": "a", "text": "$-10$" },
@@ -93,6 +95,7 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [7],
       "prompt": "Compute $9 + (-5)$.",
       "choices": [
         { "id": "a", "text": "$-14$" },
@@ -107,6 +110,7 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [7],
       "prompt": "Which addition is equal to $7 - 3$?",
       "choices": [
         { "id": "a", "text": "$7 + 3$" },
@@ -121,6 +125,7 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [7],
       "prompt": "Compute $8 + (-3)$.",
       "choices": [
         { "id": "a", "text": "$11$" },
@@ -135,6 +140,7 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [7],
       "prompt": "Compute $2 - 9$.",
       "choices": [
         { "id": "a", "text": "$11$" },
@@ -149,6 +155,7 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [7],
       "prompt": "On the number line, start at $-4$ and add $-6$. Where do you land?",
       "choices": [
         { "id": "a", "text": "$2$" },
@@ -163,6 +170,7 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [7],
       "prompt": "A football team gains $8$ yards, then loses $15$ yards. What is the team's net change in yards?",
       "choices": [
         { "id": "a", "text": "$23$ yards" },
@@ -177,6 +185,7 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [7],
       "prompt": "The temperature is $-6^\\circ$C. It then drops $9^\\circ$C. What is the new temperature?",
       "choices": [
         { "id": "a", "text": "$3^\\circ$C" },
@@ -191,6 +200,7 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [7],
       "prompt": "Compute $-3 - (-8)$.",
       "choices": [
         { "id": "a", "text": "$-11$" },
@@ -205,6 +215,7 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [7],
       "prompt": "Compute $-12 - 5 + (-3)$.",
       "choices": [
         { "id": "a", "text": "$-20$" },
@@ -219,6 +230,7 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [7],
       "prompt": "A diver is $14$ meters below sea level. The diver then rises $6$ meters. What is the diver's new position?",
       "choices": [
         { "id": "a", "text": "$20$ meters below sea level" },
@@ -233,6 +245,7 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [7],
       "prompt": "Which expression equals $-2$?",
       "choices": [
         { "id": "a", "text": "$-7 + 5$" },

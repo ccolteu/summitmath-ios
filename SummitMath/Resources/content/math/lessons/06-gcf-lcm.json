@@ -3,6 +3,7 @@
   "number": 6,
   "title": "Greatest Common Factor and Least Common Multiple",
   "unitId": "number-sense",
+  "grades": [6],
   "summary": "The GCF of two whole numbers is the largest whole number that is a factor of both. The LCM is the smallest whole number greater than 0 that is a multiple of both. From prime factorizations, the GCF takes each shared prime the fewer times it appears, the LCM takes each prime the greater times it appears, and GCF times LCM equals the product of the two numbers.",
   "estimatedMinutes": 16,
   "objectives": [
@@ -65,6 +66,7 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "What is the greatest common factor of $8$ and $12$?",
       "choices": [
         { "id": "a", "text": "$2$" },
@@ -79,6 +81,7 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "What is the least common multiple of $4$ and $6$?",
       "choices": [
         { "id": "a", "text": "$2$" },
@@ -93,6 +96,7 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "What is the greatest common factor of $6$ and $9$?",
       "choices": [
         { "id": "a", "text": "$1$" },
@@ -107,6 +111,7 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "What is the least common multiple of $3$ and $5$?",
       "choices": [
         { "id": "a", "text": "$1$" },
@@ -121,6 +126,7 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "If $\\mathrm{GCF}(a, b) = 5$ and $\\mathrm{LCM}(a, b) = 30$, what is $a \\times b$?",
       "choices": [
         { "id": "a", "text": "$6$" },
@@ -135,6 +141,7 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "Find $\\mathrm{GCF}(18, 30)$ from the prime factorizations $18 = 2 \\times 3 \\times 3$ and $30 = 2 \\times 3 \\times 5$.",
       "choices": [
         { "id": "a", "text": "$2$" },
@@ -149,6 +156,7 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "Find $\\mathrm{LCM}(8, 12)$ from the prime factorizations $8 = 2 \\times 2 \\times 2$ and $12 = 2 \\times 2 \\times 3$.",
       "choices": [
         { "id": "a", "text": "$4$" },
@@ -163,6 +171,7 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "Two buses leave the same station. One returns every $8$ minutes. The other returns every $12$ minutes. After how many minutes will they next leave together?",
       "choices": [
         { "id": "a", "text": "$4$ minutes" },
@@ -177,6 +186,7 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "Find $\\mathrm{GCF}(54, 72)$.",
       "choices": [
         { "id": "a", "text": "$6$" },
@@ -191,6 +201,7 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "A teacher has $42$ pencils and $56$ erasers. She wants to make identical kits with no items left over, using as many kits as possible. How many kits can she make, and how many pencils are in each kit?",
       "choices": [
         { "id": "a", "text": "$7$ kits, with $6$ pencils in each kit" },
@@ -205,6 +216,7 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "Find $\\mathrm{LCM}(18, 24)$.",
       "choices": [
         { "id": "a", "text": "$6$" },
@@ -219,6 +231,7 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "If $\\mathrm{GCF}(12, b) = 4$ and $12 \\times b = 96$, what is $\\mathrm{LCM}(12, b)$?",
       "choices": [
         { "id": "a", "text": "$4$" },

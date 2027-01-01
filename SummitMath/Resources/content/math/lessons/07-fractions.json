@@ -3,6 +3,7 @@
   "number": 7,
   "title": "Fractions",
   "unitId": "fractions-decimals",
+  "grades": [6],
   "summary": "A fraction is a part of a whole and also the result of dividing one number by another. Equivalent fractions name the same amount, because multiplying the numerator and the denominator by the same nonzero whole number multiplies the fraction by 1. A fraction is in lowest terms when the numerator and denominator share no prime factor.",
   "estimatedMinutes": 18,
   "objectives": [
@@ -65,6 +66,7 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "In the fraction $\\frac{5}{8}$, what is the denominator?",
       "choices": [
         { "id": "a", "text": "$5$" },
@@ -79,6 +81,7 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "Which fraction is improper?",
       "choices": [
         { "id": "a", "text": "$\\frac{2}{5}$" },
@@ -93,6 +96,7 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "Why can the denominator of a fraction never be $0$?",
       "choices": [
         { "id": "a", "text": "Because a numerator of $0$ is already not allowed." },
@@ -107,6 +111,7 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "In the fraction $\\frac{5}{8}$, what is the numerator?",
       "choices": [
         { "id": "a", "text": "$5$" },
@@ -121,6 +126,7 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "Which fraction is equivalent to $\\frac{2}{3}$?",
       "choices": [
         { "id": "a", "text": "$\\frac{4}{5}$" },
@@ -135,6 +141,7 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "Simplify $\\frac{16}{20}$.",
       "choices": [
         { "id": "a", "text": "$\\frac{8}{10}$" },
@@ -149,6 +156,7 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "A pizza is cut into $8$ equal slices. Jordan eats $3$ slices. What fraction of the pizza is left?",
       "choices": [
         { "id": "a", "text": "$\\frac{3}{8}$" },
@@ -163,6 +171,7 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "Which fraction is equivalent to $\\frac{3}{4}$?",
       "choices": [
         { "id": "a", "text": "$\\frac{6}{7}$" },
@@ -177,6 +186,7 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "Simplify $\\frac{45}{75}$ by cutting shared primes. What is the GCF of $45$ and $75$, and what is the simplified fraction?",
       "choices": [
         { "id": "a", "text": "GCF $5$, simplified $\\frac{9}{15}$" },
@@ -191,6 +201,7 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "Which argument correctly shows that $\\frac{4}{6} = \\frac{2}{3}$?",
       "choices": [
         { "id": "a", "text": "Subtract $2$ from the numerator and the denominator: $\\frac{4 - 2}{6 - 2} = \\frac{2}{4}$, and $\\frac{2}{4}$ is close to $\\frac{2}{3}$." },
@@ -205,6 +216,7 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "Write $\\frac{28}{42}$ in lowest terms.",
       "choices": [
         { "id": "a", "text": "$\\frac{14}{21}$" },
@@ -219,6 +231,7 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [6],
       "prompt": "Which statement correctly compares $\\frac{3}{5}$ and $\\frac{5}{8}$?",
       "choices": [
         { "id": "a", "text": "$\\frac{3}{5} > \\frac{5}{8}$, because $3 + 5 < 5 + 8$." },

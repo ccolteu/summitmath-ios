@@ -3,6 +3,7 @@
   "number": 25,
   "title": "Two equations at once",
   "unitId": "algebra",
+  "grades": [8],
   "summary": "A system of two equations asks for values that make both equations true at the same time. On a graph, a solution is an intersection point. Parallel lines with different intercepts give no solution, and the same line written twice gives infinitely many solutions.",
   "estimatedMinutes": 18,
   "objectives": [
@@ -71,6 +72,7 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [8],
       "prompt": "A solution of a system of two equations is which of the following?",
       "choices": [
         { "id": "a", "text": "Any number that makes the first equation true" },
@@ -85,6 +87,7 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [8],
       "prompt": "On a graph, the solution of a system of two lines is which of the following?",
       "choices": [
         { "id": "a", "text": "An intersection point of the two lines" },
@@ -99,6 +102,7 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [8],
       "prompt": "The system $y = 2x + 1$ and $y = 2x - 4$ has how many solutions?",
       "choices": [
         { "id": "a", "text": "Exactly one" },
@@ -113,6 +117,7 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [8],
       "prompt": "Which ordered pair is a solution of both $y = x + 1$ and $y = 4$?",
       "choices": [
         { "id": "a", "text": "$(4, 4)$" },
@@ -127,6 +132,7 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [8],
       "prompt": "Solve the system $y = 2x$ and $y = x + 3$.",
       "choices": [
         { "id": "a", "text": "$(3, 3)$" },
@@ -141,6 +147,7 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [8],
       "prompt": "Which system has infinitely many solutions?",
       "choices": [
         { "id": "a", "text": "$y = x + 2$ and $y = x + 5$" },
@@ -155,6 +162,7 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [8],
       "prompt": "Tickets cost $8$ dollars for a student and $12$ dollars for an adult. A group buys $10$ tickets for $96$ dollars. If $s$ is the number of student tickets and $a$ is the number of adult tickets, which system matches the story?",
       "choices": [
         { "id": "a", "text": "$s + a = 10$ and $8s + 12a = 96$" },
@@ -169,6 +177,7 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [8],
       "prompt": "Solve the system $y = x + 2$ and $y = 3x - 4$.",
       "choices": [
         { "id": "a", "text": "$(3, 5)$" },
@@ -183,6 +192,7 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [8],
       "prompt": "Solve the system $y = 3x - 4$ and $y = -x + 8$.",
       "choices": [
         { "id": "a", "text": "$(3, 5)$" },
@@ -197,6 +207,7 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [8],
       "prompt": "Two lines are given. Line $r$ has equation $y = -2x + 6$. Line $s$ has equation $y = -2x + 1$. A student says the system has solution $(0, 6)$. Which statement is correct?",
       "choices": [
         { "id": "a", "text": "The student is right, because $(0, 6)$ lies on line $r$." },
@@ -211,6 +222,7 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [8],
       "prompt": "Solve the system $y = 2x + 1$ and $y = -x + 7$.",
       "choices": [
         { "id": "a", "text": "$(2, 5)$" },
@@ -225,6 +237,7 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [8],
       "prompt": "The system $y = 4x - 1$ and $2y = 8x - 2$ has how many solutions?",
       "choices": [
         { "id": "a", "text": "Exactly one" },

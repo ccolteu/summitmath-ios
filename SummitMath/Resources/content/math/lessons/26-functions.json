@@ -3,6 +3,7 @@
   "number": 26,
   "title": "Functions",
   "unitId": "algebra",
+  "grades": [8],
   "summary": "A function is a rule that assigns exactly one output to each allowed input. You will read $f(x)$ as “$f$ of $x$,” evaluate and plot a function, and use the vertical line test to decide whether a graph is a function of $x$.",
   "estimatedMinutes": 20,
   "objectives": [
@@ -107,6 +108,7 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [8],
       "prompt": "A function assigns which of the following?",
       "choices": [
         { "id": "a", "text": "Exactly one output to each allowed input" },
@@ -121,6 +123,7 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [8],
       "prompt": "How should $f(3)$ be read?",
       "choices": [
         { "id": "a", "text": "“$f$ times $3$”" },
@@ -135,6 +138,7 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [8],
       "prompt": "Let $f(x) = x + 5$. What is $f(2)$?",
       "choices": [
         { "id": "a", "text": "$5$" },
@@ -149,6 +153,7 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [8],
       "prompt": "Let $f(x) = 2x$. What is $f(4)$?",
       "choices": [
         { "id": "a", "text": "$2$" },
@@ -163,6 +168,7 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [8],
       "prompt": "Let $g(x) = 3x - 4$. Which point lies on the graph of $g$?",
       "choices": [
         { "id": "a", "text": "$(2, 3)$" },
@@ -177,6 +183,7 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [8],
       "prompt": "Which equation is not a function of $x$?",
       "choices": [
         { "id": "a", "text": "$y = x - 6$" },
@@ -191,6 +198,7 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [8],
       "prompt": "A taxi charges a $3$ dollar pickup fee plus $2$ dollars per mile. The cost function is $f(m) = 2m + 3$, where $m$ is the number of miles. What is the cost of a $7$-mile ride?",
       "choices": [
         { "id": "a", "text": "$14$ dollars" },
@@ -205,6 +213,7 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [8],
       "prompt": "Let $h(x) = x - 7$. Which point lies on the graph of $h$?",
       "choices": [
         { "id": "a", "text": "$(3, 4)$" },
@@ -219,6 +228,7 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [8],
       "prompt": "To plot $y = 2x - 3$, a student computes the points $(0, -3)$, $(1, -1)$, and $(2, 2)$. What should the student conclude?",
       "choices": [
         { "id": "a", "text": "The three points lie on one line, so the outputs are consistent." },
@@ -233,6 +243,7 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [8],
       "prompt": "A graph contains the points $(1, 2)$, $(1, 5)$, and $(3, 4)$. Which statement is true?",
       "choices": [
         { "id": "a", "text": "The graph is a function of $x$, because each listed $y$-value appears once." },
@@ -247,6 +258,7 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [8],
       "prompt": "A graph contains the points $(0, 1)$, $(2, 1)$, and $(2, 5)$. Which statement is true?",
       "choices": [
         { "id": "a", "text": "The graph is a function of $x$, because two points have output $1$." },
@@ -261,6 +273,7 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [8],
       "prompt": "Let $f(x) = -2x + 5$. A student says $f(3) = 11$. Which statement is correct?",
       "choices": [
         { "id": "a", "text": "The student is right, because $-2 + 3 + 5 = 6$ and then a sign is dropped." },

@@ -3,6 +3,7 @@
   "number": 27,
   "title": "Points, lines, and angles",
   "unitId": "geometry",
+  "grades": [7],
   "summary": "Geometry begins with points, lines, segments, rays, and planes. You will classify angles, use complementary and supplementary pairs, and prove that vertical angles are equal.",
   "estimatedMinutes": 22,
   "objectives": [
@@ -343,6 +344,7 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [7],
       "prompt": "Which figure has one endpoint and goes on without end in one direction?",
       "choices": [
         {
@@ -369,6 +371,7 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [7],
       "prompt": "An angle that measures $48^\\circ$ is which type?",
       "choices": [
         {
@@ -395,6 +398,7 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [7],
       "prompt": "Two angles are complementary. One measures $27^\\circ$. What is the measure of the other?",
       "choices": [
         {
@@ -421,6 +425,7 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [7],
       "prompt": "An angle that measures $90^\\circ$ is which type?",
       "choices": [
         {
@@ -447,6 +452,7 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [7],
       "prompt": "Two lines cross. One angle measures $112^\\circ$. What is the measure of an adjacent angle?",
       "choices": [
         {
@@ -473,6 +479,7 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [7],
       "prompt": "Which statement about complementary angles is true?",
       "choices": [
         {
@@ -499,6 +506,7 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [7],
       "prompt": "A ramp meets the sidewalk and forms a $90^\\circ$ angle with a vertical post. The ramp and the post are which of the following?",
       "choices": [
         {
@@ -525,6 +533,7 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [7],
       "prompt": "Two angles are supplementary. One measures $64^\\circ$. What is the measure of the other?",
       "choices": [
         {
@@ -551,6 +560,7 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [7],
       "prompt": "Two lines cross. One angle measures $(3x + 10)^\\circ$ and its vertical angle measures $(5x - 20)^\\circ$. What is $x$?",
       "choices": [
         {
@@ -577,6 +587,7 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [7],
       "prompt": "In the proof that vertical angles are equal, why does angle $1$ equal angle $3$?",
       "choices": [
         {
@@ -603,6 +614,7 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [7],
       "prompt": "Two lines cross. One angle measures $(4x + 8)^\\circ$ and an adjacent angle measures $(2x + 22)^\\circ$. What is $x$?",
       "choices": [
         {
@@ -629,6 +641,7 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [7],
       "prompt": "In the proof that vertical angles are equal, two lines cross and form angles $1$, $2$, $3$, and $4$ in order around the point. Why does angle $2$ equal angle $4$?",
       "choices": [
         {

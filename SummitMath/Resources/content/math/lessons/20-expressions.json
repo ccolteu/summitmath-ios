@@ -3,6 +3,7 @@
   "number": 20,
   "title": "Expressions",
   "unitId": "algebra",
+  "grades": [6],
   "summary": "Algebra starts with expressions: combinations of numbers, variables, and operations, with no equals sign. You will name variables, constants, terms, coefficients, and like terms, then evaluate an expression by substituting a number and using the order of operations.",
   "estimatedMinutes": 18,
   "objectives": [
@@ -69,6 +70,7 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "In the expression $5n - 8$, which letter is the variable?",
       "choices": [
         { "id": "a", "text": "$n$" },
@@ -83,6 +85,7 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "What is the coefficient of $y$ in the term $-y$?",
       "choices": [
         { "id": "a", "text": "$1$" },
@@ -97,6 +100,7 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "Which of the following is an algebraic expression, not an equation?",
       "choices": [
         { "id": "a", "text": "$2x + 9 = 15$" },
@@ -111,6 +115,7 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
+      "grades": [6],
       "prompt": "In the expression $4y + 7$, which number is the constant term?",
       "choices": [
         { "id": "a", "text": "$4$" },
@@ -125,6 +130,7 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "Which pair consists of like terms?",
       "choices": [
         { "id": "a", "text": "$3x$ and $3x^2$" },
@@ -139,6 +145,7 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "Evaluate $3x + 4$ when $x = 5$.",
       "choices": [
         { "id": "a", "text": "$19$" },
@@ -153,6 +160,7 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "A school store charges a $2$ dollar setup fee plus $3$ dollars per poster. The cost in dollars is $3p + 2$, where $p$ is the number of posters. What is the cost of $6$ posters?",
       "choices": [
         { "id": "a", "text": "$11$ dollars" },
@@ -167,6 +175,7 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "medium",
+      "grades": [6],
       "prompt": "Evaluate $5x - 3$ when $x = 4$.",
       "choices": [
         { "id": "a", "text": "$17$" },
@@ -181,6 +190,7 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [7],
       "prompt": "Evaluate $2x^2 - 5x + 1$ at $x = -3$.",
       "choices": [
         { "id": "a", "text": "$-32$" },
@@ -195,6 +205,7 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [7],
       "prompt": "In the expression $7m^2 - m + 4mn$, which statement is true?",
       "choices": [
         { "id": "a", "text": "The terms are $7m^2$, $-m$, and $4mn$, and $7m^2$ is like $-m$." },
@@ -209,6 +220,7 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [7],
       "prompt": "Evaluate $3x^2 - 2x + 4$ at $x = -2$.",
       "choices": [
         { "id": "a", "text": "$12$" },
@@ -223,6 +235,7 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
+      "grades": [7],
       "prompt": "Which statement about $2a^2 - 5a + a^2$ is true?",
       "choices": [
         { "id": "a", "text": "There are two like terms, $2a^2$ and $a^2$, and they can be combined." },
