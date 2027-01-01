@@ -1,16 +1,16 @@
 {
   "id": "place-value",
   "number": 1,
-  "title": "Digits, Place Value, and the Equals Sign",
+  "title": "Digits, Place Value, and the Equal Sign",
   "unitId": "number-sense",
   "grades": [6],
-  "summary": "A digit is one of the ten symbols 0 through 9, and its place in a numeral tells its value. Each place is worth ten times the place on its right. The equals sign says two amounts are the same, and a statement with an equals sign is an equation.",
+  "summary": "A digit is one of the ten symbols 0 through 9, and its place in a numeral tells its value. Each place is worth ten times the place on its right. The equal sign says two amounts are the same, and a statement with an equal sign is an equation.",
   "estimatedMinutes": 12,
   "objectives": [
     "Name the digits and tell a digit, a whole number, and a numeral apart.",
     "Find the place and the value of each digit in a whole number.",
     "Use the fact that each place is worth ten times the place on its right.",
-    "Decide whether a statement with an equals sign is a true or false equation."
+    "Decide whether a statement with an equal sign is a true or false equation."
   ],
   "theory": [
     {
@@ -25,8 +25,8 @@
     },
     {
       "kind": "definition",
-      "title": "The equals sign and an equation",
-      "body": "The sign $=$ is read “equals.” It means the amount on the left is the same amount as the amount on the right.\n\n$4 + 1 = 5$ is a true statement. $4 + 1 = 6$ is a false statement.\n\nA statement with an equals sign is called an **equation**. An equation can be true or false. The equals sign is a claim that the two sides name the same amount."
+      "title": "The equal sign and an equation",
+      "body": "The equal sign $=$ is read “is equal to.” It means the amount on the left is the same amount as the amount on the right.\n\n$4 + 1 = 5$ is a true statement. $4 + 1 = 6$ is a false statement.\n\nA statement with an equal sign is called an **equation**. An equation can be true or false. The equal sign is a claim that the two sides name the same amount."
     },
     {
       "kind": "note",
@@ -195,15 +195,15 @@
       "type": "multiple-choice",
       "difficulty": "hard",
       "grades": [6],
-      "prompt": "Maya says $4 + 7 = 12$ because she added $4 + 8$ by mistake. Which statement correctly uses the equals sign?",
+      "prompt": "Maya says $4 + 7 = 12$ because she added $4 + 8$ by mistake. Which statement correctly uses the equal sign?",
       "choices": [
-        { "id": "a", "text": "$4 + 7 = 12$ is true, because Maya wrote an equals sign." },
+        { "id": "a", "text": "$4 + 7 = 12$ is true, because Maya wrote an equal sign." },
         { "id": "b", "text": "$4 + 7 = 11$ is true, and $4 + 7 = 12$ is false." },
         { "id": "c", "text": "Both $4 + 7 = 11$ and $4 + 7 = 12$ are true, because both use digits." },
         { "id": "d", "text": "$4 + 7 = 11$ is false, because $11$ is an odd number." }
       ],
       "answerId": "b",
-      "explanation": "The equals sign means the amount on the left is the same amount as the amount on the right. $4 + 7 = 11$ is true because both sides name $11$. $4 + 7 = 12$ is false because $11$ and $12$ are different amounts. Writing an equals sign does not make a statement true. Whether a number is odd does not decide whether an equation is true."
+      "explanation": "The equal sign means the amount on the left is the same amount as the amount on the right. $4 + 7 = 11$ is true because both sides name $11$. $4 + 7 = 12$ is false because $11$ and $12$ are different amounts. Writing an equal sign does not make a statement true. Whether a number is odd does not decide whether an equation is true."
     },
     {
       "id": "q11",
@@ -233,7 +233,7 @@
         { "id": "d", "text": "$12 \\div 3 = 4$" }
       ],
       "answerId": "c",
-      "explanation": "An equation is a statement with an equals sign. It is false when the two sides name different amounts. $8 + 6 = 14$, not $15$, so $8 + 6 = 15$ is a false equation. The other three statements are true: $9 - 4 = 5$, $3 \\times 5 = 15$, and $12 \\div 3 = 4$."
+      "explanation": "An equation is a statement with an equal sign. It is false when the two sides name different amounts. $8 + 6 = 14$, not $15$, so $8 + 6 = 15$ is a false equation. The other three statements are true: $9 - 4 = 5$, $3 \\times 5 = 15$, and $12 \\div 3 = 4$."
     }
   ]
 }

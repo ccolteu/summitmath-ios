@@ -107,7 +107,7 @@
     }
   ],
   "lessons": [
-    { "id": "place-value", "number": 1, "title": "Digits, place value, and the equals sign", "unitId": "number-sense", "grades": [6], "file": "lessons/01-place-value.json" },
+    { "id": "place-value", "number": 1, "title": "Digits, place value, and the equal sign", "unitId": "number-sense", "grades": [6], "file": "lessons/01-place-value.json" },
     { "id": "four-operations", "number": 2, "title": "The four operations and their names", "unitId": "number-sense", "grades": [6], "file": "lessons/02-four-operations.json" },
     { "id": "properties", "number": 3, "title": "Properties of addition and multiplication", "unitId": "number-sense", "grades": [6], "file": "lessons/03-properties.json" },
     { "id": "order-of-operations", "number": 4, "title": "The order of operations", "unitId": "number-sense", "grades": [6], "file": "lessons/04-order-of-operations.json" },

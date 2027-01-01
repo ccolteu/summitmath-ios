@@ -4,7 +4,7 @@
   "title": "Expressions",
   "unitId": "algebra",
   "grades": [6],
-  "summary": "Algebra starts with expressions: combinations of numbers, variables, and operations, with no equals sign. You will name variables, constants, terms, coefficients, and like terms, then evaluate an expression by substituting a number and using the order of operations.",
+  "summary": "Algebra starts with expressions: combinations of numbers, variables, and operations, with no equal sign. You will name variables, constants, terms, coefficients, and like terms, then evaluate an expression by substituting a number and using the order of operations.",
   "estimatedMinutes": 18,
   "objectives": [
     "Identify variables, constants, terms, and coefficients in an algebraic expression.",
@@ -15,7 +15,7 @@
     {
       "kind": "definition",
       "title": "Variable, constant, and algebraic expression",
-      "body": "A **variable** is a letter that stands for a number. The number may be unknown, or it may be allowed to change from one use of the rule to the next. In $3x + 5$ the letter $x$ is the variable.\n\nA **constant** is a number that does not change, such as $7$ or $-2$.\n\nAn **algebraic expression** is a meaningful combination of numbers, variables, and operations. It has no equals sign. $3x + 5$ is an expression. $3x + 5 = 20$ is an equation, not merely an expression."
+      "body": "A **variable** is a letter that stands for a number. The number may be unknown, or it may be allowed to change from one use of the rule to the next. In $3x + 5$ the letter $x$ is the variable.\n\nA **constant** is a number that does not change, such as $7$ or $-2$.\n\nAn **algebraic expression** is a meaningful combination of numbers, variables, and operations. It has no equal sign. $3x + 5$ is an expression. $3x + 5 = 20$ is an equation, not merely an expression."
     },
     {
       "kind": "definition",
@@ -109,7 +109,7 @@
         { "id": "d", "text": "$2x = 6$" }
       ],
       "answerId": "b",
-      "explanation": "An algebraic expression is a combination of numbers, variables, and operations with no equals sign. $2x + 9$ has no equals sign, so it is an expression. Each of the other choices includes an equals sign, so each is an equation."
+      "explanation": "An algebraic expression is a combination of numbers, variables, and operations with no equal sign. $2x + 9$ has no equal sign, so it is an expression. Each of the other choices includes an equal sign, so each is an equation."
     },
     {
       "id": "q9",

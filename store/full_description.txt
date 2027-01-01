@@ -31,7 +31,7 @@ Home shows today's goal, the weekly streak, and the course map. Progress lists l
 WHAT THE 37 LESSONS COVER
 
 Numbers
-1. Digits, place value, and the equals sign
+1. Digits, place value, and the equal sign
 2. The four operations and their names
 3. Properties of addition and multiplication
 4. The order of operations
