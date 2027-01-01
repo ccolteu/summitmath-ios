@@ -40,6 +40,7 @@ func scoreDetail(misses: Int, saveMisses: Bool) -> String {
 struct SummitButton: View {
     var text: String
     var enabled: Bool = true
+    var color: Color = Palette.navy
     var action: () -> Void
 
     var body: some View {
@@ -50,7 +51,7 @@ struct SummitButton: View {
                 .frame(maxWidth: .infinity)
                 .padding(.vertical, 12)
                 .padding(.horizontal, 18)
-                .background(enabled ? Palette.navy : Palette.softNavy)
+                .background(enabled ? color : Palette.softNavy)
                 .clipShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
         }
         .disabled(!enabled)
@@ -60,6 +61,8 @@ struct SummitButton: View {
 
 struct SummitCard<Content: View>: View {
     var onClick: (() -> Void)? = nil
+    var background: Color = Palette.card
+    var border: Color = Palette.line
     @ViewBuilder var content: () -> Content
 
     var body: some View {
@@ -68,10 +71,10 @@ struct SummitCard<Content: View>: View {
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .padding(18)
-        .background(Palette.card)
+        .background(background)
         .overlay(
             RoundedRectangle(cornerRadius: 20, style: .continuous)
-                .stroke(Palette.line, lineWidth: 1)
+                .stroke(border, lineWidth: 1)
         )
         .clipShape(RoundedRectangle(cornerRadius: 20, style: .continuous))
 
@@ -184,7 +187,7 @@ struct StatPill: View {
         }
         .padding(.horizontal, 14)
         .padding(.vertical, 10)
-        .frame(maxWidth: .infinity, alignment: .leading)
+        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
         .background(Palette.softNavy)
         .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
     }
@@ -222,10 +225,11 @@ struct TwoStats: View {
     var rightLabel: String
     var rightValue: String
     var body: some View {
-        HStack(spacing: 10) {
+        HStack(alignment: .top, spacing: 10) {
             StatPill(label: leftLabel, value: leftValue)
             StatPill(label: rightLabel, value: rightValue)
         }
+        .fixedSize(horizontal: false, vertical: true)
     }
 }
 

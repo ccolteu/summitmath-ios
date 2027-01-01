@@ -123,7 +123,12 @@ struct RootView: View {
             ParentScreen(model: model, onBack: { path.wrappedValue.removeLast() })
                 .navigationBarHidden(true)
         case .profile:
-            ProfileScreen(model: model, firstRun: false, onDone: { path.wrappedValue.removeLast() })
+            ProfileScreen(
+                model: model,
+                firstRun: false,
+                onDone: { path.wrappedValue.removeLast() },
+                onOpenLesson: { path.wrappedValue.append(.lesson($0)) }
+            )
                 .navigationBarHidden(true)
         }
     }

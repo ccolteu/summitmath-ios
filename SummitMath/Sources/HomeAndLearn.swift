@@ -70,18 +70,20 @@ struct HomeScreen: View {
                 todayCard(todayCount: todayCount, goalProgress: goalProgress, progress: progress)
                 weekCard(progress: progress, weekDays: weekDays, practicedDays: practicedDays)
                 courseMapCard(loaded: loaded, completion: completion, unitPath: unitPath, progress: progress)
-                HStack(alignment: .top, spacing: 12) {
-                    let lastQuiz = progress.lastSets["all"]
-                    SummitCard(onClick: onOpenWarmup) {
-                        Text("Warm-up").font(.system(size: 16, weight: .semibold)).foregroundColor(Palette.ink)
-                        Text(progress.missed.isEmpty ? "A short set to start" : "From recent misses")
-                            .foregroundColor(Palette.muted)
-                    }
-                    SummitCard(onClick: onOpenPractice) {
-                        Text("Quiz").font(.system(size: 16, weight: .semibold)).foregroundColor(Palette.ink)
-                        Text(lastQuiz.map { "Last score: \($0.score)/\($0.total)" } ?? "12 questions")
-                            .foregroundColor(Palette.muted)
-                    }
+                SummitCard(onClick: onOpenWarmup) {
+                    Text("Warm-up").font(.system(size: 20, weight: .semibold)).foregroundColor(Palette.ink)
+                    WarmupBanner().padding(.top, 10)
+                    Text(progress.missed.isEmpty ? "A short set to start" : "From recent misses")
+                        .foregroundColor(Palette.muted)
+                        .padding(.top, 10)
+                }
+                let lastQuiz = progress.lastSets["all"]
+                SummitCard(onClick: onOpenPractice) {
+                    Text("Quiz").font(.system(size: 20, weight: .semibold)).foregroundColor(Palette.ink)
+                    QuizBanner().padding(.top, 10)
+                    Text(lastQuiz.map { "Last score: \($0.score)/\($0.total)" } ?? "12 questions")
+                        .foregroundColor(Palette.muted)
+                        .padding(.top, 10)
                 }
                 SummitButton(text: "Parent check-in", action: onOpenParent)
             }
@@ -104,13 +106,19 @@ struct HomeScreen: View {
             if remaining > 0 { return "\(remaining) questions left for today's goal" }
             return continueLesson?.title ?? "Lesson 1"
         }()
-        let unitTitle = unit?.title ?? "Numbers"
+        let continueUnitId = continueLesson?.unitId ?? loaded.units.first?.id ?? ""
+        let unitTitle = unit.map { worldTitle($0.id) } ?? "Numbers World"
         let unitLine = leftInUnit == 1 ? "\(unitTitle) (1 lesson left)" : "\(unitTitle) (\(leftInUnit) lessons left)"
-        return SummitCard(onClick: { if let id = continueLesson?.id { onOpenLesson(id) } else { onOpenLearn() } }) {
+        return SummitCard(
+            onClick: { if let id = continueLesson?.id { onOpenLesson(id) } else { onOpenLearn() } },
+            background: continueLook.soft,
+            border: continueLook.color
+        ) {
             SectionLabel(text: "Next")
-            Text(headline).font(.system(size: 20, weight: .semibold)).foregroundColor(Palette.ink)
+            WorldBanner(unitId: continueUnitId, height: 108)
+            Text(headline).font(.system(size: 20, weight: .semibold)).foregroundColor(Palette.ink).padding(.top, 12)
             Text(unitLine).foregroundColor(continueLook.color).padding(.top, 6)
-            SummitButton(text: "Start") {
+            SummitButton(text: "Start", color: continueLook.color) {
                 if let id = continueLesson?.id { onOpenLesson(id) } else { onOpenLearn() }
             }
             .padding(.top, 12)
@@ -125,8 +133,8 @@ struct HomeScreen: View {
         }()
         return SummitCard(onClick: onOpenTest) {
             SectionLabel(text: "New test every week")
-            Text("Timed test").font(.system(size: 20, weight: .semibold)).foregroundColor(Palette.ink)
-            Text(weekLabel).foregroundColor(Palette.navy).padding(.top, 6)
+            ChallengeBanner()
+            Text("Timed test - \(weekLabel)").font(.system(size: 20, weight: .semibold)).foregroundColor(Palette.ink).padding(.top, 12)
             Text(weeklyTestCountdownLine()).foregroundColor(Palette.muted).padding(.top, 6)
             if let lastTest {
                 Text("Last score: \(lastTest.score)/\(lastTest.total)").foregroundColor(Palette.muted).padding(.top, 6)
@@ -138,6 +146,7 @@ struct HomeScreen: View {
     private func todayCard(todayCount: Int, goalProgress: Double, progress: CourseProgress) -> some View {
         SummitCard {
             Text("Today").font(.system(size: 20, weight: .semibold)).foregroundColor(Palette.ink)
+            TodayBanner().padding(.top, 10)
             if todayCount >= dailyGoal {
                 Text("\(todayCount) answered · goal reached").padding(.top, 8)
             } else {
@@ -161,15 +170,17 @@ struct HomeScreen: View {
     private func weekCard(progress: CourseProgress, weekDays: [(String, String)], practicedDays: Set<String>) -> some View {
         SummitCard {
             Text("This week").font(.system(size: 20, weight: .semibold)).foregroundColor(Palette.ink)
-            Text("\(daysPracticedThisWeek(progress)) of 7 days practiced").foregroundColor(Palette.muted).padding(.top, 8)
+            WeekBanner().padding(.top, 10)
+            Text("\(daysPracticedThisWeek(progress)) of 7 days practiced").foregroundColor(Palette.muted).padding(.top, 10)
             WeekStrip(days: weekDays, practiced: practicedDays).padding(.top, 12)
         }
     }
 
     private func courseMapCard(loaded: Course, completion: Double, unitPath: [(String, Bool)], progress: CourseProgress) -> some View {
         SummitCard(onClick: onOpenProgress) {
-            Text("Course map").font(.system(size: 20, weight: .semibold)).foregroundColor(Palette.ink)
-            Text("\(loaded.units.count) units · \(loaded.lessons.count) lessons").padding(.top, 8)
+            Text("Progress").font(.system(size: 20, weight: .semibold)).foregroundColor(Palette.ink)
+            MathWorldBanner().padding(.top, 10)
+            Text("\(loaded.units.count) worlds · \(loaded.lessons.count) lessons").padding(.top, 12)
             ProgressBar(value: completion).padding(.top, 10)
             UnitPathStrip(units: unitPath).padding(.top, 12)
             TwoStats(
@@ -207,6 +218,8 @@ struct LearnScreen: View {
                                 lessonRow(lesson)
                             }
                         } else {
+                            let continueId = model.progress.lastLessonId ?? loaded.lessons.first?.id
+                            let hereUnitId = loaded.lessons.first { $0.id == continueId }?.unitId
                             ForEach(Array(loaded.units.enumerated()), id: \.element.id) { index, unit in
                                 let look = unitLook(unit.id)
                                 let unitLessons = loaded.lessons.filter { $0.unitId == unit.id }
@@ -218,16 +231,20 @@ struct LearnScreen: View {
                                     guard let first, let last else { return "No lessons" }
                                     return first == last ? "Lesson \(first)" : "Lessons \(first)-\(last)"
                                 }()
-                                CoursePathStop(
-                                    look: look,
-                                    title: unit.title,
+                                WorldMapStop(
+                                    unitId: unit.id,
+                                    title: worldTitle(unit.id),
                                     subtitle: "\(lessonRange) · \(unit.description)",
                                     progress: unitProgress,
                                     done: done,
-                                    last: index == loaded.units.count - 1,
+                                    here: unit.id == hereUnitId,
+                                    alignEnd: index % 2 == 1,
                                     grades: unitGrades(unitLessons),
                                     onClick: { onOpenUnit(unit.id) }
                                 )
+                                if index != loaded.units.count - 1 {
+                                    WorldPathJoin(color: look.color)
+                                }
                             }
                         }
                     }
@@ -267,10 +284,11 @@ struct UnitScreen: View {
             if let loaded = model.course, let unit = loaded.units.first(where: { $0.id == unitId }) {
                 let look = unitLook(unit.id)
                 let lessons = loaded.lessons.filter { $0.unitId == unitId }
-                ScreenBar(title: unit.title, titleColor: look.color, onBack: onBack)
+                ScreenBar(title: worldTitle(unit.id), titleColor: look.color, onBack: onBack)
                 ScrollView {
                     VStack(alignment: .leading, spacing: 0) {
-                        Text(unit.description).foregroundColor(Palette.muted).padding(.bottom, 16)
+                        WorldBanner(unitId: unit.id)
+                        Text(unit.description).foregroundColor(Palette.muted).padding(.top, 14).padding(.bottom, 16)
                         ForEach(Array(lessons.enumerated()), id: \.element.id) { index, lesson in
                             let done = lessonCompletion(model.progress.lessons[lesson.id]) >= 1
                             CoursePathStop(

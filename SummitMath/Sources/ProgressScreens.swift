@@ -13,6 +13,7 @@ struct ProgressScreen: View {
                 let practicedDays = Set(weekDays.map(\.0).filter { practicedOn(model.progress, $0) })
                 ScrollView {
                     VStack(alignment: .leading, spacing: 12) {
+                        MathWorldBanner()
                         SummitCard {
                             Text("This week").font(.system(size: 20, weight: .semibold)).foregroundColor(Palette.ink)
                             Text("\(daysPracticedThisWeek(model.progress)) of 7 days practiced").foregroundColor(Palette.muted).padding(.top, 8)
@@ -24,11 +25,12 @@ struct ProgressScreen: View {
                         )
                         ForEach(loaded.units) { unit in
                             let look = unitLook(unit.id)
-                            HStack(spacing: 10) {
-                                UnitDot(look: look, filled: true, label: "", size: 18)
-                                Text(unit.title).font(.system(size: 16, weight: .semibold)).foregroundColor(look.color)
-                            }
-                            .padding(.top, 8)
+                            WorldBanner(unitId: unit.id, height: 112)
+                                .padding(.top, 8)
+                            Text(worldTitle(unit.id))
+                                .font(.system(size: 16, weight: .semibold))
+                                .foregroundColor(look.color)
+                                .padding(.top, 10)
                             ForEach(loaded.lessons.filter { $0.unitId == unit.id }) { lessonRef in
                                 let lessonProgress = model.progress.lessons[lessonRef.id]
                                 SummitCard(onClick: { onOpenLesson(lessonRef.id) }) {
@@ -195,6 +197,7 @@ struct ProfileScreen: View {
     @ObservedObject var model: AppModel
     var firstRun: Bool
     var onDone: () -> Void
+    var onOpenLesson: ((String) -> Void)? = nil
     @State private var name = ""
     @State private var avatarId = "star"
 
@@ -231,6 +234,25 @@ struct ProfileScreen: View {
                             StudentAvatar(avatarId: option.id, size: 52, locked: true, showLockBadge: false)
                             Text(avatarUnlockHint(option.id) ?? "").foregroundColor(Palette.muted)
                         }
+                    }
+                    if !firstRun, let loaded = model.course, let onOpenLesson {
+                        SkillPath(
+                            worlds: loaded.units.map { unit in
+                                SkillWorld(
+                                    unitId: unit.id,
+                                    title: worldTitle(unit.id),
+                                    lessons: loaded.lessons.filter { $0.unitId == unit.id }.map { lesson in
+                                        SkillLesson(
+                                            id: lesson.id,
+                                            number: lesson.number,
+                                            done: lessonCompletion(model.progress.lessons[lesson.id]) >= 1
+                                        )
+                                    }
+                                )
+                            },
+                            onOpenLesson: onOpenLesson
+                        )
+                        .padding(.top, 8)
                     }
                     SummitButton(text: "Save", enabled: !cleaned.isEmpty && selectedUnlocked) {
                         model.saveProfile(name: cleaned, avatarId: avatarId)

@@ -10,6 +10,7 @@ struct PracticeHubScreen: View {
             if let loaded = model.course {
                 ScrollView {
                     VStack(alignment: .leading, spacing: 12) {
+                        QuizBanner()
                         let last = model.progress.lastSets["all"]
                         SummitCard(onClick: { onStart(nil) }) {
                             Text("Mixed quiz").font(.system(size: 20, weight: .semibold)).foregroundColor(Palette.ink)
@@ -56,6 +57,11 @@ struct PracticeSessionScreen: View {
         }()
         VStack(spacing: 0) {
             ScreenBar(title: unitId == "warmup" ? "Warm-up" : "Quiz set", onBack: onBack)
+            if unitId == "warmup" {
+                WarmupBanner()
+                    .padding(.horizontal, 20)
+                    .padding(.top, 8)
+            }
             if let error {
                 CenterMessage { Text(error) }
             } else if items == nil {
@@ -104,15 +110,16 @@ struct TestScreen: View {
         let minutes = model.weeklyTest?.minutes ?? model.course?.testInfo?.minutes ?? 45
         let questionCount = model.weeklyTest?.questions.count ?? model.course?.testInfo?.questions ?? 34
         VStack(spacing: 0) {
-            ScreenBar(title: "Timed test")
             ScrollView {
                 VStack(alignment: .leading, spacing: 12) {
+                    ChallengeBanner()
                     let last = model.progress.tests.first
+                    let weekLabel = model.weeklyTest?.resolvedWeekYearLabel() ?? {
+                        let pair = currentDisplayWeekYear()
+                        return "Week \(pair.0), \(pair.1)"
+                    }()
                     SummitCard {
-                        Text("Timed practice").font(.system(size: 20, weight: .semibold)).foregroundColor(Palette.ink)
-                        if let label = model.weeklyTest?.resolvedWeekYearLabel() {
-                            Text(label).foregroundColor(Palette.navy).padding(.top, 8)
-                        }
+                        Text("Timed test - \(weekLabel)").font(.system(size: 20, weight: .semibold)).foregroundColor(Palette.ink)
                         Text(weeklyTestCountdownLine()).foregroundColor(Palette.muted).padding(.top, 8)
                         Text("\(questionCount) questions · \(minutes) minutes · 4 choices each").foregroundColor(Palette.muted).padding(.top, 8)
                         Text("Work at a steady pace. There is no penalty for guessing, so answer every question.").padding(.top, 8)
@@ -147,18 +154,24 @@ struct TestRunScreen: View {
 
     var body: some View {
         let minutes = model.weeklyTest?.minutes ?? model.course?.testInfo?.minutes ?? 45
+        let weekLabel = model.weeklyTest?.resolvedWeekYearLabel() ?? {
+            let pair = currentDisplayWeekYear()
+            return "Week \(pair.0), \(pair.1)"
+        }()
         VStack(spacing: 0) {
-            ScreenBar(title: "Timed test")
             if items == nil {
+                ScreenBar(title: "Timed test - \(weekLabel)")
                 CenterMessage { ProgressView() }
             } else if items?.isEmpty == true {
+                ScreenBar(title: "Timed test - \(weekLabel)")
                 CenterMessage { Text("Add lesson practice questions before taking a test.") }
             } else if let items {
                 QuestionSession(
                     model: model,
                     items: items,
                     timedSeconds: minutes * 60,
-                    setLabel: model.weeklyTest?.resolvedWeekYearLabel(),
+                    setLabel: nil,
+                    headerTitle: "Timed test - \(weekLabel)",
                     resultTitle: model.weeklyTest?.resolvedWeekYearLabel() ?? "Timed test",
                     lastScore: previousTest?.score,
                     lastTotal: previousTest?.total,
@@ -181,6 +194,7 @@ struct QuestionSession: View {
     var items: [PracticeItem]
     var timedSeconds: Int?
     var setLabel: String?
+    var headerTitle: String? = nil
     var resultTitle: String
     var saveMissesForWarmup: Bool = true
     var lastScore: Int?
@@ -267,7 +281,23 @@ struct QuestionSession: View {
     }
 
     private func questionView(_ item: PracticeItem) -> some View {
-        ScrollView {
+        VStack(spacing: 0) {
+            if let headerTitle, !headerTitle.isEmpty {
+                HStack(alignment: .center, spacing: 12) {
+                    Text(headerTitle)
+                        .font(.system(size: 20, weight: .semibold))
+                        .foregroundColor(Palette.ink)
+                    Spacer()
+                    if timedSeconds != nil {
+                        Text(formatClock(remaining))
+                            .font(.system(size: 28, weight: .bold))
+                            .foregroundColor(Palette.ink)
+                    }
+                }
+                .padding(.horizontal, 20)
+                .padding(.vertical, 12)
+            }
+            ScrollView {
             VStack(alignment: .leading, spacing: 12) {
                 HStack {
                     Text("Question \(index + 1) of \(items.count)").foregroundColor(Palette.muted)
@@ -279,9 +309,6 @@ struct QuestionSession: View {
                 }
                 if let setLabel, !setLabel.isEmpty {
                     Text(setLabel).foregroundColor(Palette.navy)
-                }
-                if timedSeconds != nil {
-                    Text(formatClock(remaining)).font(.system(size: 16, weight: .semibold)).foregroundColor(Palette.ink)
                 }
                 MathText(text: item.exercise.prompt, textSize: 18).padding(.top, 8)
                 if let figure = item.exercise.figure {
@@ -310,6 +337,7 @@ struct QuestionSession: View {
                 }
             }
             .padding(20)
+            }
         }
     }
 }

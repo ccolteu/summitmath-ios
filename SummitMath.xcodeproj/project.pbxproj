@@ -21,6 +21,7 @@
 		8360F373C1CA4C6682DEF0F9 /* ProgressScreens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AD97460CEE44735BB175995 /* ProgressScreens.swift */; };
 		19404727407C45DAB753859B /* SummitMathApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30FFCEF7FA0849029BA2C1F3 /* SummitMathApp.swift */; };
 		EB50A5EAE4E14F69A45E611F /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F0A241978F84280B158B037 /* Theme.swift */; };
+		A1B2C3D4E5F60718293A4B5C /* WorldArt.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2C3D4E5F60718293A4B5C6D /* WorldArt.swift */; };
 		6F12D42E93894F4F96DCC6C5 /* content in Resources */ = {isa = PBXBuildFile; fileRef = 8CFDBF0C83DA45679F6073A1 /* content */; };
 		D5F97F3CBC1E4C148591F5F8 /* katex in Resources */ = {isa = PBXBuildFile; fileRef = 2E1CB1447C284EC5AF9A6050 /* katex */; };
 		56866C33BBC3425DA4EBB6DE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CB40F6CD8330441DB76CD4B0 /* Assets.xcassets */; };
@@ -41,6 +42,7 @@
 		0AD97460CEE44735BB175995 /* ProgressScreens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressScreens.swift; sourceTree = "<group>"; };
 		30FFCEF7FA0849029BA2C1F3 /* SummitMathApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SummitMathApp.swift; sourceTree = "<group>"; };
 		0F0A241978F84280B158B037 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		B2C3D4E5F60718293A4B5C6D /* WorldArt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorldArt.swift; sourceTree = "<group>"; };
 		8CFDBF0C83DA45679F6073A1 /* content */ = {isa = PBXFileReference; lastKnownFileType = folder; path = content; sourceTree = "<group>"; };
 		2E1CB1447C284EC5AF9A6050 /* katex */ = {isa = PBXFileReference; lastKnownFileType = folder; path = katex; sourceTree = "<group>"; };
 		CB40F6CD8330441DB76CD4B0 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
@@ -76,6 +78,7 @@
 				0AD97460CEE44735BB175995 /* ProgressScreens.swift */,
 				30FFCEF7FA0849029BA2C1F3 /* SummitMathApp.swift */,
 				0F0A241978F84280B158B037 /* Theme.swift */,
+				B2C3D4E5F60718293A4B5C6D /* WorldArt.swift */,
 			);
 			path = Sources;
 			sourceTree = "<group>";
@@ -196,6 +199,7 @@
 				8360F373C1CA4C6682DEF0F9 /* ProgressScreens.swift in Sources */,
 				19404727407C45DAB753859B /* SummitMathApp.swift in Sources */,
 				EB50A5EAE4E14F69A45E611F /* Theme.swift in Sources */,
+				A1B2C3D4E5F60718293A4B5C /* WorldArt.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
