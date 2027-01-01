@@ -3,7 +3,9 @@
   "number": 3,
   "title": "Properties of Addition and Multiplication",
   "unitId": "number-sense",
-  "grades": [6],
+  "grades": [
+    6
+  ],
   "summary": "Addition and multiplication can be reordered and regrouped without changing the result. Adding 0 or multiplying by 1 leaves a number unchanged, and any number times 0 is 0. The distributive property says multiplying a sum multiplies each addend, and a rectangle proof shows why that is true.",
   "estimatedMinutes": 18,
   "objectives": [
@@ -71,6 +73,52 @@
         "$280 + 42 = 322$."
       ],
       "answer": "$322$"
+    },
+    {
+      "id": "ex-121",
+      "title": "Example 121. Commutative property",
+      "prompt": "Show that $8 + 15 = 15 + 8$, and that $6 \\times 9 = 9 \\times 6$.",
+      "steps": [
+        "The commutative property says you may swap the order of addends, or of factors, and the result does not change.",
+        "$8 + 15 = 23$ and $15 + 8 = 23$. The sums are equal.",
+        "$6 \\times 9 = 54$ and $9 \\times 6 = 54$. The products are equal.",
+        "Subtraction does not have this property: $15 - 8 = 7$, but $8 - 15$ is not $7$."
+      ],
+      "answer": "Both pairs are equal: $23$ and $54$."
+    },
+    {
+      "id": "ex-122",
+      "title": "Example 122. Associative property",
+      "prompt": "Compute $(7 + 5) + 9$ and $7 + (5 + 9)$. Then compute $(2 \\times 3) \\times 4$ and $2 \\times (3 \\times 4)$.",
+      "steps": [
+        "The associative property says the grouping of three addends, or of three factors, does not change the result.",
+        "$(7 + 5) + 9 = 12 + 9 = 21$. And $7 + (5 + 9) = 7 + 14 = 21$. The sums match.",
+        "$(2 \\times 3) \\times 4 = 6 \\times 4 = 24$. And $2 \\times (3 \\times 4) = 2 \\times 12 = 24$. The products match."
+      ],
+      "answer": "Both addition groupings give $21$. Both multiplication groupings give $24$."
+    },
+    {
+      "id": "ex-123",
+      "title": "Example 123. Identity and zero product",
+      "prompt": "Compute $19 + 0$, $19 \\times 1$, and $19 \\times 0$.",
+      "steps": [
+        "Adding $0$ does not change a number. $0$ is the additive identity, so $19 + 0 = 19$.",
+        "Multiplying by $1$ does not change a number. $1$ is the multiplicative identity, so $19 \\times 1 = 19$.",
+        "The zero product property says a number times $0$ is $0$. So $19 \\times 0 = 0$."
+      ],
+      "answer": "$19$, $19$, and $0$"
+    },
+    {
+      "id": "ex-124",
+      "title": "Example 124. Distributive property with subtraction",
+      "prompt": "Compute $8 \\times 47$ by writing $47$ as $50 - 3$.",
+      "steps": [
+        "The distributive property also works for subtraction: $a(b - c) = ab - ac$.",
+        "Write $47 = 50 - 3$. Then $8 \\times 47 = 8 \\times (50 - 3) = 8 \\times 50 - 8 \\times 3$.",
+        "$8 \\times 50 = 400$ and $8 \\times 3 = 24$. Subtract: $400 - 24 = 376$.",
+        "Check by breaking $47$ as $40 + 7$: $8 \\times 40 + 8 \\times 7 = 320 + 56 = 376$."
+      ],
+      "answer": "$376$"
     }
   ],
   "exercises": [
@@ -78,13 +126,27 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Which equation shows the commutative property of addition?",
       "choices": [
-        { "id": "a", "text": "$8 + 3 = 3 + 8$" },
-        { "id": "b", "text": "$(8 + 3) + 2 = 8 + (3 + 2)$" },
-        { "id": "c", "text": "$8 + 0 = 8$" },
-        { "id": "d", "text": "$8 \\times 1 = 8$" }
+        {
+          "id": "a",
+          "text": "$8 + 3 = 3 + 8$"
+        },
+        {
+          "id": "b",
+          "text": "$(8 + 3) + 2 = 8 + (3 + 2)$"
+        },
+        {
+          "id": "c",
+          "text": "$8 + 0 = 8$"
+        },
+        {
+          "id": "d",
+          "text": "$8 \\times 1 = 8$"
+        }
       ],
       "answerId": "a",
       "explanation": "The commutative property says you may swap the order of the numbers you are adding: $a + b = b + a$. So $8 + 3 = 3 + 8$. Choice $b$ is the associative property, which changes grouping. Choice $c$ is the identity property for addition. Choice $d$ is the identity property for multiplication."
@@ -93,13 +155,27 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "What is $14 \\times 0$?",
       "choices": [
-        { "id": "a", "text": "$14$" },
-        { "id": "b", "text": "$1$" },
-        { "id": "c", "text": "$0$" },
-        { "id": "d", "text": "$140$" }
+        {
+          "id": "a",
+          "text": "$14$"
+        },
+        {
+          "id": "b",
+          "text": "$1$"
+        },
+        {
+          "id": "c",
+          "text": "$0$"
+        },
+        {
+          "id": "d",
+          "text": "$140$"
+        }
       ],
       "answerId": "c",
       "explanation": "The zero product property says $a \\times 0 = 0$. A number of empty groups is empty, so $14 \\times 0 = 0$. Choice $a$ uses the identity property as if the factor were $1$. Choice $b$ confuses the product with the multiplicative identity. Choice $d$ treats the $0$ as if it were a placeholder that does not change the $14$."
@@ -108,13 +184,27 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Which number is the additive identity?",
       "choices": [
-        { "id": "a", "text": "$1$" },
-        { "id": "b", "text": "$0$" },
-        { "id": "c", "text": "$10$" },
-        { "id": "d", "text": "$2$" }
+        {
+          "id": "a",
+          "text": "$1$"
+        },
+        {
+          "id": "b",
+          "text": "$0$"
+        },
+        {
+          "id": "c",
+          "text": "$10$"
+        },
+        {
+          "id": "d",
+          "text": "$2$"
+        }
       ],
       "answerId": "b",
       "explanation": "Adding $0$ does not change a number: $a + 0 = a$. The number $0$ is the additive identity. The number $1$ is the multiplicative identity, because $a \\times 1 = a$. The numbers $10$ and $2$ are neither identity."
@@ -123,13 +213,27 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Which number is the multiplicative identity?",
       "choices": [
-        { "id": "a", "text": "$0$" },
-        { "id": "b", "text": "$1$" },
-        { "id": "c", "text": "$10$" },
-        { "id": "d", "text": "$-1$" }
+        {
+          "id": "a",
+          "text": "$0$"
+        },
+        {
+          "id": "b",
+          "text": "$1$"
+        },
+        {
+          "id": "c",
+          "text": "$10$"
+        },
+        {
+          "id": "d",
+          "text": "$-1$"
+        }
       ],
       "answerId": "b",
       "explanation": "The multiplicative identity is $1$, because any number times $1$ stays the same: $a \\times 1 = a$. The additive identity is $0$, because $a + 0 = a$. Multiplying by $0$ gives $0$, not the original number."
@@ -138,13 +242,27 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Which equation shows the associative property of multiplication?",
       "choices": [
-        { "id": "a", "text": "$5 \\times 9 = 9 \\times 5$" },
-        { "id": "b", "text": "$5 \\times (9 + 2) = 5 \\times 9 + 5 \\times 2$" },
-        { "id": "c", "text": "$(5 \\times 9) \\times 2 = 5 \\times (9 \\times 2)$" },
-        { "id": "d", "text": "$5 \\times 9 = 45$" }
+        {
+          "id": "a",
+          "text": "$5 \\times 9 = 9 \\times 5$"
+        },
+        {
+          "id": "b",
+          "text": "$5 \\times (9 + 2) = 5 \\times 9 + 5 \\times 2$"
+        },
+        {
+          "id": "c",
+          "text": "$(5 \\times 9) \\times 2 = 5 \\times (9 \\times 2)$"
+        },
+        {
+          "id": "d",
+          "text": "$5 \\times 9 = 45$"
+        }
       ],
       "answerId": "c",
       "explanation": "The associative property says the grouping of three factors does not change the product: $(a \\times b) \\times c = a \\times (b \\times c)$. So $(5 \\times 9) \\times 2 = 5 \\times (9 \\times 2)$. Choice $a$ is the commutative property. Choice $b$ is the distributive property. Choice $d$ is just a computed product."
@@ -153,13 +271,27 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Use the distributive property to rewrite $6 \\times (20 + 3)$.",
       "choices": [
-        { "id": "a", "text": "$6 \\times 20 + 3$" },
-        { "id": "b", "text": "$6 \\times 20 + 6 \\times 3$" },
-        { "id": "c", "text": "$6 + 20 \\times 6 + 3$" },
-        { "id": "d", "text": "$6 \\times 20 \\times 6 \\times 3$" }
+        {
+          "id": "a",
+          "text": "$6 \\times 20 + 3$"
+        },
+        {
+          "id": "b",
+          "text": "$6 \\times 20 + 6 \\times 3$"
+        },
+        {
+          "id": "c",
+          "text": "$6 + 20 \\times 6 + 3$"
+        },
+        {
+          "id": "d",
+          "text": "$6 \\times 20 \\times 6 \\times 3$"
+        }
       ],
       "answerId": "b",
       "explanation": "The distributive property says $a(b + c) = ab + ac$. So $6 \\times (20 + 3) = 6 \\times 20 + 6 \\times 3$. Choice $a$ multiplies only the first addend by $6$. Choice $c$ adds $6$ instead of multiplying the sum. Choice $d$ multiplies the two products instead of adding them."
@@ -168,13 +300,27 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "A rectangle has width $4$ and length $9 + 5$. The distributive proof cuts the rectangle into two smaller rectangles. What are the areas of those two smaller rectangles?",
       "choices": [
-        { "id": "a", "text": "$4 \\times 9 = 36$ and $4 \\times 5 = 20$" },
-        { "id": "b", "text": "$4 + 9 = 13$ and $4 + 5 = 9$" },
-        { "id": "c", "text": "$9 \\times 5 = 45$ and $4 \\times 4 = 16$" },
-        { "id": "d", "text": "$4 \\times 9 = 36$ and $5 \\times 5 = 25$" }
+        {
+          "id": "a",
+          "text": "$4 \\times 9 = 36$ and $4 \\times 5 = 20$"
+        },
+        {
+          "id": "b",
+          "text": "$4 + 9 = 13$ and $4 + 5 = 9$"
+        },
+        {
+          "id": "c",
+          "text": "$9 \\times 5 = 45$ and $4 \\times 4 = 16$"
+        },
+        {
+          "id": "d",
+          "text": "$4 \\times 9 = 36$ and $5 \\times 5 = 25$"
+        }
       ],
       "answerId": "a",
       "explanation": "The large rectangle has width $4$ and length $9 + 5$, so its area is $4(9 + 5)$. Cutting it into one rectangle of length $9$ and one of length $5$ gives areas $4 \\times 9 = 36$ and $4 \\times 5 = 20$. Those areas add to $56$, which matches $4 \\times 14$. Choice $b$ adds lengths instead of finding areas. Choice $c$ multiplies the two length pieces. Choice $d$ uses $5$ as both dimensions of the second rectangle."
@@ -183,13 +329,27 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Which equation shows the commutative property of multiplication?",
       "choices": [
-        { "id": "a", "text": "$4 \\times 7 = 7 \\times 4$" },
-        { "id": "b", "text": "$(4 \\times 7) \\times 2 = 4 \\times (7 \\times 2)$" },
-        { "id": "c", "text": "$4 \\times (7 + 2) = 4 \\times 7 + 4 \\times 2$" },
-        { "id": "d", "text": "$4 \\times 1 = 4$" }
+        {
+          "id": "a",
+          "text": "$4 \\times 7 = 7 \\times 4$"
+        },
+        {
+          "id": "b",
+          "text": "$(4 \\times 7) \\times 2 = 4 \\times (7 \\times 2)$"
+        },
+        {
+          "id": "c",
+          "text": "$4 \\times (7 + 2) = 4 \\times 7 + 4 \\times 2$"
+        },
+        {
+          "id": "d",
+          "text": "$4 \\times 1 = 4$"
+        }
       ],
       "answerId": "a",
       "explanation": "The commutative property of multiplication says the order of the factors can change: $a \\times b = b \\times a$. So $4 \\times 7 = 7 \\times 4$. The grouping change $(4 \\times 7) \\times 2 = 4 \\times (7 \\times 2)$ is the associative property, not the commutative property."
@@ -198,13 +358,27 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Compute $8 \\times 37$ by breaking $37$ apart.",
       "choices": [
-        { "id": "a", "text": "$240$" },
-        { "id": "b", "text": "$296$" },
-        { "id": "c", "text": "$256$" },
-        { "id": "d", "text": "$45$" }
+        {
+          "id": "a",
+          "text": "$240$"
+        },
+        {
+          "id": "b",
+          "text": "$296$"
+        },
+        {
+          "id": "c",
+          "text": "$256$"
+        },
+        {
+          "id": "d",
+          "text": "$45$"
+        }
       ],
       "answerId": "b",
       "explanation": "Write $37 = 30 + 7$. By the distributive property, $8 \\times 37 = 8 \\times 30 + 8 \\times 7 = 240 + 56 = 296$. Choice $a$ stops after $8 \\times 30$. Choice $c$ computes $8 \\times 32$ by using $30 + 2$ instead of $30 + 7$. Choice $d$ adds $8 + 37$."
@@ -213,13 +387,27 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Which computation correctly uses $a(b - c) = ab - ac$ for $9 \\times (50 - 2)$?",
       "choices": [
-        { "id": "a", "text": "$9 \\times 50 - 2 = 450 - 2 = 448$" },
-        { "id": "b", "text": "$9 \\times 50 - 9 \\times 2 = 450 - 18 = 432$" },
-        { "id": "c", "text": "$9 \\times 50 + 9 \\times 2 = 450 + 18 = 468$" },
-        { "id": "d", "text": "$9 \\times 50 - 9 \\times 2 = 450 - 18 = 468$" }
+        {
+          "id": "a",
+          "text": "$9 \\times 50 - 2 = 450 - 2 = 448$"
+        },
+        {
+          "id": "b",
+          "text": "$9 \\times 50 - 9 \\times 2 = 450 - 18 = 432$"
+        },
+        {
+          "id": "c",
+          "text": "$9 \\times 50 + 9 \\times 2 = 450 + 18 = 468$"
+        },
+        {
+          "id": "d",
+          "text": "$9 \\times 50 - 9 \\times 2 = 450 - 18 = 468$"
+        }
       ],
       "answerId": "b",
       "explanation": "The distributive property also says $a(b - c) = ab - ac$ when $b - c$ makes sense. So $9 \\times (50 - 2) = 9 \\times 50 - 9 \\times 2 = 450 - 18 = 432$. Check: $50 - 2 = 48$, and $9 \\times 48 = 432$. Choice $a$ subtracts $2$ without multiplying it by $9$. Choice $c$ adds the second product, which would match $9 \\times (50 + 2)$. Choice $d$ subtracts correctly but then adds the results."
@@ -228,13 +416,27 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Compute $7 \\times 48$ by breaking $48$ apart.",
       "choices": [
-        { "id": "a", "text": "$336$" },
-        { "id": "b", "text": "$286$" },
-        { "id": "c", "text": "$384$" },
-        { "id": "d", "text": "$56$" }
+        {
+          "id": "a",
+          "text": "$336$"
+        },
+        {
+          "id": "b",
+          "text": "$286$"
+        },
+        {
+          "id": "c",
+          "text": "$384$"
+        },
+        {
+          "id": "d",
+          "text": "$56$"
+        }
       ],
       "answerId": "a",
       "explanation": "Break $48$ into $50 - 2$. The distributive property says $7 \\times (50 - 2) = 7 \\times 50 - 7 \\times 2 = 350 - 14 = 336$. Check: $7 \\times 48 = 7 \\times 40 + 7 \\times 8 = 280 + 56 = 336$. The choice $384$ forgets to subtract and instead adds $350 + 14$."
@@ -243,13 +445,27 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Which statement correctly uses a property of addition or multiplication?",
       "choices": [
-        { "id": "a", "text": "$5 + 8 = 8 + 5$, by the associative property of addition" },
-        { "id": "b", "text": "$(2 + 3) + 4 = 2 + (3 + 4)$, by the commutative property of addition" },
-        { "id": "c", "text": "$6 \\times 9 = 9 \\times 6$, by the commutative property of multiplication" },
-        { "id": "d", "text": "$6 \\times 0 = 6$, by the zero product property" }
+        {
+          "id": "a",
+          "text": "$5 + 8 = 8 + 5$, by the associative property of addition"
+        },
+        {
+          "id": "b",
+          "text": "$(2 + 3) + 4 = 2 + (3 + 4)$, by the commutative property of addition"
+        },
+        {
+          "id": "c",
+          "text": "$6 \\times 9 = 9 \\times 6$, by the commutative property of multiplication"
+        },
+        {
+          "id": "d",
+          "text": "$6 \\times 0 = 6$, by the zero product property"
+        }
       ],
       "answerId": "c",
       "explanation": "The commutative property lets you change order. $6 \\times 9 = 9 \\times 6$ uses that property. Changing order in $5 + 8 = 8 + 5$ is the commutative property of addition, not the associative property. Changing grouping is the associative property. The zero product property says $6 \\times 0 = 0$, not $6$."

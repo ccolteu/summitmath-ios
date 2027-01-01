@@ -3,7 +3,9 @@
   "number": 10,
   "title": "Mixed numbers",
   "unitId": "fractions-decimals",
-  "grades": [6],
+  "grades": [
+    6
+  ],
   "summary": "A mixed number is a whole number written next to a proper fraction, and it means the sum of the two. You will change mixed numbers to improper fractions and back, then add and subtract mixed numbers by working with improper fractions.",
   "estimatedMinutes": 16,
   "objectives": [
@@ -57,6 +59,43 @@
         "Check by adding the amount that was taken away. $1\\frac{5}{12} + 1\\frac{5}{6} = \\frac{17}{12} + \\frac{11}{6} = \\frac{17}{12} + \\frac{22}{12} = \\frac{39}{12}$. And $\\frac{39}{12} = \\frac{13}{4} = 3\\frac{1}{4}$. The check returns the original number."
       ],
       "answer": "$1\\frac{5}{12}$"
+    },
+    {
+      "id": "ex-146",
+      "title": "Example 146. Read a mixed number as a sum",
+      "prompt": "Write $3\\frac{2}{5}$ as a whole number plus a fraction, and as an improper fraction.",
+      "steps": [
+        "A mixed number is a whole number plus a fraction, not a product. $3\\frac{2}{5}$ means $3 + \\frac{2}{5}$.",
+        "Write the whole number as a fraction with denominator $5$: $3 = \\frac{15}{5}$.",
+        "Add: $\\frac{15}{5} + \\frac{2}{5} = \\frac{17}{5}$.",
+        "Check by dividing: $17 \\div 5 = 3$ remainder $2$, so $\\frac{17}{5} = 3\\frac{2}{5}$."
+      ],
+      "answer": "$3 + \\frac{2}{5} = \\frac{17}{5}$"
+    },
+    {
+      "id": "ex-147",
+      "title": "Example 147. Change an improper fraction to a mixed number",
+      "prompt": "Write $\\frac{23}{6}$ as a mixed number.",
+      "steps": [
+        "Divide the numerator by the denominator: $23 \\div 6 = 3$ remainder $5$, because $6 \\times 3 = 18$ and $23 - 18 = 5$.",
+        "The quotient $3$ is the whole-number part. The remainder $5$ is the numerator of the fraction part. The denominator stays $6$.",
+        "So $\\frac{23}{6} = 3\\frac{5}{6}$.",
+        "Check: $3\\frac{5}{6} = \\frac{18}{6} + \\frac{5}{6} = \\frac{23}{6}$."
+      ],
+      "answer": "$3\\frac{5}{6}$"
+    },
+    {
+      "id": "ex-148",
+      "title": "Example 148. Subtract mixed numbers with regrouping",
+      "prompt": "Compute $5\\frac{1}{4} - 2\\frac{2}{3}$.",
+      "steps": [
+        "Change to improper fractions. $5\\frac{1}{4} = \\frac{21}{4}$ and $2\\frac{2}{3} = \\frac{8}{3}$.",
+        "The LCD of $4$ and $3$ is $12$. $\\frac{21}{4} = \\frac{63}{12}$ and $\\frac{8}{3} = \\frac{32}{12}$.",
+        "Subtract: $\\frac{63}{12} - \\frac{32}{12} = \\frac{31}{12}$.",
+        "Write as a mixed number: $31 \\div 12 = 2$ remainder $7$, so $\\frac{31}{12} = 2\\frac{7}{12}$.",
+        "Check by adding: $2\\frac{7}{12} + 2\\frac{2}{3} = 2\\frac{7}{12} + 2\\frac{8}{12} = 4\\frac{15}{12} = 5\\frac{3}{12} = 5\\frac{1}{4}$."
+      ],
+      "answer": "$2\\frac{7}{12}$"
     }
   ],
   "exercises": [
@@ -64,13 +103,27 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "What does $3\\frac{1}{5}$ mean?",
       "choices": [
-        { "id": "a", "text": "$3 \\times \\frac{1}{5}$" },
-        { "id": "b", "text": "$3 + \\frac{1}{5}$" },
-        { "id": "c", "text": "$3 - \\frac{1}{5}$" },
-        { "id": "d", "text": "$\\frac{3}{5}$" }
+        {
+          "id": "a",
+          "text": "$3 \\times \\frac{1}{5}$"
+        },
+        {
+          "id": "b",
+          "text": "$3 + \\frac{1}{5}$"
+        },
+        {
+          "id": "c",
+          "text": "$3 - \\frac{1}{5}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{3}{5}$"
+        }
       ],
       "answerId": "b",
       "explanation": "A mixed number is a whole number written next to a proper fraction, meaning the sum of the two. So $3\\frac{1}{5}$ means $3 + \\frac{1}{5}$. It does not mean $3 \\times \\frac{1}{5}$."
@@ -79,13 +132,27 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Write $4\\frac{2}{3}$ as an improper fraction.",
       "choices": [
-        { "id": "a", "text": "$\\frac{8}{3}$" },
-        { "id": "b", "text": "$\\frac{9}{3}$" },
-        { "id": "c", "text": "$\\frac{14}{3}$" },
-        { "id": "d", "text": "$\\frac{12}{3}$" }
+        {
+          "id": "a",
+          "text": "$\\frac{8}{3}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{9}{3}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{14}{3}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{12}{3}$"
+        }
       ],
       "answerId": "c",
       "explanation": "Use $\\frac{n \\times d + c}{d}$. Here $n = 4$, $c = 2$, and $d = 3$, so $\\frac{4 \\times 3 + 2}{3} = \\frac{14}{3}$. Choice $a$ multiplies $4 \\times 2$. Choice $b$ adds $4 + 2 + 3$. Choice $d$ forgets to add the extra $2$ thirds after $4 \\times 3 = 12$."
@@ -94,13 +161,27 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Write $\\frac{17}{5}$ as a mixed number.",
       "choices": [
-        { "id": "a", "text": "$3\\frac{2}{5}$" },
-        { "id": "b", "text": "$2\\frac{2}{5}$" },
-        { "id": "c", "text": "$3\\frac{1}{5}$" },
-        { "id": "d", "text": "$4\\frac{2}{5}$" }
+        {
+          "id": "a",
+          "text": "$3\\frac{2}{5}$"
+        },
+        {
+          "id": "b",
+          "text": "$2\\frac{2}{5}$"
+        },
+        {
+          "id": "c",
+          "text": "$3\\frac{1}{5}$"
+        },
+        {
+          "id": "d",
+          "text": "$4\\frac{2}{5}$"
+        }
       ],
       "answerId": "a",
       "explanation": "Divide $17$ by $5$. $5 \\times 3 = 15$, and $17 - 15 = 2$. The quotient is $3$ and the remainder is $2$, so $\\frac{17}{5} = 3\\frac{2}{5}$. Choice $b$ uses quotient $2$, but $5 \\times 2 = 10$ and $17 - 10 = 7$, not $2$. Choice $c$ uses remainder $1$. Choice $d$ uses quotient $4$, but $5 \\times 4 = 20$, which is larger than $17$."
@@ -109,13 +190,27 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Write $2\\frac{3}{4}$ as an improper fraction.",
       "choices": [
-        { "id": "a", "text": "$\\frac{5}{4}$" },
-        { "id": "b", "text": "$\\frac{8}{4}$" },
-        { "id": "c", "text": "$\\frac{11}{4}$" },
-        { "id": "d", "text": "$\\frac{9}{4}$" }
+        {
+          "id": "a",
+          "text": "$\\frac{5}{4}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{8}{4}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{11}{4}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{9}{4}$"
+        }
       ],
       "answerId": "c",
       "explanation": "A mixed number is a whole number plus a fraction. $2\\frac{3}{4} = 2 + \\frac{3}{4}$. Write $2 = \\frac{8}{4}$, then $\\frac{8}{4} + \\frac{3}{4} = \\frac{11}{4}$. The shortcut is $2 \\times 4 + 3 = 11$, so $\\frac{11}{4}$. The choice $\\frac{8}{4}$ forgets to add the $3$ fourths."
@@ -124,13 +219,27 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Compute $1\\frac{1}{4} + 2\\frac{1}{2}$.",
       "choices": [
-        { "id": "a", "text": "$3\\frac{2}{6}$" },
-        { "id": "b", "text": "$3\\frac{3}{4}$" },
-        { "id": "c", "text": "$3\\frac{1}{4}$" },
-        { "id": "d", "text": "$4\\frac{1}{4}$" }
+        {
+          "id": "a",
+          "text": "$3\\frac{2}{6}$"
+        },
+        {
+          "id": "b",
+          "text": "$3\\frac{3}{4}$"
+        },
+        {
+          "id": "c",
+          "text": "$3\\frac{1}{4}$"
+        },
+        {
+          "id": "d",
+          "text": "$4\\frac{1}{4}$"
+        }
       ],
       "answerId": "b",
       "explanation": "Change to improper fractions: $1\\frac{1}{4} = \\frac{5}{4}$ and $2\\frac{1}{2} = \\frac{5}{2}$. The LCD is $4$, so $\\frac{5}{2} = \\frac{10}{4}$. Then $\\frac{5}{4} + \\frac{10}{4} = \\frac{15}{4} = 3\\frac{3}{4}$. Choice $a$ adds the wholes and then adds the fractions with unlike denominators. Choice $c$ forgets part of the second fraction. Choice $d$ adds an extra whole."
@@ -139,13 +248,27 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "A recipe uses $2\\frac{1}{3}$ cups of oats and $1\\frac{1}{6}$ cups of raisins. How many cups is that altogether?",
       "choices": [
-        { "id": "a", "text": "$3\\frac{1}{2}$" },
-        { "id": "b", "text": "$3\\frac{2}{9}$" },
-        { "id": "c", "text": "$3\\frac{1}{3}$" },
-        { "id": "d", "text": "$4\\frac{1}{6}$" }
+        {
+          "id": "a",
+          "text": "$3\\frac{1}{2}$"
+        },
+        {
+          "id": "b",
+          "text": "$3\\frac{2}{9}$"
+        },
+        {
+          "id": "c",
+          "text": "$3\\frac{1}{3}$"
+        },
+        {
+          "id": "d",
+          "text": "$4\\frac{1}{6}$"
+        }
       ],
       "answerId": "a",
       "explanation": "$2\\frac{1}{3} = \\frac{7}{3}$ and $1\\frac{1}{6} = \\frac{7}{6}$. The LCD is $6$, so $\\frac{7}{3} = \\frac{14}{6}$. Then $\\frac{14}{6} + \\frac{7}{6} = \\frac{21}{6} = \\frac{7}{2} = 3\\frac{1}{2}$. Choice $b$ adds denominators. Choice $c$ adds only the wholes and one of the fractions. Choice $d$ is too large."
@@ -154,13 +277,27 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Compute $5\\frac{1}{6} - 2\\frac{1}{2}$.",
       "choices": [
-        { "id": "a", "text": "$3\\frac{1}{3}$" },
-        { "id": "b", "text": "$2\\frac{2}{3}$" },
-        { "id": "c", "text": "$3\\frac{2}{3}$" },
-        { "id": "d", "text": "$2\\frac{1}{3}$" }
+        {
+          "id": "a",
+          "text": "$3\\frac{1}{3}$"
+        },
+        {
+          "id": "b",
+          "text": "$2\\frac{2}{3}$"
+        },
+        {
+          "id": "c",
+          "text": "$3\\frac{2}{3}$"
+        },
+        {
+          "id": "d",
+          "text": "$2\\frac{1}{3}$"
+        }
       ],
       "answerId": "b",
       "explanation": "$5\\frac{1}{6} = \\frac{31}{6}$ and $2\\frac{1}{2} = \\frac{5}{2} = \\frac{15}{6}$. Then $\\frac{31}{6} - \\frac{15}{6} = \\frac{16}{6} = \\frac{8}{3} = 2\\frac{2}{3}$. Choice $a$ subtracts the wholes and mishandles the fractions. Choice $c$ is one whole too large. Choice $d$ subtracts an extra $\\frac{1}{3}$."
@@ -169,13 +306,27 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Compute $3\\frac{1}{3} + 1\\frac{1}{6}$.",
       "choices": [
-        { "id": "a", "text": "$4\\frac{2}{9}$" },
-        { "id": "b", "text": "$4\\frac{1}{2}$" },
-        { "id": "c", "text": "$4\\frac{1}{3}$" },
-        { "id": "d", "text": "$5\\frac{1}{6}$" }
+        {
+          "id": "a",
+          "text": "$4\\frac{2}{9}$"
+        },
+        {
+          "id": "b",
+          "text": "$4\\frac{1}{2}$"
+        },
+        {
+          "id": "c",
+          "text": "$4\\frac{1}{3}$"
+        },
+        {
+          "id": "d",
+          "text": "$5\\frac{1}{6}$"
+        }
       ],
       "answerId": "b",
       "explanation": "Add the whole numbers: $3 + 1 = 4$. Add the fractions: $\\frac{1}{3} + \\frac{1}{6} = \\frac{2}{6} + \\frac{1}{6} = \\frac{3}{6} = \\frac{1}{2}$. The sum is $4\\frac{1}{2}$. Adding the denominators as well would give $4\\frac{2}{9}$."
@@ -184,13 +335,27 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "A board is $6\\frac{1}{4}$ feet long. A piece $2\\frac{5}{8}$ feet long is cut off. How long is the remaining board?",
       "choices": [
-        { "id": "a", "text": "$4\\frac{1}{2}$ feet" },
-        { "id": "b", "text": "$3\\frac{5}{8}$ feet" },
-        { "id": "c", "text": "$3\\frac{3}{8}$ feet" },
-        { "id": "d", "text": "$4\\frac{3}{8}$ feet" }
+        {
+          "id": "a",
+          "text": "$4\\frac{1}{2}$ feet"
+        },
+        {
+          "id": "b",
+          "text": "$3\\frac{5}{8}$ feet"
+        },
+        {
+          "id": "c",
+          "text": "$3\\frac{3}{8}$ feet"
+        },
+        {
+          "id": "d",
+          "text": "$4\\frac{3}{8}$ feet"
+        }
       ],
       "answerId": "b",
       "explanation": "$6\\frac{1}{4} = \\frac{25}{4} = \\frac{50}{8}$ and $2\\frac{5}{8} = \\frac{21}{8}$. Then $\\frac{50}{8} - \\frac{21}{8} = \\frac{29}{8} = 3\\frac{5}{8}$. The fraction $\\frac{1}{4}$ is smaller than $\\frac{5}{8}$, so changing to improper fractions first is the safe method. Choice $a$ subtracts the wholes and treats the leftover fraction as $\\frac{1}{2}$. Choice $c$ is $\\frac{1}{4}$ too small. Choice $d$ subtracts only $2$ feet and part of the fraction."
@@ -199,13 +364,27 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Which check shows that $4\\frac{1}{6} - 1\\frac{2}{3} = 2\\frac{1}{2}$ is correct?",
       "choices": [
-        { "id": "a", "text": "$2\\frac{1}{2} + 1\\frac{2}{3} = 4\\frac{1}{6}$" },
-        { "id": "b", "text": "$4\\frac{1}{6} + 1\\frac{2}{3} = 2\\frac{1}{2}$" },
-        { "id": "c", "text": "$2\\frac{1}{2} - 1\\frac{2}{3} = 4\\frac{1}{6}$" },
-        { "id": "d", "text": "$4\\frac{1}{6} \\times 1\\frac{2}{3} = 2\\frac{1}{2}$" }
+        {
+          "id": "a",
+          "text": "$2\\frac{1}{2} + 1\\frac{2}{3} = 4\\frac{1}{6}$"
+        },
+        {
+          "id": "b",
+          "text": "$4\\frac{1}{6} + 1\\frac{2}{3} = 2\\frac{1}{2}$"
+        },
+        {
+          "id": "c",
+          "text": "$2\\frac{1}{2} - 1\\frac{2}{3} = 4\\frac{1}{6}$"
+        },
+        {
+          "id": "d",
+          "text": "$4\\frac{1}{6} \\times 1\\frac{2}{3} = 2\\frac{1}{2}$"
+        }
       ],
       "answerId": "a",
       "explanation": "Subtraction is checked by adding the difference and the amount taken away. If $4\\frac{1}{6} - 1\\frac{2}{3} = 2\\frac{1}{2}$, then $2\\frac{1}{2} + 1\\frac{2}{3}$ should equal $4\\frac{1}{6}$. Indeed $2\\frac{1}{2} = \\frac{5}{2} = \\frac{15}{6}$ and $1\\frac{2}{3} = \\frac{5}{3} = \\frac{10}{6}$, so the sum is $\\frac{25}{6} = 4\\frac{1}{6}$. The other choices use the wrong operation."
@@ -214,13 +393,27 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Compute $4\\frac{1}{5} - 1\\frac{2}{3}$.",
       "choices": [
-        { "id": "a", "text": "$3\\frac{1}{2}$" },
-        { "id": "b", "text": "$2\\frac{8}{15}$" },
-        { "id": "c", "text": "$2\\frac{1}{2}$" },
-        { "id": "d", "text": "$3\\frac{8}{15}$" }
+        {
+          "id": "a",
+          "text": "$3\\frac{1}{2}$"
+        },
+        {
+          "id": "b",
+          "text": "$2\\frac{8}{15}$"
+        },
+        {
+          "id": "c",
+          "text": "$2\\frac{1}{2}$"
+        },
+        {
+          "id": "d",
+          "text": "$3\\frac{8}{15}$"
+        }
       ],
       "answerId": "b",
       "explanation": "Write the mixed numbers as improper fractions: $4\\frac{1}{5} = \\frac{21}{5}$ and $1\\frac{2}{3} = \\frac{5}{3}$. The least common denominator is $15$: $\\frac{63}{15} - \\frac{25}{15} = \\frac{38}{15} = 2\\frac{8}{15}$. You can also regroup: $4\\frac{1}{5} = 3\\frac{6}{5}$, then $\\frac{6}{5} - \\frac{2}{3}$ after writing both with denominator $15$. The choice $3\\frac{1}{2}$ subtracts the whole numbers and the fractions without regrouping, even though $\\frac{1}{5} < \\frac{2}{3}$."
@@ -229,13 +422,27 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "A jar holds $5\\frac{1}{2}$ cups of rice. A recipe uses $2\\frac{3}{4}$ cups. How many cups of rice are left?",
       "choices": [
-        { "id": "a", "text": "$3\\frac{1}{4}$ cups" },
-        { "id": "b", "text": "$2\\frac{3}{4}$ cups" },
-        { "id": "c", "text": "$2\\frac{1}{4}$ cups" },
-        { "id": "d", "text": "$3\\frac{3}{4}$ cups" }
+        {
+          "id": "a",
+          "text": "$3\\frac{1}{4}$ cups"
+        },
+        {
+          "id": "b",
+          "text": "$2\\frac{3}{4}$ cups"
+        },
+        {
+          "id": "c",
+          "text": "$2\\frac{1}{4}$ cups"
+        },
+        {
+          "id": "d",
+          "text": "$3\\frac{3}{4}$ cups"
+        }
       ],
       "answerId": "b",
       "explanation": "Subtract: $5\\frac{1}{2} - 2\\frac{3}{4}$. Write as improper fractions: $\\frac{11}{2} - \\frac{11}{4} = \\frac{22}{4} - \\frac{11}{4} = \\frac{11}{4} = 2\\frac{3}{4}$. Or regroup $5\\frac{1}{2} = 4\\frac{3}{2} = 4\\frac{6}{4}$, then $4\\frac{6}{4} - 2\\frac{3}{4} = 2\\frac{3}{4}$. The choice $3\\frac{1}{4}$ subtracts the whole numbers and then subtracts the fractions in the wrong order."

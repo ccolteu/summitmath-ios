@@ -3,7 +3,10 @@
   "number": 29,
   "title": "Triangles and the Pythagorean theorem",
   "unitId": "geometry",
-  "grades": [7, 8],
+  "grades": [
+    7,
+    8
+  ],
   "summary": "Triangles are classified by sides and angles. The interior angles add to 180 degrees, an exterior angle equals the sum of the two remote interior angles, and the Pythagorean theorem relates the sides of a right triangle. Special right triangles have side ratios worth remembering.",
   "estimatedMinutes": 22,
   "objectives": [
@@ -433,6 +436,57 @@
           }
         ]
       }
+    },
+    {
+      "id": "ex-195",
+      "title": "Example 195. Angle sum of a triangle",
+      "prompt": "A triangle has angles $48^\\circ$ and $67^\\circ$. Find the third angle. Is the triangle acute?",
+      "steps": [
+        "The angles of a triangle add to $180^\\circ$.",
+        "The third angle is $180 - 48 - 67 = 65^\\circ$.",
+        "All three angles, $48^\\circ$, $67^\\circ$, and $65^\\circ$, are less than $90^\\circ$, so the triangle is acute.",
+        "Check: $48 + 67 + 65 = 180$."
+      ],
+      "answer": "$65^\\circ$. The triangle is acute."
+    },
+    {
+      "id": "ex-196",
+      "title": "Example 196. Triangle inequality",
+      "prompt": "Can sides $4$, $6$, and $11$ form a triangle?",
+      "steps": [
+        "The triangle inequality says each side must be shorter than the sum of the other two.",
+        "Check the longest side: $4 + 6 = 10$, and $11$ is not shorter than $10$.",
+        "The three lengths fail the triangle inequality, so they cannot form a triangle.",
+        "The two shorter sides would not reach each other if you tried to close the figure."
+      ],
+      "answer": "No. $4 + 6 = 10$, which is less than $11$."
+    },
+    {
+      "id": "ex-197",
+      "title": "Example 197. A 45-45-90 triangle",
+      "prompt": "A $45$-$45$-$90$ triangle has legs of length $5$. Find the hypotenuse.",
+      "steps": [
+        "In a $45$-$45$-$90$ triangle, the legs are equal and the hypotenuse is a leg times $\\sqrt{2}$.",
+        "The hypotenuse is $5\\sqrt{2}$.",
+        "Check with the Pythagorean theorem: $5^2 + 5^2 = 25 + 25 = 50$, and $(5\\sqrt{2})^2 = 25 \\times 2 = 50$."
+      ],
+      "answer": "$5\\sqrt{2}$",
+      "figure": {
+        "type": "geometry",
+        "caption": "Equal legs $5$. The hypotenuse is $5\\sqrt{2}$.",
+        "shapes": [
+          {
+            "kind": "right-triangle",
+            "width": 5,
+            "height": 5,
+            "sideLabels": [
+              "5",
+              "5",
+              "?"
+            ]
+          }
+        ]
+      }
     }
   ],
   "exercises": [
@@ -440,7 +494,9 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "A triangle has angles $40^\\circ$ and $65^\\circ$. What is the third angle?",
       "choices": [
         {
@@ -467,7 +523,9 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "In a right triangle, what is the hypotenuse?",
       "choices": [
         {
@@ -494,7 +552,9 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "Which set of lengths can be the sides of a triangle?",
       "choices": [
         {
@@ -521,7 +581,9 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "A triangle has angles $50^\\circ$ and $60^\\circ$. What is the third angle?",
       "choices": [
         {
@@ -548,7 +610,9 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [8],
+      "grades": [
+        8
+      ],
       "prompt": "A right triangle has legs $5$ and $12$. What is the hypotenuse?",
       "choices": [
         {
@@ -575,7 +639,9 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "Two interior angles of a triangle measure $48^\\circ$ and $67^\\circ$. One side is extended to form an exterior angle next to the third interior angle. What is that exterior angle?",
       "choices": [
         {
@@ -602,7 +668,9 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [8],
+      "grades": [
+        8
+      ],
       "prompt": "A $45$-$45$-$90$ triangle has legs of length $7$. What is the hypotenuse?",
       "choices": [
         {
@@ -629,7 +697,9 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [8],
+      "grades": [
+        8
+      ],
       "prompt": "A right triangle has legs $6$ and $8$. What is the hypotenuse?",
       "choices": [
         {
@@ -656,7 +726,9 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [8],
+      "grades": [
+        8
+      ],
       "prompt": "A right triangle has hypotenuse $15$ and one leg $9$. What is the other leg?",
       "choices": [
         {
@@ -683,7 +755,9 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [8],
+      "grades": [
+        8
+      ],
       "prompt": "A triangle has sides $9$, $12$, and $16$. What can you conclude?",
       "choices": [
         {
@@ -710,7 +784,9 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [8],
+      "grades": [
+        8
+      ],
       "prompt": "A right triangle has hypotenuse $17$ and one leg $8$. What is the other leg?",
       "choices": [
         {
@@ -737,7 +813,9 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [8],
+      "grades": [
+        8
+      ],
       "prompt": "A triangle has sides $5$, $12$, and $13$. What can you conclude?",
       "choices": [
         {

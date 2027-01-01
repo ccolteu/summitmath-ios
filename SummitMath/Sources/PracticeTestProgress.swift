@@ -358,7 +358,7 @@ struct QuestionSession: View {
                         correct: false
                     ) { selected = choice.id }
                 }
-                SummitButton(text: index == items.count - 1 ? "Finish" : "Next", enabled: selected != nil || timedSeconds != nil) {
+                SummitButton(text: index == items.count - 1 ? "Finish" : "Next", enabled: selected != nil) {
                     recordQuestion(index, choice: selected)
                     if index == items.count - 1 {
                         recordRemainingTimedAnswers()

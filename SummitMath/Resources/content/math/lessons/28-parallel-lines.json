@@ -3,7 +3,9 @@
   "number": 28,
   "title": "Parallel lines",
   "unitId": "geometry",
-  "grades": [8],
+  "grades": [
+    8
+  ],
   "summary": "Parallel lines lie in one plane and never meet. When a transversal crosses two parallel lines, corresponding angles, alternate interior angles, and alternate exterior angles are equal, and same-side interior angles are supplementary. The converse lets you prove that lines are parallel from equal angles.",
   "estimatedMinutes": 20,
   "objectives": [
@@ -73,13 +75,147 @@
       "body": "If you are told that two lines are parallel, you may conclude that corresponding angles are equal, that alternate interior angles are equal, that alternate exterior angles are equal, and that same-side interior angles add to $180^\\circ$. If you are not told that the lines are parallel, you may not assume those angle facts. Instead, if you measure a pair of corresponding angles and they are equal, or a pair of alternate interior angles and they are equal, the converse lets you conclude that the lines are parallel."
     }
   ],
-  "examples": [],
+  "examples": [
+    {
+      "id": "ex-190",
+      "title": "Example 190. Parallel lines and a transversal",
+      "prompt": "Lines $\\ell$ and $m$ lie in one plane and never meet. A line $t$ crosses both. Name the parallel lines and the transversal.",
+      "steps": [
+        "Parallel lines lie in one plane and never meet. Lines $\\ell$ and $m$ never meet, so $\\ell \\parallel m$.",
+        "A transversal is a line that crosses two or more other lines.",
+        "Line $t$ crosses both $\\ell$ and $m$, so $t$ is the transversal."
+      ],
+      "answer": "$\\ell$ and $m$ are parallel. $t$ is the transversal.",
+      "figure": {
+        "type": "geometry",
+        "caption": "Parallel lines $\\ell$ and $m$ cut by a transversal.",
+        "shapes": [
+          {
+            "kind": "parallel-transversal",
+            "labels": [
+              "l",
+              "m",
+              "plain"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ex-191",
+      "title": "Example 191. Corresponding angles",
+      "prompt": "A transversal crosses two parallel lines. Angle $2$ measures $64^\\circ$. Find corresponding angle $6$.",
+      "steps": [
+        "The lines are parallel, so corresponding angles are equal.",
+        "Angle $2$ and angle $6$ are corresponding: they sit in the same position at each crossing.",
+        "So angle $6$ also measures $64^\\circ$."
+      ],
+      "answer": "$64^\\circ$",
+      "figure": {
+        "type": "geometry",
+        "caption": "Corresponding angles $2$ and $6$ are equal when the lines are parallel.",
+        "shapes": [
+          {
+            "kind": "parallel-transversal",
+            "labels": [
+              "l",
+              "m"
+            ],
+            "given": "64°",
+            "givenIndex": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "ex-192",
+      "title": "Example 192. Alternate interior angles",
+      "prompt": "A transversal crosses two parallel lines. Angle $4$ measures $118^\\circ$. Find alternate interior angle $6$.",
+      "steps": [
+        "The lines are parallel, so alternate interior angles are equal.",
+        "Angle $4$ and angle $6$ are alternate interior angles: they lie between the parallels, on opposite sides of the transversal.",
+        "So angle $6$ measures $118^\\circ$."
+      ],
+      "answer": "$118^\\circ$",
+      "figure": {
+        "type": "geometry",
+        "caption": "Alternate interior angles $4$ and $6$ are equal when the lines are parallel.",
+        "shapes": [
+          {
+            "kind": "parallel-transversal",
+            "labels": [
+              "l",
+              "m"
+            ],
+            "given": "118°",
+            "givenIndex": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "ex-193",
+      "title": "Example 193. Same-side interior angles",
+      "prompt": "A transversal crosses two parallel lines. Angle $3$ measures $70^\\circ$. Find same-side interior angle $6$.",
+      "steps": [
+        "The lines are parallel, so same-side interior angles are supplementary.",
+        "Angle $3$ and angle $6$ are same-side interior angles: they lie between the parallels, on the same side of the transversal.",
+        "Angle $6$ measures $180 - 70 = 110^\\circ$.",
+        "Check: $70 + 110 = 180$."
+      ],
+      "answer": "$110^\\circ$",
+      "figure": {
+        "type": "geometry",
+        "caption": "Same-side interior angles $3$ and $6$ add to $180^\\circ$.",
+        "shapes": [
+          {
+            "kind": "parallel-transversal",
+            "labels": [
+              "l",
+              "m"
+            ],
+            "given": "70°",
+            "givenIndex": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "ex-194",
+      "title": "Example 194. Converse: equal corresponding angles",
+      "prompt": "A transversal crosses lines $p$ and $q$. Corresponding angles both measure $81^\\circ$. What can you conclude?",
+      "steps": [
+        "The equal-angle facts may be used only when the lines are known to be parallel, or after they have been proved parallel.",
+        "Here the corresponding angles are equal. The converse of the parallel-lines theorem says that if corresponding angles are equal, then the lines are parallel.",
+        "So $p \\parallel q$.",
+        "If the corresponding angles had not been equal, the lines would not be parallel."
+      ],
+      "answer": "The lines $p$ and $q$ are parallel.",
+      "figure": {
+        "type": "geometry",
+        "caption": "Equal corresponding angles show that the lines are parallel.",
+        "shapes": [
+          {
+            "kind": "parallel-transversal",
+            "labels": [
+              "l",
+              "m"
+            ],
+            "given": "81°",
+            "givenIndex": 1
+          }
+        ]
+      }
+    }
+  ],
   "exercises": [
     {
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [8],
+      "grades": [
+        8
+      ],
       "prompt": "Parallel lines are lines that do which of the following?",
       "choices": [
         {
@@ -106,7 +242,9 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [8],
+      "grades": [
+        8
+      ],
       "prompt": "A transversal is which of the following?",
       "choices": [
         {
@@ -133,7 +271,9 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [8],
+      "grades": [
+        8
+      ],
       "prompt": "When a transversal crosses two parallel lines, corresponding angles are which of the following?",
       "choices": [
         {
@@ -160,7 +300,9 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [8],
+      "grades": [
+        8
+      ],
       "prompt": "When a transversal crosses two parallel lines, alternate interior angles are which of the following?",
       "choices": [
         {
@@ -187,7 +329,9 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [8],
+      "grades": [
+        8
+      ],
       "prompt": "Two parallel lines are cut by a transversal. One interior angle measures $73^\\circ$. What is the measure of its alternate interior angle?",
       "choices": [
         {
@@ -214,7 +358,9 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [8],
+      "grades": [
+        8
+      ],
       "prompt": "Two parallel lines are cut by a transversal. A same-side interior angle measures $118^\\circ$. What is the measure of the other same-side interior angle?",
       "choices": [
         {
@@ -241,7 +387,9 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [8],
+      "grades": [
+        8
+      ],
       "prompt": "A transversal crosses lines $\\ell$ and $m$. A pair of corresponding angles both measure $64^\\circ$. What can you conclude?",
       "choices": [
         {
@@ -268,7 +416,9 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [8],
+      "grades": [
+        8
+      ],
       "prompt": "Two parallel lines are cut by a transversal. One angle measures $41^\\circ$. What is the measure of its corresponding angle?",
       "choices": [
         {
@@ -295,7 +445,9 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [8],
+      "grades": [
+        8
+      ],
       "prompt": "In the numbered parallel-lines diagram, angle $3$ measures $108^\\circ$ and lines $\\ell$ and $m$ are parallel. What is the measure of angle $6$?",
       "choices": [
         {
@@ -337,7 +489,9 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [8],
+      "grades": [
+        8
+      ],
       "prompt": "A transversal crosses lines $p$ and $q$. Alternate interior angles measure $(2x + 14)^\\circ$ and $(4x - 20)^\\circ$. The lines are parallel. What is the measure of each of those alternate interior angles?",
       "choices": [
         {
@@ -364,7 +518,9 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [8],
+      "grades": [
+        8
+      ],
       "prompt": "In the numbered parallel-lines diagram, angle $4$ measures $67^\\circ$ and lines $\\ell$ and $m$ are parallel. What is the measure of angle $6$?",
       "choices": [
         {
@@ -406,7 +562,9 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [8],
+      "grades": [
+        8
+      ],
       "prompt": "A transversal crosses lines $r$ and $s$. Corresponding angles measure $(3x + 5)^\\circ$ and $(5x - 15)^\\circ$. The corresponding angles are equal. What can you conclude, and what is $x$?",
       "choices": [
         {

@@ -3,7 +3,9 @@
   "number": 20,
   "title": "Expressions",
   "unitId": "algebra",
-  "grades": [6],
+  "grades": [
+    6
+  ],
   "summary": "Algebra starts with expressions: combinations of numbers, variables, and operations, with no equal sign. You will name variables, constants, terms, coefficients, and like terms, then evaluate an expression by substituting a number and using the order of operations.",
   "estimatedMinutes": 18,
   "objectives": [
@@ -63,6 +65,41 @@
         "Then $18 + 7 = 25$."
       ],
       "answer": "$25$"
+    },
+    {
+      "id": "ex-164",
+      "title": "Example 164. Variables and constants",
+      "prompt": "In $5y - 3$, which part is a variable and which part is a constant?",
+      "steps": [
+        "A variable is a letter that stands for a number. In $5y - 3$, the letter $y$ is the variable.",
+        "A constant is a number that does not change. The number $3$ is a constant. The coefficient $5$ is also a constant multiplier of $y$.",
+        "The expression $5y - 3$ is an algebraic expression: it combines a variable, coefficients, and a constant with operations."
+      ],
+      "answer": "$y$ is the variable. $3$ is a constant, and $5$ is the coefficient of $y$."
+    },
+    {
+      "id": "ex-165",
+      "title": "Example 165. Like terms and unlike terms",
+      "prompt": "Which of $4x$, $-7x$, $4x^2$, and $9$ are like terms?",
+      "steps": [
+        "Like terms have the same variable raised to the same exponent.",
+        "$4x$ and $-7x$ both have $x$ to the first power, so they are like terms.",
+        "$4x^2$ has $x$ to the second power, so it is not like $4x$.",
+        "$9$ is a constant term. It is not like a term that contains $x$."
+      ],
+      "answer": "$4x$ and $-7x$ are like terms. $4x^2$ and $9$ are unlike those terms."
+    },
+    {
+      "id": "ex-166",
+      "title": "Example 166. Evaluate 3a + 2b at a = 4 and b = -1",
+      "prompt": "Evaluate $3a + 2b$ at $a = 4$ and $b = -1$.",
+      "steps": [
+        "Replace each variable with its value: $3(4) + 2(-1)$.",
+        "Multiply first: $3 \\times 4 = 12$ and $2 \\times (-1) = -2$.",
+        "Add: $12 + (-2) = 10$.",
+        "The value of the expression is $10$."
+      ],
+      "answer": "$10$"
     }
   ],
   "exercises": [
@@ -70,13 +107,27 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "In the expression $5n - 8$, which letter is the variable?",
       "choices": [
-        { "id": "a", "text": "$n$" },
-        { "id": "b", "text": "$5$" },
-        { "id": "c", "text": "$8$" },
-        { "id": "d", "text": "$-8$" }
+        {
+          "id": "a",
+          "text": "$n$"
+        },
+        {
+          "id": "b",
+          "text": "$5$"
+        },
+        {
+          "id": "c",
+          "text": "$8$"
+        },
+        {
+          "id": "d",
+          "text": "$-8$"
+        }
       ],
       "answerId": "a",
       "explanation": "A variable is a letter that stands for a number. In $5n - 8$, the letter $n$ is the variable. The numbers $5$ and $-8$ are constants."
@@ -85,13 +136,27 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "What is the coefficient of $y$ in the term $-y$?",
       "choices": [
-        { "id": "a", "text": "$1$" },
-        { "id": "b", "text": "$0$" },
-        { "id": "c", "text": "$-1$" },
-        { "id": "d", "text": "$-y$" }
+        {
+          "id": "a",
+          "text": "$1$"
+        },
+        {
+          "id": "b",
+          "text": "$0$"
+        },
+        {
+          "id": "c",
+          "text": "$-1$"
+        },
+        {
+          "id": "d",
+          "text": "$-y$"
+        }
       ],
       "answerId": "c",
       "explanation": "The coefficient is the number multiplied by the variable part. The term $-y$ means $(-1) \\times y$, so the coefficient is $-1$. A coefficient of $1$ would belong to the term $y$, not $-y$."
@@ -100,13 +165,27 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Which of the following is an algebraic expression, not an equation?",
       "choices": [
-        { "id": "a", "text": "$2x + 9 = 15$" },
-        { "id": "b", "text": "$2x + 9$" },
-        { "id": "c", "text": "$x = 3$" },
-        { "id": "d", "text": "$2x = 6$" }
+        {
+          "id": "a",
+          "text": "$2x + 9 = 15$"
+        },
+        {
+          "id": "b",
+          "text": "$2x + 9$"
+        },
+        {
+          "id": "c",
+          "text": "$x = 3$"
+        },
+        {
+          "id": "d",
+          "text": "$2x = 6$"
+        }
       ],
       "answerId": "b",
       "explanation": "An algebraic expression is a combination of numbers, variables, and operations with no equal sign. $2x + 9$ has no equal sign, so it is an expression. Each of the other choices includes an equal sign, so each is an equation."
@@ -115,13 +194,27 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "In the expression $4y + 7$, which number is the constant term?",
       "choices": [
-        { "id": "a", "text": "$4$" },
-        { "id": "b", "text": "$y$" },
-        { "id": "c", "text": "$7$" },
-        { "id": "d", "text": "$11$" }
+        {
+          "id": "a",
+          "text": "$4$"
+        },
+        {
+          "id": "b",
+          "text": "$y$"
+        },
+        {
+          "id": "c",
+          "text": "$7$"
+        },
+        {
+          "id": "d",
+          "text": "$11$"
+        }
       ],
       "answerId": "c",
       "explanation": "A constant term has no variable. In $4y + 7$, the constant term is $7$. The number $4$ is the coefficient of $y$, not a constant term by itself in this expression."
@@ -130,13 +223,27 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Which pair consists of like terms?",
       "choices": [
-        { "id": "a", "text": "$3x$ and $3x^2$" },
-        { "id": "b", "text": "$4x$ and $4y$" },
-        { "id": "c", "text": "$2xy$ and $2x$" },
-        { "id": "d", "text": "$5ab$ and $9ba$" }
+        {
+          "id": "a",
+          "text": "$3x$ and $3x^2$"
+        },
+        {
+          "id": "b",
+          "text": "$4x$ and $4y$"
+        },
+        {
+          "id": "c",
+          "text": "$2xy$ and $2x$"
+        },
+        {
+          "id": "d",
+          "text": "$5ab$ and $9ba$"
+        }
       ],
       "answerId": "d",
       "explanation": "Like terms have the same variable part, including the same exponents. Multiplication is commutative, so $ab$ and $ba$ are the same variable part. Therefore $5ab$ and $9ba$ are like terms. $3x$ and $3x^2$ have different exponents. $4x$ and $4y$ have different variables. $2xy$ and $2x$ do not have the same variable part."
@@ -145,13 +252,27 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Evaluate $3x + 4$ when $x = 5$.",
       "choices": [
-        { "id": "a", "text": "$19$" },
-        { "id": "b", "text": "$12$" },
-        { "id": "c", "text": "$15$" },
-        { "id": "d", "text": "$35$" }
+        {
+          "id": "a",
+          "text": "$19$"
+        },
+        {
+          "id": "b",
+          "text": "$12$"
+        },
+        {
+          "id": "c",
+          "text": "$15$"
+        },
+        {
+          "id": "d",
+          "text": "$35$"
+        }
       ],
       "answerId": "a",
       "explanation": "Replace $x$ by $5$: $3 \\times 5 + 4$. Multiply first: $15 + 4 = 19$. The choice $12$ comes from adding $3 + 5 + 4$. The choice $15$ stops after the multiplication. The choice $35$ treats $3x$ as if it were the digits $3$ and $5$ written together."
@@ -160,13 +281,27 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "A school store charges a $2$ dollar setup fee plus $3$ dollars per poster. The cost in dollars is $3p + 2$, where $p$ is the number of posters. What is the cost of $6$ posters?",
       "choices": [
-        { "id": "a", "text": "$11$ dollars" },
-        { "id": "b", "text": "$18$ dollars" },
-        { "id": "c", "text": "$20$ dollars" },
-        { "id": "d", "text": "$36$ dollars" }
+        {
+          "id": "a",
+          "text": "$11$ dollars"
+        },
+        {
+          "id": "b",
+          "text": "$18$ dollars"
+        },
+        {
+          "id": "c",
+          "text": "$20$ dollars"
+        },
+        {
+          "id": "d",
+          "text": "$36$ dollars"
+        }
       ],
       "answerId": "c",
       "explanation": "Evaluate $3p + 2$ at $p = 6$: $3 \\times 6 + 2 = 18 + 2 = 20$. The choice $18$ forgets the setup fee. The choice $11$ adds $3 + 6 + 2$. The choice $36$ multiplies $6$ by $6$ instead of using the coefficient $3$."
@@ -175,13 +310,27 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Evaluate $5x - 3$ when $x = 4$.",
       "choices": [
-        { "id": "a", "text": "$17$" },
-        { "id": "b", "text": "$23$" },
-        { "id": "c", "text": "$12$" },
-        { "id": "d", "text": "$2$" }
+        {
+          "id": "a",
+          "text": "$17$"
+        },
+        {
+          "id": "b",
+          "text": "$23$"
+        },
+        {
+          "id": "c",
+          "text": "$12$"
+        },
+        {
+          "id": "d",
+          "text": "$2$"
+        }
       ],
       "answerId": "a",
       "explanation": "Replace $x$ by $4$: $5 \\times 4 - 3 = 20 - 3 = 17$. The choice $23$ adds $3$ instead of subtracting. The choice $12$ computes $5 + 4 + 3$ or $5 \\times 4 - 8$ incorrectly."
@@ -190,13 +339,27 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "Evaluate $2x^2 - 5x + 1$ at $x = -3$.",
       "choices": [
-        { "id": "a", "text": "$-32$" },
-        { "id": "b", "text": "$34$" },
-        { "id": "c", "text": "$4$" },
-        { "id": "d", "text": "$-2$" }
+        {
+          "id": "a",
+          "text": "$-32$"
+        },
+        {
+          "id": "b",
+          "text": "$34$"
+        },
+        {
+          "id": "c",
+          "text": "$4$"
+        },
+        {
+          "id": "d",
+          "text": "$-2$"
+        }
       ],
       "answerId": "b",
       "explanation": "Replace $x$ by $-3$: $2(-3)^2 - 5(-3) + 1$. First square: $(-3)^2 = 9$. Then $2 \\times 9 = 18$. Subtracting $5(-3)$ is subtracting $-15$, which is adding $15$: $18 + 15 + 1 = 34$. The choice $-32$ treats $(-3)^2$ as $-9$ and also mishandles the middle sign: $2(-9) - 5 \\times 3 + 1 = -32$. The choice $4$ uses $x = 3$ instead of $x = -3$. The choice $-2$ treats only the square as $-9$: $2(-9) - 5(-3) + 1 = -2$."
@@ -205,13 +368,27 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "In the expression $7m^2 - m + 4mn$, which statement is true?",
       "choices": [
-        { "id": "a", "text": "The terms are $7m^2$, $-m$, and $4mn$, and $7m^2$ is like $-m$." },
-        { "id": "b", "text": "The coefficient of $-m$ is $1$, and $4mn$ is a constant term." },
-        { "id": "c", "text": "There are two terms, because $7m^2 - m$ can be combined." },
-        { "id": "d", "text": "The terms are $7m^2$, $-m$, and $4mn$. The coefficients are $7$, $-1$, and $4$." }
+        {
+          "id": "a",
+          "text": "The terms are $7m^2$, $-m$, and $4mn$, and $7m^2$ is like $-m$."
+        },
+        {
+          "id": "b",
+          "text": "The coefficient of $-m$ is $1$, and $4mn$ is a constant term."
+        },
+        {
+          "id": "c",
+          "text": "There are two terms, because $7m^2 - m$ can be combined."
+        },
+        {
+          "id": "d",
+          "text": "The terms are $7m^2$, $-m$, and $4mn$. The coefficients are $7$, $-1$, and $4$."
+        }
       ],
       "answerId": "d",
       "explanation": "A term is a piece that is added or subtracted, so the terms are $7m^2$, $-m$, and $4mn$. The coefficient of $7m^2$ is $7$. The term $-m$ is $(-1) \\times m$, so its coefficient is $-1$. The coefficient of $4mn$ is $4$. The terms $7m^2$ and $-m$ are not like terms, because the exponents on $m$ are $2$ and $1$. The term $4mn$ has variables, so it is not a constant term."
@@ -220,13 +397,27 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "Evaluate $3x^2 - 2x + 4$ at $x = -2$.",
       "choices": [
-        { "id": "a", "text": "$12$" },
-        { "id": "b", "text": "$20$" },
-        { "id": "c", "text": "$4$" },
-        { "id": "d", "text": "$-4$" }
+        {
+          "id": "a",
+          "text": "$12$"
+        },
+        {
+          "id": "b",
+          "text": "$20$"
+        },
+        {
+          "id": "c",
+          "text": "$4$"
+        },
+        {
+          "id": "d",
+          "text": "$-4$"
+        }
       ],
       "answerId": "b",
       "explanation": "Replace $x$ by $-2$: $3(-2)^2 - 2(-2) + 4$. First $(-2)^2 = 4$, so $3 \\times 4 = 12$. Then $-2(-2) = 4$. Then $12 + 4 + 4 = 20$. The choice $12$ forgets the middle term and the constant. The choice $-4$ treats $(-2)^2$ as $-4$: $3(-4) - 2(-2) + 4 = -4$."
@@ -235,13 +426,27 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "Which statement about $2a^2 - 5a + a^2$ is true?",
       "choices": [
-        { "id": "a", "text": "There are two like terms, $2a^2$ and $a^2$, and they can be combined." },
-        { "id": "b", "text": "$2a^2$ and $-5a$ are like terms." },
-        { "id": "c", "text": "The coefficient of $a^2$ is $1$ only, because $2a^2$ is a different term from $a^2$." },
-        { "id": "d", "text": "The expression has four terms." }
+        {
+          "id": "a",
+          "text": "There are two like terms, $2a^2$ and $a^2$, and they can be combined."
+        },
+        {
+          "id": "b",
+          "text": "$2a^2$ and $-5a$ are like terms."
+        },
+        {
+          "id": "c",
+          "text": "The coefficient of $a^2$ is $1$ only, because $2a^2$ is a different term from $a^2$."
+        },
+        {
+          "id": "d",
+          "text": "The expression has four terms."
+        }
       ],
       "answerId": "a",
       "explanation": "Like terms have the same variables raised to the same powers. $2a^2$ and $a^2$ are like terms, so they can be combined: $2a^2 + a^2 = 3a^2$. The terms $2a^2$ and $-5a$ are not like terms, because the powers of $a$ are different. The expression has three terms: $2a^2$, $-5a$, and $a^2$."

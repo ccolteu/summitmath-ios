@@ -3,7 +3,9 @@
   "number": 19,
   "title": "Scientific notation",
   "unitId": "exponents",
-  "grades": [8],
+  "grades": [
+    8
+  ],
   "summary": "A positive number is in scientific notation when it is written as $a \\times 10^n$ with $1 \\le a < 10$ and $n$ an integer. You will write large and small numbers in this form and multiply numbers that are already in scientific notation.",
   "estimatedMinutes": 15,
   "objectives": [
@@ -56,6 +58,43 @@
         "The product is $6 \\times 10^7$. The number $6$ is at least $1$ and less than $10$, so this is already scientific notation."
       ],
       "answer": "$6 \\times 10^7$"
+    },
+    {
+      "id": "ex-161",
+      "title": "Example 161. Write 0.00042 in scientific notation",
+      "prompt": "Write $0.00042$ in scientific notation.",
+      "steps": [
+        "Scientific notation writes a positive number as $a \\times 10^n$ with $1 \\le a < 10$.",
+        "Move the decimal point so that one nonzero digit is to its left. The number $4.2$ is between $1$ and $10$.",
+        "The decimal point moved $4$ places to the right. The original number is smaller than $1$, so the exponent is negative: $n = -4$.",
+        "So $0.00042 = 4.2 \\times 10^{-4}$.",
+        "Check by expanding: $10^{-4} = 0.0001$, and $4.2 \\times 0.0001 = 0.00042$."
+      ],
+      "answer": "$4.2 \\times 10^{-4}$"
+    },
+    {
+      "id": "ex-162",
+      "title": "Example 162. Count the decimal moves for 7,050,000",
+      "prompt": "Write $7{,}050{,}000$ in scientific notation by counting decimal moves.",
+      "steps": [
+        "The decimal point in $7{,}050{,}000$ is after the last zero. Move it left until one nonzero digit remains to its left: $7.05$.",
+        "Count the moves: from after the last zero to between $7$ and $0$ is $6$ places.",
+        "The original number is greater than $10$, so the exponent is positive: $7{,}050{,}000 = 7.05 \\times 10^6$.",
+        "Check: $10^6 = 1{,}000{,}000$, and $7.05 \\times 1{,}000{,}000 = 7{,}050{,}000$."
+      ],
+      "answer": "$7.05 \\times 10^6$"
+    },
+    {
+      "id": "ex-163",
+      "title": "Example 163. Multiply and expand to check",
+      "prompt": "Compute $(4 \\times 10^5)(3 \\times 10^{-2})$.",
+      "steps": [
+        "Multiply the coefficients and add the exponents: $4 \\times 3 = 12$, and $5 + (-2) = 3$.",
+        "The product is $12 \\times 10^3$. This is not yet scientific notation, because $12$ is not less than $10$.",
+        "Write $12 = 1.2 \\times 10^1$. Then $12 \\times 10^3 = 1.2 \\times 10^1 \\times 10^3 = 1.2 \\times 10^4$.",
+        "Check by expanding: $4 \\times 10^5 = 400{,}000$ and $3 \\times 10^{-2} = 0.03$. Then $400{,}000 \\times 0.03 = 12{,}000 = 1.2 \\times 10^4$."
+      ],
+      "answer": "$1.2 \\times 10^4$"
     }
   ],
   "exercises": [
@@ -63,13 +102,27 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [8],
+      "grades": [
+        8
+      ],
       "prompt": "Which number is written in scientific notation?",
       "choices": [
-        { "id": "a", "text": "$45 \\times 10^3$" },
-        { "id": "b", "text": "$4.5 \\times 10^3$" },
-        { "id": "c", "text": "$0.45 \\times 10^4$" },
-        { "id": "d", "text": "$45 \\times 10^2$" }
+        {
+          "id": "a",
+          "text": "$45 \\times 10^3$"
+        },
+        {
+          "id": "b",
+          "text": "$4.5 \\times 10^3$"
+        },
+        {
+          "id": "c",
+          "text": "$0.45 \\times 10^4$"
+        },
+        {
+          "id": "d",
+          "text": "$45 \\times 10^2$"
+        }
       ],
       "answerId": "b",
       "explanation": "Scientific notation requires $a \\times 10^n$ with $1 \\le a < 10$ and $n$ an integer. In $4.5 \\times 10^3$, the coefficient $4.5$ is at least $1$ and less than $10$. In $45 \\times 10^3$ and $45 \\times 10^2$ the coefficient is too large. In $0.45 \\times 10^4$ the coefficient is less than $1$."
@@ -78,13 +131,27 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [8],
+      "grades": [
+        8
+      ],
       "prompt": "Write $32,000$ in scientific notation.",
       "choices": [
-        { "id": "a", "text": "$32 \\times 10^3$" },
-        { "id": "b", "text": "$3.2 \\times 10^3$" },
-        { "id": "c", "text": "$3.2 \\times 10^4$" },
-        { "id": "d", "text": "$3.2 \\times 10^5$" }
+        {
+          "id": "a",
+          "text": "$32 \\times 10^3$"
+        },
+        {
+          "id": "b",
+          "text": "$3.2 \\times 10^3$"
+        },
+        {
+          "id": "c",
+          "text": "$3.2 \\times 10^4$"
+        },
+        {
+          "id": "d",
+          "text": "$3.2 \\times 10^5$"
+        }
       ],
       "answerId": "c",
       "explanation": "Place one digit from $1$ through $9$ in front of the decimal point: $3.2$. The point in $32,000$ starts at the end and moves $4$ places left to sit after the $3$. So $32,000 = 3.2 \\times 10^4$. Check: $3.2 \\times 10,000 = 32,000$."
@@ -93,13 +160,27 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [8],
+      "grades": [
+        8
+      ],
       "prompt": "Write $0.0045$ in scientific notation.",
       "choices": [
-        { "id": "a", "text": "$4.5 \\times 10^{-3}$" },
-        { "id": "b", "text": "$4.5 \\times 10^{3}$" },
-        { "id": "c", "text": "$4.5 \\times 10^{-4}$" },
-        { "id": "d", "text": "$45 \\times 10^{-4}$" }
+        {
+          "id": "a",
+          "text": "$4.5 \\times 10^{-3}$"
+        },
+        {
+          "id": "b",
+          "text": "$4.5 \\times 10^{3}$"
+        },
+        {
+          "id": "c",
+          "text": "$4.5 \\times 10^{-4}$"
+        },
+        {
+          "id": "d",
+          "text": "$45 \\times 10^{-4}$"
+        }
       ],
       "answerId": "a",
       "explanation": "Start with $4.5$. The point in $0.0045$ moves $3$ places right to sit after the $4$. Moving right means the original number is smaller than $1$, so the exponent is negative: $0.0045 = 4.5 \\times 10^{-3}$. Check: $10^{-3} = 0.001$, and $4.5 \\times 0.001 = 0.0045$."
@@ -108,13 +189,27 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [8],
+      "grades": [
+        8
+      ],
       "prompt": "Write $5{,}600$ in scientific notation.",
       "choices": [
-        { "id": "a", "text": "$56 \\times 10^2$" },
-        { "id": "b", "text": "$5.6 \\times 10^3$" },
-        { "id": "c", "text": "$5.6 \\times 10^2$" },
-        { "id": "d", "text": "$0.56 \\times 10^4$" }
+        {
+          "id": "a",
+          "text": "$56 \\times 10^2$"
+        },
+        {
+          "id": "b",
+          "text": "$5.6 \\times 10^3$"
+        },
+        {
+          "id": "c",
+          "text": "$5.6 \\times 10^2$"
+        },
+        {
+          "id": "d",
+          "text": "$0.56 \\times 10^4$"
+        }
       ],
       "answerId": "b",
       "explanation": "Scientific notation writes a number as a factor from $1$ up to but not including $10$, times a power of $10$. $5{,}600 = 5.6 \\times 1{,}000 = 5.6 \\times 10^3$. The factor $56$ is not less than $10$, and $0.56$ is less than $1$."
@@ -123,13 +218,27 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [8],
+      "grades": [
+        8
+      ],
       "prompt": "Write $708,000$ in scientific notation.",
       "choices": [
-        { "id": "a", "text": "$7.08 \\times 10^4$" },
-        { "id": "b", "text": "$7.08 \\times 10^5$" },
-        { "id": "c", "text": "$70.8 \\times 10^4$" },
-        { "id": "d", "text": "$7.08 \\times 10^6$" }
+        {
+          "id": "a",
+          "text": "$7.08 \\times 10^4$"
+        },
+        {
+          "id": "b",
+          "text": "$7.08 \\times 10^5$"
+        },
+        {
+          "id": "c",
+          "text": "$70.8 \\times 10^4$"
+        },
+        {
+          "id": "d",
+          "text": "$7.08 \\times 10^6$"
+        }
       ],
       "answerId": "b",
       "explanation": "Start with $7.08$. The point in $708,000$ moves $5$ places left to sit after the $7$. So $708,000 = 7.08 \\times 10^5$. Check: $7.08 \\times 100,000 = 708,000$."
@@ -138,13 +247,27 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [8],
+      "grades": [
+        8
+      ],
       "prompt": "Compute $(4 \\times 10^2)(2 \\times 10^5)$.",
       "choices": [
-        { "id": "a", "text": "$8 \\times 10^7$" },
-        { "id": "b", "text": "$6 \\times 10^7$" },
-        { "id": "c", "text": "$8 \\times 10^{10}$" },
-        { "id": "d", "text": "$8 \\times 10^3$" }
+        {
+          "id": "a",
+          "text": "$8 \\times 10^7$"
+        },
+        {
+          "id": "b",
+          "text": "$6 \\times 10^7$"
+        },
+        {
+          "id": "c",
+          "text": "$8 \\times 10^{10}$"
+        },
+        {
+          "id": "d",
+          "text": "$8 \\times 10^3$"
+        }
       ],
       "answerId": "a",
       "explanation": "Multiply the coefficients: $4 \\times 2 = 8$. Add the exponents: $10^2 \\times 10^5 = 10^{2+5} = 10^7$. The product is $8 \\times 10^7$. The coefficient $8$ is already at least $1$ and less than $10$. Multiplying the exponents would give $10^{10}$, which is the power-of-a-power rule, not the product rule."
@@ -153,13 +276,27 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [8],
+      "grades": [
+        8
+      ],
       "prompt": "The number $6.02 \\times 10^4$ equals which ordinary number?",
       "choices": [
-        { "id": "a", "text": "$602$" },
-        { "id": "b", "text": "$6,020$" },
-        { "id": "c", "text": "$60,200$" },
-        { "id": "d", "text": "$602,000$" }
+        {
+          "id": "a",
+          "text": "$602$"
+        },
+        {
+          "id": "b",
+          "text": "$6,020$"
+        },
+        {
+          "id": "c",
+          "text": "$60,200$"
+        },
+        {
+          "id": "d",
+          "text": "$602,000$"
+        }
       ],
       "answerId": "c",
       "explanation": "$10^4 = 10,000$. Then $6.02 \\times 10,000 = 60,200$. Moving the decimal point in $6.02$ four places to the right gives $60,200$."
@@ -168,13 +305,27 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [8],
+      "grades": [
+        8
+      ],
       "prompt": "A bacterium is $0.000003$ meter long. What is this length in scientific notation?",
       "choices": [
-        { "id": "a", "text": "$3 \\times 10^{-5}$ meter" },
-        { "id": "b", "text": "$3 \\times 10^{-6}$ meter" },
-        { "id": "c", "text": "$3 \\times 10^{6}$ meter" },
-        { "id": "d", "text": "$0.3 \\times 10^{-5}$ meter" }
+        {
+          "id": "a",
+          "text": "$3 \\times 10^{-5}$ meter"
+        },
+        {
+          "id": "b",
+          "text": "$3 \\times 10^{-6}$ meter"
+        },
+        {
+          "id": "c",
+          "text": "$3 \\times 10^{6}$ meter"
+        },
+        {
+          "id": "d",
+          "text": "$0.3 \\times 10^{-5}$ meter"
+        }
       ],
       "answerId": "b",
       "explanation": "Start with $3$. The point in $0.000003$ moves $6$ places right to sit after the $3$. The original number is smaller than $1$, so the exponent is negative: $0.000003 = 3 \\times 10^{-6}$. Check: $10^{-6} = 0.000001$, and $3 \\times 0.000001 = 0.000003$. The choice $0.3 \\times 10^{-5}$ names the same value, but the coefficient $0.3$ is less than $1$, so it is not scientific notation."
@@ -183,13 +334,27 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [8],
+      "grades": [
+        8
+      ],
       "prompt": "Compute $(5 \\times 10^3)(4 \\times 10^4)$. Write the product in scientific notation.",
       "choices": [
-        { "id": "a", "text": "$20 \\times 10^7$" },
-        { "id": "b", "text": "$9 \\times 10^7$" },
-        { "id": "c", "text": "$2 \\times 10^8$" },
-        { "id": "d", "text": "$2 \\times 10^7$" }
+        {
+          "id": "a",
+          "text": "$20 \\times 10^7$"
+        },
+        {
+          "id": "b",
+          "text": "$9 \\times 10^7$"
+        },
+        {
+          "id": "c",
+          "text": "$2 \\times 10^8$"
+        },
+        {
+          "id": "d",
+          "text": "$2 \\times 10^7$"
+        }
       ],
       "answerId": "c",
       "explanation": "Multiply the coefficients: $5 \\times 4 = 20$. Add the exponents: $10^3 \\times 10^4 = 10^7$. The product is $20 \\times 10^7$. That is not yet scientific notation, because $20$ is not less than $10$. Rewrite $20 = 2 \\times 10^1$, so $20 \\times 10^7 = 2 \\times 10^1 \\times 10^7 = 2 \\times 10^8$. Check: $5,000 \\times 40,000 = 200,000,000 = 2 \\times 10^8$."
@@ -198,13 +363,27 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [8],
+      "grades": [
+        8
+      ],
       "prompt": "Compute $\\frac{8 \\times 10^6}{2 \\times 10^2}$. Write the quotient in scientific notation.",
       "choices": [
-        { "id": "a", "text": "$4 \\times 10^4$" },
-        { "id": "b", "text": "$4 \\times 10^3$" },
-        { "id": "c", "text": "$6 \\times 10^4$" },
-        { "id": "d", "text": "$4 \\times 10^8$" }
+        {
+          "id": "a",
+          "text": "$4 \\times 10^4$"
+        },
+        {
+          "id": "b",
+          "text": "$4 \\times 10^3$"
+        },
+        {
+          "id": "c",
+          "text": "$6 \\times 10^4$"
+        },
+        {
+          "id": "d",
+          "text": "$4 \\times 10^8$"
+        }
       ],
       "answerId": "a",
       "explanation": "Divide the factors and subtract the exponents: $\\frac{8}{2} = 4$ and $10^{6-2} = 10^4$. The quotient is $4 \\times 10^4$. Subtracting $6 - 2$ is correct; adding the exponents would be for a product. $4$ is already between $1$ and $10$, so no extra rewrite is needed."
@@ -213,13 +392,27 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [8],
+      "grades": [
+        8
+      ],
       "prompt": "A speck of dust is $0.000072$ meter wide. What is this width in scientific notation?",
       "choices": [
-        { "id": "a", "text": "$7.2 \\times 10^{-5}$ meter" },
-        { "id": "b", "text": "$7.2 \\times 10^{-6}$ meter" },
-        { "id": "c", "text": "$7.2 \\times 10^{5}$ meter" },
-        { "id": "d", "text": "$72 \\times 10^{-6}$ meter" }
+        {
+          "id": "a",
+          "text": "$7.2 \\times 10^{-5}$ meter"
+        },
+        {
+          "id": "b",
+          "text": "$7.2 \\times 10^{-6}$ meter"
+        },
+        {
+          "id": "c",
+          "text": "$7.2 \\times 10^{5}$ meter"
+        },
+        {
+          "id": "d",
+          "text": "$72 \\times 10^{-6}$ meter"
+        }
       ],
       "answerId": "a",
       "explanation": "Move the decimal point so the factor is at least $1$ and less than $10$: $0.000072 = 7.2 \\times 10^{-5}$. The point moves $5$ places to the right, so the exponent is $-5$. The choice $7.2 \\times 10^{-6}$ moves one extra place. $72$ is not less than $10$."
@@ -228,13 +421,27 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [8],
+      "grades": [
+        8
+      ],
       "prompt": "Which comparison is correct?",
       "choices": [
-        { "id": "a", "text": "$3.1 \\times 10^4 < 9.8 \\times 10^3$" },
-        { "id": "b", "text": "$3.1 \\times 10^4 > 9.8 \\times 10^3$" },
-        { "id": "c", "text": "$3.1 \\times 10^4 = 9.8 \\times 10^3$" },
-        { "id": "d", "text": "$3.1 \\times 10^4 < 3.1 \\times 10^3$" }
+        {
+          "id": "a",
+          "text": "$3.1 \\times 10^4 < 9.8 \\times 10^3$"
+        },
+        {
+          "id": "b",
+          "text": "$3.1 \\times 10^4 > 9.8 \\times 10^3$"
+        },
+        {
+          "id": "c",
+          "text": "$3.1 \\times 10^4 = 9.8 \\times 10^3$"
+        },
+        {
+          "id": "d",
+          "text": "$3.1 \\times 10^4 < 3.1 \\times 10^3$"
+        }
       ],
       "answerId": "b",
       "explanation": "Write ordinary numbers: $3.1 \\times 10^4 = 31{,}000$ and $9.8 \\times 10^3 = 9{,}800$. Then $31{,}000 > 9{,}800$. A larger exponent of $10$ can outweigh a larger leading factor. The choice that compares only $3.1$ and $9.8$ ignores the powers of $10$."

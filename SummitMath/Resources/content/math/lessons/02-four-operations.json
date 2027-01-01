@@ -3,7 +3,9 @@
   "number": 2,
   "title": "The Four Operations and Their Names",
   "unitId": "number-sense",
-  "grades": [6],
+  "grades": [
+    6
+  ],
   "summary": "Addition, subtraction, multiplication, and division each have names for the numbers they use and the results they produce. Multiplication is repeated addition, and division can leave a remainder smaller than the divisor. Division by zero is not allowed, because no number times zero can give a nonzero dividend, and zero divided by zero does not have one answer.",
   "estimatedMinutes": 16,
   "objectives": [
@@ -69,6 +71,41 @@
         "Check by multiplying. $14 \\times 29 = 14 \\times 20 + 14 \\times 9 = 280 + 126 = 406$. The product is the original dividend, and the remainder is $0$."
       ],
       "answer": "$29$"
+    },
+    {
+      "id": "ex-118",
+      "title": "Example 118. Name the sum and the difference",
+      "prompt": "Compute $58 + 27$ and $83 - 29$. Name the sum and the difference.",
+      "steps": [
+        "Addition combines amounts. $58 + 27 = 85$. The result of addition is the sum, so the sum is $85$.",
+        "Subtraction finds how much is left, or how far apart two amounts are. $83 - 29 = 54$. The result of subtraction is the difference, so the difference is $54$.",
+        "Check the subtraction by adding: $54 + 29 = 83$. The check recovers the original number, so the difference is correct."
+      ],
+      "answer": "The sum is $85$. The difference is $54$."
+    },
+    {
+      "id": "ex-119",
+      "title": "Example 119. Check subtraction by adding",
+      "prompt": "Compute $126 - 48$, and check the result by adding.",
+      "steps": [
+        "Subtract the ones. $6$ is smaller than $8$, so regroup $1$ ten as $10$ ones. Then $16 - 8 = 8$.",
+        "The tens digit is now $1$, not $2$. Subtract the tens: $1 - 4$ needs another regroup. $11 - 4 = 7$. The hundreds digit is now $0$.",
+        "The difference is $78$.",
+        "Check by adding the difference and the number that was subtracted: $78 + 48 = 126$. The sum is the original number, so the subtraction is correct."
+      ],
+      "answer": "$78$"
+    },
+    {
+      "id": "ex-120",
+      "title": "Example 120. Quotient with a remainder, and division by zero",
+      "prompt": "Compute $95 \\div 8$. Then explain why $7 \\div 0$ has no answer.",
+      "steps": [
+        "Find how many times $8$ fits into $95$. $8 \\times 11 = 88$, and $8 \\times 12 = 96$, which is already larger than $95$. So $8$ fits $11$ times.",
+        "Subtract: $95 - 88 = 7$. The remainder is $7$, and $7$ is smaller than the divisor $8$.",
+        "The quotient is $11$ remainder $7$. Check: $8 \\times 11 + 7 = 88 + 7 = 95$.",
+        "Division by zero is not allowed. If $7 \\div 0$ had a quotient $q$, then $0 \\times q$ would have to equal $7$. But $0$ times any number is $0$, never $7$. So no such quotient exists."
+      ],
+      "answer": "$11$ remainder $7$. $7 \\div 0$ has no answer, because no number times $0$ equals $7$."
     }
   ],
   "exercises": [
@@ -76,13 +113,27 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "In $9 + 6 = 15$, what is $15$ called?",
       "choices": [
-        { "id": "a", "text": "the difference" },
-        { "id": "b", "text": "the product" },
-        { "id": "c", "text": "the sum" },
-        { "id": "d", "text": "the quotient" }
+        {
+          "id": "a",
+          "text": "the difference"
+        },
+        {
+          "id": "b",
+          "text": "the product"
+        },
+        {
+          "id": "c",
+          "text": "the sum"
+        },
+        {
+          "id": "d",
+          "text": "the quotient"
+        }
       ],
       "answerId": "c",
       "explanation": "Addition puts amounts together, and the result is the sum. In $9 + 6 = 15$, the sum is $15$. A difference is the result of subtraction. A product is the result of multiplication. A quotient is the result of division."
@@ -91,13 +142,27 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Which addition check shows that $18 - 7 = 11$ is correct?",
       "choices": [
-        { "id": "a", "text": "$11 + 7 = 18$" },
-        { "id": "b", "text": "$18 + 7 = 25$" },
-        { "id": "c", "text": "$11 \\times 7 = 77$" },
-        { "id": "d", "text": "$11 + 7 = 17$" }
+        {
+          "id": "a",
+          "text": "$11 + 7 = 18$"
+        },
+        {
+          "id": "b",
+          "text": "$18 + 7 = 25$"
+        },
+        {
+          "id": "c",
+          "text": "$11 \\times 7 = 77$"
+        },
+        {
+          "id": "d",
+          "text": "$11 + 7 = 17$"
+        }
       ],
       "answerId": "a",
       "explanation": "You can check subtraction by adding. If $18 - 7 = 11$, then $11 + 7$ should equal $18$. Choice $b$ adds the original numbers. Choice $c$ multiplies instead of checking by addition. Choice $d$ adds the difference and the amount taken away, but $11 + 7 = 18$, not $17$."
@@ -106,13 +171,27 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "In $\\frac{20}{5} = 4$, which number is the divisor?",
       "choices": [
-        { "id": "a", "text": "$20$" },
-        { "id": "b", "text": "$5$" },
-        { "id": "c", "text": "$4$" },
-        { "id": "d", "text": "$25$" }
+        {
+          "id": "a",
+          "text": "$20$"
+        },
+        {
+          "id": "b",
+          "text": "$5$"
+        },
+        {
+          "id": "c",
+          "text": "$4$"
+        },
+        {
+          "id": "d",
+          "text": "$25$"
+        }
       ],
       "answerId": "b",
       "explanation": "In division written with a bar, the number above the bar is the dividend and the number below the bar is the divisor. The result is the quotient. Here the dividend is $20$, the divisor is $5$, and the quotient is $4$. Check: $4 \\times 5 = 20$."
@@ -121,13 +200,27 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "In $7 \\times 8 = 56$, what is $56$ called?",
       "choices": [
-        { "id": "a", "text": "the sum" },
-        { "id": "b", "text": "the difference" },
-        { "id": "c", "text": "the product" },
-        { "id": "d", "text": "the quotient" }
+        {
+          "id": "a",
+          "text": "the sum"
+        },
+        {
+          "id": "b",
+          "text": "the difference"
+        },
+        {
+          "id": "c",
+          "text": "the product"
+        },
+        {
+          "id": "d",
+          "text": "the quotient"
+        }
       ],
       "answerId": "c",
       "explanation": "The result of multiplication is the product. In $7 \\times 8 = 56$, the product is $56$. The numbers $7$ and $8$ are the factors. A sum is the result of addition, and a quotient is the result of division."
@@ -136,13 +229,27 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "A teacher packs $17$ pencils into boxes that hold $5$ pencils each. How many full boxes can be packed, and how many pencils are left over?",
       "choices": [
-        { "id": "a", "text": "$3$ full boxes and $2$ pencils left over" },
-        { "id": "b", "text": "$2$ full boxes and $7$ pencils left over" },
-        { "id": "c", "text": "$3$ full boxes and $5$ pencils left over" },
-        { "id": "d", "text": "$4$ full boxes and $3$ pencils left over" }
+        {
+          "id": "a",
+          "text": "$3$ full boxes and $2$ pencils left over"
+        },
+        {
+          "id": "b",
+          "text": "$2$ full boxes and $7$ pencils left over"
+        },
+        {
+          "id": "c",
+          "text": "$3$ full boxes and $5$ pencils left over"
+        },
+        {
+          "id": "d",
+          "text": "$4$ full boxes and $3$ pencils left over"
+        }
       ],
       "answerId": "a",
       "explanation": "Divide $17$ by $5$. $5 \\times 3 = 15$, and $17 - 15 = 2$. So $\\frac{17}{5}$ is $3$ with remainder $2$. The remainder $2$ is smaller than the divisor $5$, as required. Choice $b$ stops too soon and leaves a remainder larger than the divisor. Choice $c$ uses the divisor as the remainder. Choice $d$ tries $4$ boxes, but $5 \\times 4 = 20$, which is more pencils than the teacher has."
@@ -151,13 +258,27 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Compute $28 \\times 15$ by breaking $15$ into $10 + 5$.",
       "choices": [
-        { "id": "a", "text": "$280$" },
-        { "id": "b", "text": "$140$" },
-        { "id": "c", "text": "$420$" },
-        { "id": "d", "text": "$43$" }
+        {
+          "id": "a",
+          "text": "$280$"
+        },
+        {
+          "id": "b",
+          "text": "$140$"
+        },
+        {
+          "id": "c",
+          "text": "$420$"
+        },
+        {
+          "id": "d",
+          "text": "$43$"
+        }
       ],
       "answerId": "c",
       "explanation": "Break $15$ into $10 + 5$. Then $28 \\times 15 = 28 \\times 10 + 28 \\times 5 = 280 + 140 = 420$. Choice $a$ stops after $28 \\times 10$. Choice $b$ computes only $28 \\times 5$. Choice $d$ adds $28 + 15$ instead of multiplying."
@@ -166,13 +287,27 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Why is there no answer to $\\frac{8}{0}$?",
       "choices": [
-        { "id": "a", "text": "Because $8 \\times 0 = 0$, so the quotient is $0$." },
-        { "id": "b", "text": "Because $\\frac{8}{0}$ would have to be a number $n$ such that $0 \\times n = 8$, and $0$ times any number is $0$, never $8$." },
-        { "id": "c", "text": "Because division always leaves a remainder, and $0$ cannot be a remainder." },
-        { "id": "d", "text": "Because $8$ is even, and even numbers cannot be divided." }
+        {
+          "id": "a",
+          "text": "Because $8 \\times 0 = 0$, so the quotient is $0$."
+        },
+        {
+          "id": "b",
+          "text": "Because $\\frac{8}{0}$ would have to be a number $n$ such that $0 \\times n = 8$, and $0$ times any number is $0$, never $8$."
+        },
+        {
+          "id": "c",
+          "text": "Because division always leaves a remainder, and $0$ cannot be a remainder."
+        },
+        {
+          "id": "d",
+          "text": "Because $8$ is even, and even numbers cannot be divided."
+        }
       ],
       "answerId": "b",
       "explanation": "Division by zero is not allowed. $\\frac{8}{0}$ would have to be a number $n$ such that $0 \\times n = 8$. But $0$ times any number is $0$, never $8$, so no such $n$ exists. Choice $a$ multiplies instead of using the meaning of division. Choice $c$ confuses a remainder with the divisor. Choice $d$ is not a rule of division."
@@ -181,13 +316,27 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Compute $\\frac{405}{15}$.",
       "choices": [
-        { "id": "a", "text": "$25$" },
-        { "id": "b", "text": "$27$" },
-        { "id": "c", "text": "$29$" },
-        { "id": "d", "text": "$30$" }
+        {
+          "id": "a",
+          "text": "$25$"
+        },
+        {
+          "id": "b",
+          "text": "$27$"
+        },
+        {
+          "id": "c",
+          "text": "$29$"
+        },
+        {
+          "id": "d",
+          "text": "$30$"
+        }
       ],
       "answerId": "b",
       "explanation": "Divide: $15 \\times 20 = 300$, and $405 - 300 = 105$. Then $15 \\times 7 = 105$. Add the counts: $20 + 7 = 27$. Check by multiplying: $15 \\times 27 = 405$. The choice $25$ stops after $15 \\times 25 = 375$ and ignores the leftover $30$."
@@ -196,13 +345,27 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Compute $\\frac{532}{19}$.",
       "choices": [
-        { "id": "a", "text": "$27$" },
-        { "id": "b", "text": "$28$" },
-        { "id": "c", "text": "$29$" },
-        { "id": "d", "text": "$38$" }
+        {
+          "id": "a",
+          "text": "$27$"
+        },
+        {
+          "id": "b",
+          "text": "$28$"
+        },
+        {
+          "id": "c",
+          "text": "$29$"
+        },
+        {
+          "id": "d",
+          "text": "$38$"
+        }
       ],
       "answerId": "b",
       "explanation": "Find how many times $19$ fits into $532$. Try $20$: $19 \\times 20 = 380$. Then $532 - 380 = 152$. Next, $19 \\times 8 = 152$, and the remainder is $0$. Add the counts: $20 + 8 = 28$. Check: $19 \\times 28 = 19 \\times 20 + 19 \\times 8 = 380 + 152 = 532$. Choice $a$ is one too small: $19 \\times 27 = 513$. Choice $c$ is one too large: $19 \\times 29 = 551$. Choice $d$ is $19 \\times 2 = 38$, which is far too small."
@@ -211,13 +374,27 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Which statement about $\\frac{0}{0}$ is correct?",
       "choices": [
-        { "id": "a", "text": "$\\frac{0}{0} = 0$, because zero divided by any number is zero." },
-        { "id": "b", "text": "$\\frac{0}{0} = 1$, because a number divided by itself is $1$." },
-        { "id": "c", "text": "$\\frac{0}{0}$ is not allowed, because $0 \\times n = 0$ is true for every $n$, so there is not one answer." },
-        { "id": "d", "text": "$\\frac{0}{0} = 0$, because the remainder is always smaller than the divisor." }
+        {
+          "id": "a",
+          "text": "$\\frac{0}{0} = 0$, because zero divided by any number is zero."
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{0}{0} = 1$, because a number divided by itself is $1$."
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{0}{0}$ is not allowed, because $0 \\times n = 0$ is true for every $n$, so there is not one answer."
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{0}{0} = 0$, because the remainder is always smaller than the divisor."
+        }
       ],
       "answerId": "c",
       "explanation": "The expression $\\frac{0}{0}$ is not allowed. If it named a quotient $n$, then $0 \\times n$ would have to equal $0$. That equation is true for every $n$, so there is not one answer. Choice $a$ treats division by zero like division of zero by a nonzero number. Choice $b$ uses the rule that a nonzero number divided by itself is $1$, which does not apply when the divisor is $0$. Choice $d$ mixes the remainder rule with division by zero."
@@ -226,13 +403,27 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Compute $\\frac{728}{26}$.",
       "choices": [
-        { "id": "a", "text": "$26$" },
-        { "id": "b", "text": "$27$" },
-        { "id": "c", "text": "$28$" },
-        { "id": "d", "text": "$29$" }
+        {
+          "id": "a",
+          "text": "$26$"
+        },
+        {
+          "id": "b",
+          "text": "$27$"
+        },
+        {
+          "id": "c",
+          "text": "$28$"
+        },
+        {
+          "id": "d",
+          "text": "$29$"
+        }
       ],
       "answerId": "c",
       "explanation": "Try $26 \\times 20 = 520$. Subtract: $728 - 520 = 208$. Then $26 \\times 8 = 208$. Add: $20 + 8 = 28$. Check: $26 \\times 28 = 26 \\times 20 + 26 \\times 8 = 520 + 208 = 728$. The choice $27$ would give $26 \\times 27 = 702$, which is $26$ short of $728$."
@@ -241,13 +432,27 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "A baker has $50$ muffins and packs $6$ muffins in each box. How many full boxes can be packed, and how many muffins are left over?",
       "choices": [
-        { "id": "a", "text": "$8$ full boxes and $2$ muffins left over" },
-        { "id": "b", "text": "$8$ full boxes and $6$ muffins left over" },
-        { "id": "c", "text": "$7$ full boxes and $8$ muffins left over" },
-        { "id": "d", "text": "$9$ full boxes and $4$ muffins left over" }
+        {
+          "id": "a",
+          "text": "$8$ full boxes and $2$ muffins left over"
+        },
+        {
+          "id": "b",
+          "text": "$8$ full boxes and $6$ muffins left over"
+        },
+        {
+          "id": "c",
+          "text": "$7$ full boxes and $8$ muffins left over"
+        },
+        {
+          "id": "d",
+          "text": "$9$ full boxes and $4$ muffins left over"
+        }
       ],
       "answerId": "a",
       "explanation": "Divide $50$ by $6$. $6 \\times 8 = 48$, and $50 - 48 = 2$. So there are $8$ full boxes and $2$ muffins left over. The remainder must be smaller than the divisor $6$, so $8$ leftover muffins is not possible. $6 \\times 9 = 54$, which is more muffins than the baker has."

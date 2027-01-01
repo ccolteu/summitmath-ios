@@ -3,7 +3,10 @@
   "number": 30,
   "title": "Polygons and Quadrilaterals",
   "unitId": "geometry",
-  "grades": [6, 7],
+  "grades": [
+    6,
+    7
+  ],
   "summary": "A polygon is a closed figure made of line segments. This lesson names the main quadrilaterals and lists the facts that follow from their sides, angles, and diagonals. You will also find the interior angle sum of any polygon and use exterior angles, which always add to 360°.",
   "estimatedMinutes": 20,
   "objectives": [
@@ -655,6 +658,80 @@
           }
         ]
       }
+    },
+    {
+      "id": "ex-198",
+      "title": "Example 198. Name a quadrilateral",
+      "prompt": "A quadrilateral has two pairs of parallel sides, four right angles, and sides that are not all equal. What is it?",
+      "steps": [
+        "A quadrilateral with two pairs of parallel sides is a parallelogram.",
+        "A parallelogram with four right angles is a rectangle.",
+        "A rectangle with all sides equal would be a square. The sides are not all equal, so this is a rectangle that is not a square."
+      ],
+      "answer": "A rectangle that is not a square",
+      "figure": {
+        "type": "geometry",
+        "caption": "A rectangle has four right angles and opposite sides equal.",
+        "shapes": [
+          {
+            "kind": "polygon",
+            "fill": true,
+            "color": "navy",
+            "vertices": [
+              {
+                "x": 0.6,
+                "y": 0.8
+              },
+              {
+                "x": 5.2,
+                "y": 0.8
+              },
+              {
+                "x": 5.2,
+                "y": 3.2
+              },
+              {
+                "x": 0.6,
+                "y": 3.2
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ex-199",
+      "title": "Example 199. Interior angle sum of a hexagon",
+      "prompt": "Find the sum of the interior angles of a hexagon.",
+      "steps": [
+        "A hexagon has $6$ sides. The interior angle sum of an $n$-gon is $(n - 2) \\times 180^\\circ$.",
+        "For $n = 6$, the sum is $(6 - 2) \\times 180^\\circ = 4 \\times 180^\\circ = 720^\\circ$.",
+        "A hexagon can be cut into $4$ triangles, and each triangle contributes $180^\\circ$."
+      ],
+      "answer": "$720^\\circ$"
+    },
+    {
+      "id": "ex-200",
+      "title": "Example 200. Exterior angles of a pentagon",
+      "prompt": "One exterior angle of a regular pentagon is needed. First, what is the sum of the exterior angles of any pentagon? Then find one exterior angle of a regular pentagon.",
+      "steps": [
+        "The exterior angles of any polygon add to $360^\\circ$, one at each vertex.",
+        "A regular pentagon has $5$ equal exterior angles, so each one is $\\frac{360}{5} = 72^\\circ$.",
+        "Check with the interior angle: each interior angle is $180 - 72 = 108^\\circ$, and $5 \\times 108 = 540$, which matches $(5 - 2) \\times 180 = 540$."
+      ],
+      "answer": "The exterior angles add to $360^\\circ$. Each exterior angle of a regular pentagon is $72^\\circ$."
+    },
+    {
+      "id": "ex-201",
+      "title": "Example 201. Sides from one exterior angle",
+      "prompt": "Each exterior angle of a regular polygon measures $40^\\circ$. How many sides does it have?",
+      "steps": [
+        "The exterior angles of a polygon add to $360^\\circ$.",
+        "In a regular polygon the exterior angles are equal, so the number of sides is $\\frac{360}{40} = 9$.",
+        "The polygon is a regular nonagon.",
+        "Check: each interior angle is $180 - 40 = 140^\\circ$, and $\\frac{(9 - 2) \\times 180}{9} = 140$."
+      ],
+      "answer": "$9$ sides"
     }
   ],
   "exercises": [
@@ -662,7 +739,10 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [6, 7],
+      "grades": [
+        6,
+        7
+      ],
       "prompt": "Which statement is true of every parallelogram?",
       "choices": [
         {
@@ -689,7 +769,10 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [6, 7],
+      "grades": [
+        6,
+        7
+      ],
       "prompt": "What is the sum of the interior angles of a hexagon?",
       "choices": [
         {
@@ -716,7 +799,10 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [6, 7],
+      "grades": [
+        6,
+        7
+      ],
       "prompt": "A regular polygon has 9 sides. What is the measure of one exterior angle?",
       "choices": [
         {
@@ -743,7 +829,10 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [6, 7],
+      "grades": [
+        6,
+        7
+      ],
       "prompt": "What is the sum of the interior angles of a pentagon?",
       "choices": [
         {
@@ -770,7 +859,10 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [6, 7],
+      "grades": [
+        6,
+        7
+      ],
       "prompt": "In parallelogram $ABCD$, angle $A$ measures $68^\\circ$. What is the measure of angle $B$, the consecutive angle?",
       "choices": [
         {
@@ -797,7 +889,10 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [6, 7],
+      "grades": [
+        6,
+        7
+      ],
       "prompt": "A school courtyard is a regular octagon. Each interior angle of a regular octagon is which measure?",
       "choices": [
         {
@@ -824,7 +919,10 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [6, 7],
+      "grades": [
+        6,
+        7
+      ],
       "prompt": "Which figure must have perpendicular diagonals?",
       "choices": [
         {
@@ -851,7 +949,10 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [6, 7],
+      "grades": [
+        6,
+        7
+      ],
       "prompt": "In parallelogram $ABCD$, angle $A$ measures $115^\\circ$. What is the measure of angle $C$, the opposite angle?",
       "choices": [
         {
@@ -878,7 +979,10 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [6, 7],
+      "grades": [
+        6,
+        7
+      ],
       "prompt": "Each interior angle of a regular polygon measures $140^\\circ$. How many sides does the polygon have?",
       "choices": [
         {
@@ -905,7 +1009,10 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [6, 7],
+      "grades": [
+        6,
+        7
+      ],
       "prompt": "A convex polygon has interior angle sum $1620^\\circ$. How many triangles are formed when you draw every diagonal from one vertex?",
       "choices": [
         {
@@ -932,7 +1039,10 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [6, 7],
+      "grades": [
+        6,
+        7
+      ],
       "prompt": "Each exterior angle of a regular polygon measures $24^\\circ$. How many sides does the polygon have?",
       "choices": [
         {
@@ -959,7 +1069,10 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [6, 7],
+      "grades": [
+        6,
+        7
+      ],
       "prompt": "A convex polygon has $11$ sides. How many triangles are formed when you draw every diagonal from one vertex?",
       "choices": [
         {

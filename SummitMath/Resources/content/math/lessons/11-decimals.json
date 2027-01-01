@@ -3,7 +3,9 @@
   "number": 11,
   "title": "Decimals",
   "unitId": "fractions-decimals",
-  "grades": [6],
+  "grades": [
+    6
+  ],
   "summary": "A decimal uses a decimal point to extend place value to pieces smaller than 1. You will add, subtract, multiply, and divide decimals, and you will decide when a fraction becomes a terminating decimal or a repeating decimal.",
   "estimatedMinutes": 20,
   "objectives": [
@@ -57,6 +59,42 @@
         "Check: $0.4 \\times 9 = 3.6$. The product is the original dividend."
       ],
       "answer": "$9$"
+    },
+    {
+      "id": "ex-149",
+      "title": "Example 149. Read 0.36 as a fraction",
+      "prompt": "Read $0.36$ using place value, and write it as a fraction in lowest terms.",
+      "steps": [
+        "The first place after the decimal point is tenths. The second place is hundredths. So $0.36$ is $3$ tenths and $6$ hundredths.",
+        "As a fraction, $0.36 = \\frac{36}{100}$.",
+        "Simplify. $36 = 2 \\times 2 \\times 3 \\times 3$ and $100 = 2 \\times 2 \\times 5 \\times 5$. Cut two $2$s: $\\frac{9}{25}$.",
+        "$9$ and $25$ share no prime factor, so $\\frac{9}{25}$ is in lowest terms."
+      ],
+      "answer": "$\\frac{9}{25}$"
+    },
+    {
+      "id": "ex-150",
+      "title": "Example 150. Add and subtract decimals",
+      "prompt": "Compute $4.7 + 2.85$ and $6.3 - 1.48$.",
+      "steps": [
+        "Line up the decimal points so that tenths sit under tenths and hundredths sit under hundredths. Write $4.7$ as $4.70$.",
+        "Add: $4.70 + 2.85 = 7.55$.",
+        "Write $6.3$ as $6.30$. Subtract: $6.30 - 1.48 = 4.82$.",
+        "Check the subtraction by adding: $4.82 + 1.48 = 6.30$."
+      ],
+      "answer": "$7.55$ and $4.82$"
+    },
+    {
+      "id": "ex-151",
+      "title": "Example 151. Terminating or repeating decimal",
+      "prompt": "Does $\\frac{3}{8}$ become a terminating decimal or a repeating decimal? What about $\\frac{1}{6}$?",
+      "steps": [
+        "A fraction in lowest terms becomes a terminating decimal when the denominator's only prime factors are $2$ and $5$. Otherwise the decimal repeats.",
+        "$\\frac{3}{8}$ is in lowest terms, and $8 = 2 \\times 2 \\times 2$. The only prime factor is $2$, so the decimal terminates.",
+        "Divide: $3 \\div 8 = 0.375$.",
+        "$\\frac{1}{6}$ is in lowest terms, and $6 = 2 \\times 3$. The factor $3$ is not $2$ or $5$, so the decimal repeats: $1 \\div 6 = 0.1\\overline{6}$."
+      ],
+      "answer": "$\\frac{3}{8} = 0.375$, terminating. $\\frac{1}{6} = 0.1\\overline{6}$, repeating."
     }
   ],
   "exercises": [
@@ -64,13 +102,27 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "What is the value of the digit 6 in $4.067$?",
       "choices": [
-        { "id": "a", "text": "$6$ tenths" },
-        { "id": "b", "text": "$6$ hundredths" },
-        { "id": "c", "text": "$6$ thousandths" },
-        { "id": "d", "text": "$6$ ones" }
+        {
+          "id": "a",
+          "text": "$6$ tenths"
+        },
+        {
+          "id": "b",
+          "text": "$6$ hundredths"
+        },
+        {
+          "id": "c",
+          "text": "$6$ thousandths"
+        },
+        {
+          "id": "d",
+          "text": "$6$ ones"
+        }
       ],
       "answerId": "b",
       "explanation": "To the right of the decimal point, the places are tenths, hundredths, then thousandths. In $4.067$, the 0 is in the tenths place, the 6 is in the hundredths place, and the 7 is in the thousandths place. So the 6 is worth $6$ hundredths, or $\\frac{6}{100}$."
@@ -79,13 +131,27 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Which fraction equals $3.25$?",
       "choices": [
-        { "id": "a", "text": "$\\frac{325}{10}$" },
-        { "id": "b", "text": "$\\frac{32}{100}$" },
-        { "id": "c", "text": "$\\frac{325}{100}$" },
-        { "id": "d", "text": "$\\frac{325}{1,000}$" }
+        {
+          "id": "a",
+          "text": "$\\frac{325}{10}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{32}{100}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{325}{100}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{325}{1,000}$"
+        }
       ],
       "answerId": "c",
       "explanation": "$3.25$ means $3 + \\frac{2}{10} + \\frac{5}{100}$. Rewrite the whole number and the tenths as hundredths: $3 = \\frac{300}{100}$ and $\\frac{2}{10} = \\frac{20}{100}$. Then $\\frac{300}{100} + \\frac{20}{100} + \\frac{5}{100} = \\frac{325}{100}$. The last digit is in the hundredths place, so the denominator is $100$, not $10$ or $1,000$."
@@ -94,13 +160,27 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Compute $5.6 + 2.47$.",
       "choices": [
-        { "id": "a", "text": "$7.07$" },
-        { "id": "b", "text": "$8.07$" },
-        { "id": "c", "text": "$7.53$" },
-        { "id": "d", "text": "$8.03$" }
+        {
+          "id": "a",
+          "text": "$7.07$"
+        },
+        {
+          "id": "b",
+          "text": "$8.07$"
+        },
+        {
+          "id": "c",
+          "text": "$7.53$"
+        },
+        {
+          "id": "d",
+          "text": "$8.03$"
+        }
       ],
       "answerId": "b",
       "explanation": "Line up the decimal points. Write $5.6$ as $5.60$ so both numbers have hundredths. Then add as whole numbers: $560 + 247 = 807$. The sum has two decimal places, so $5.60 + 2.47 = 8.07$. Adding $5.6 + 2.47$ as if they were $56 + 247$ without lining up the points would give a wrong place value."
@@ -109,13 +189,27 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "A runner covers $2.75$ kilometers on Monday and $1.8$ kilometers on Tuesday. How many kilometers does the runner cover in all?",
       "choices": [
-        { "id": "a", "text": "$3.55$ kilometers" },
-        { "id": "b", "text": "$4.55$ kilometers" },
-        { "id": "c", "text": "$4.83$ kilometers" },
-        { "id": "d", "text": "$4.05$ kilometers" }
+        {
+          "id": "a",
+          "text": "$3.55$ kilometers"
+        },
+        {
+          "id": "b",
+          "text": "$4.55$ kilometers"
+        },
+        {
+          "id": "c",
+          "text": "$4.83$ kilometers"
+        },
+        {
+          "id": "d",
+          "text": "$4.05$ kilometers"
+        }
       ],
       "answerId": "b",
       "explanation": "Line up the decimal points and write $1.8$ as $1.80$. Then $2.75 + 1.80 = 4.55$. Check by subtracting: $4.55 - 2.75 = 1.80$, which returns Tuesday's distance. The total is $4.55$ kilometers."
@@ -124,13 +218,27 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Compute $3.2 \\times 0.15$.",
       "choices": [
-        { "id": "a", "text": "$4.8$" },
-        { "id": "b", "text": "$0.048$" },
-        { "id": "c", "text": "$0.48$" },
-        { "id": "d", "text": "$48$" }
+        {
+          "id": "a",
+          "text": "$4.8$"
+        },
+        {
+          "id": "b",
+          "text": "$0.048$"
+        },
+        {
+          "id": "c",
+          "text": "$0.48$"
+        },
+        {
+          "id": "d",
+          "text": "$48$"
+        }
       ],
       "answerId": "c",
       "explanation": "Multiply as whole numbers: $32 \\times 15 = 480$. Count decimal places: $3.2$ has 1 place and $0.15$ has 2 places, so the product has 3 places. Put the point 3 places from the right of $480$, getting $0.480$, which is $0.48$. Check with fractions: $0.15 = \\frac{15}{100} = \\frac{3}{20}$, and $3.2 \\times \\frac{3}{20} = \\frac{9.6}{20} = 0.48$."
@@ -139,13 +247,27 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Compute $\\frac{7.2}{0.9}$.",
       "choices": [
-        { "id": "a", "text": "$0.8$" },
-        { "id": "b", "text": "$8$" },
-        { "id": "c", "text": "$80$" },
-        { "id": "d", "text": "$6.3$" }
+        {
+          "id": "a",
+          "text": "$0.8$"
+        },
+        {
+          "id": "b",
+          "text": "$8$"
+        },
+        {
+          "id": "c",
+          "text": "$80$"
+        },
+        {
+          "id": "d",
+          "text": "$6.3$"
+        }
       ],
       "answerId": "b",
       "explanation": "The divisor $0.9$ is not a whole number. Multiply the dividend and the divisor by 10. That multiplies by $\\frac{10}{10} = 1$, so the quotient stays the same. Then $7.2 \\times 10 = 72$ and $0.9 \\times 10 = 9$, so the problem is $\\frac{72}{9} = 8$. Check: $0.9 \\times 8 = 7.2$."
@@ -154,13 +276,27 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Which fraction becomes a terminating decimal?",
       "choices": [
-        { "id": "a", "text": "$\\frac{5}{6}$" },
-        { "id": "b", "text": "$\\frac{2}{7}$" },
-        { "id": "c", "text": "$\\frac{3}{8}$" },
-        { "id": "d", "text": "$\\frac{4}{9}$" }
+        {
+          "id": "a",
+          "text": "$\\frac{5}{6}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{2}{7}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{3}{8}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{4}{9}$"
+        }
       ],
       "answerId": "c",
       "explanation": "A fraction in lowest terms becomes a terminating decimal when the only prime factors of the denominator are 2 and 5. $\\frac{3}{8}$ is already in lowest terms, and $8 = 2 \\times 2 \\times 2$, so the decimal terminates: $\\frac{3}{8} = 0.375$. The denominators 6, 7, and 9 have prime factors other than 2 and 5, so those decimals repeat."
@@ -169,13 +305,27 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "A store sells ribbon for $\\$1.25$ per meter. Maya buys $3.6$ meters. How much does she pay?",
       "choices": [
-        { "id": "a", "text": "$\\$4.50$" },
-        { "id": "b", "text": "$\\$4.85$" },
-        { "id": "c", "text": "$\\$0.45$" },
-        { "id": "d", "text": "$\\$45.00$" }
+        {
+          "id": "a",
+          "text": "$\\$4.50$"
+        },
+        {
+          "id": "b",
+          "text": "$\\$4.85$"
+        },
+        {
+          "id": "c",
+          "text": "$\\$0.45$"
+        },
+        {
+          "id": "d",
+          "text": "$\\$45.00$"
+        }
       ],
       "answerId": "a",
       "explanation": "The cost is $1.25 \\times 3.6$. Multiply as whole numbers: $125 \\times 36$. First $125 \\times 30 = 3,750$. Then $125 \\times 6 = 750$. Add: $3,750 + 750 = 4,500$. The factors have 2 decimal places and 1 decimal place, so the product has 3 decimal places: $4.500$, which is $4.50$. Maya pays $\\$4.50$."
@@ -184,13 +334,27 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Compute $4.08 \\times 2.5$.",
       "choices": [
-        { "id": "a", "text": "$10.2$" },
-        { "id": "b", "text": "$1.02$" },
-        { "id": "c", "text": "$6.58$" },
-        { "id": "d", "text": "$102$" }
+        {
+          "id": "a",
+          "text": "$10.2$"
+        },
+        {
+          "id": "b",
+          "text": "$1.02$"
+        },
+        {
+          "id": "c",
+          "text": "$6.58$"
+        },
+        {
+          "id": "d",
+          "text": "$102$"
+        }
       ],
       "answerId": "a",
       "explanation": "Multiply as whole numbers: $408 \\times 25$. $408 \\times 20 = 8{,}160$ and $408 \\times 5 = 2{,}040$. Add: $8{,}160 + 2{,}040 = 10{,}200$. The factors have $2$ decimal places and $1$ decimal place, so the product has $3$ decimal places: $10.200$, which is $10.2$. The choice $1.02$ puts the decimal point in the wrong place."
@@ -199,13 +363,27 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Compute $\\frac{6.3}{0.07}$.",
       "choices": [
-        { "id": "a", "text": "$0.9$" },
-        { "id": "b", "text": "$9$" },
-        { "id": "c", "text": "$90$" },
-        { "id": "d", "text": "$0.09$" }
+        {
+          "id": "a",
+          "text": "$0.9$"
+        },
+        {
+          "id": "b",
+          "text": "$9$"
+        },
+        {
+          "id": "c",
+          "text": "$90$"
+        },
+        {
+          "id": "d",
+          "text": "$0.09$"
+        }
       ],
       "answerId": "c",
       "explanation": "The divisor $0.07$ is not a whole number. Multiply the dividend and the divisor by $100$: $6.3 \\times 100 = 630$ and $0.07 \\times 100 = 7$. Then $\\frac{630}{7} = 90$. Check: $0.07 \\times 90 = 6.3$. The choice $9$ multiplies by $10$ only once."
@@ -214,13 +392,27 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Which fraction becomes a repeating decimal?",
       "choices": [
-        { "id": "a", "text": "$\\frac{1}{2}$" },
-        { "id": "b", "text": "$\\frac{3}{4}$" },
-        { "id": "c", "text": "$\\frac{2}{5}$" },
-        { "id": "d", "text": "$\\frac{5}{6}$" }
+        {
+          "id": "a",
+          "text": "$\\frac{1}{2}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{3}{4}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{2}{5}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{5}{6}$"
+        }
       ],
       "answerId": "d",
       "explanation": "A fraction in lowest terms becomes a terminating decimal when the only prime factors of the denominator are $2$ and $5$. $\\frac{5}{6}$ is in lowest terms, and $6 = 2 \\times 3$, so the decimal repeats: $\\frac{5}{6} = 0.8\\overline{3}$. The denominators $2$, $4$, and $5$ have only the primes $2$ and $5$, so those decimals terminate."
@@ -229,13 +421,27 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "A hose fills $0.75$ liter in one minute. How many liters does it fill in $4.2$ minutes?",
       "choices": [
-        { "id": "a", "text": "$3.15$ liters" },
-        { "id": "b", "text": "$4.95$ liters" },
-        { "id": "c", "text": "$3.45$ liters" },
-        { "id": "d", "text": "$0.315$ liters" }
+        {
+          "id": "a",
+          "text": "$3.15$ liters"
+        },
+        {
+          "id": "b",
+          "text": "$4.95$ liters"
+        },
+        {
+          "id": "c",
+          "text": "$3.45$ liters"
+        },
+        {
+          "id": "d",
+          "text": "$0.315$ liters"
+        }
       ],
       "answerId": "a",
       "explanation": "Multiply $0.75 \\times 4.2$. As whole numbers, $75 \\times 42 = 3{,}150$. The factors have $2$ decimal places and $1$ decimal place, so the product has $3$ decimal places: $3.150$, which is $3.15$. The hose fills $3.15$ liters. Adding $0.75 + 4.2 = 4.95$ does not find a total amount filled over several minutes."

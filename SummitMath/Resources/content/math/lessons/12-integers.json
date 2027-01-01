@@ -3,7 +3,9 @@
   "number": 12,
   "title": "Integers",
   "unitId": "integers",
-  "grades": [6],
+  "grades": [
+    6
+  ],
   "summary": "Integers include whole numbers, their opposites, and zero. You will find opposites and absolute values, and you will order integers on the number line, where numbers increase to the right.",
   "estimatedMinutes": 15,
   "objectives": [
@@ -48,26 +50,189 @@
           "min": -4,
           "max": 4,
           "marks": [
-            { "value": -2, "label": "-2", "open": false },
-            { "value": 0, "label": "0", "open": false }
+            {
+              "value": -2,
+              "label": "-2",
+              "open": false
+            },
+            {
+              "value": 0,
+              "label": "0",
+              "open": false
+            }
           ]
         }
       }
     }
   ],
-  "examples": [],
+  "examples": [
+    {
+      "id": "ex-152",
+      "title": "Example 152. Opposite of an integer",
+      "prompt": "What is the opposite of $4$? What is the opposite of $-4$? Why is a number plus its opposite $0$?",
+      "steps": [
+        "The opposite of a number $a$ is the number you add to $a$ to get $0$.",
+        "The opposite of $4$ is $-4$, because $4 + (-4) = 0$.",
+        "The opposite of $-4$ is $4$, because $(-4) + 4 = 0$.",
+        "On the number line, a number and its opposite sit the same distance from $0$, on opposite sides. Adding them returns to $0$."
+      ],
+      "answer": "The opposite of $4$ is $-4$. The opposite of $-4$ is $4$.",
+      "figure": {
+        "type": "number-line",
+        "caption": "$4$ and $-4$ are the same distance from $0$, on opposite sides.",
+        "numberLine": {
+          "min": -6,
+          "max": 6,
+          "marks": [
+            {
+              "value": -4,
+              "label": "-4",
+              "open": false
+            },
+            {
+              "value": 0,
+              "label": "0",
+              "open": false
+            },
+            {
+              "value": 4,
+              "label": "4",
+              "open": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ex-153",
+      "title": "Example 153. Absolute value as distance from 0",
+      "prompt": "Find $|-4|$, $|4|$, and $|0|$.",
+      "steps": [
+        "Absolute value is distance from $0$ on the number line. Distance is never negative.",
+        "$|-4|$ is the distance from $-4$ to $0$, which is $4$.",
+        "$|4|$ is the distance from $4$ to $0$, which is $4$.",
+        "$|0|$ is the distance from $0$ to $0$, which is $0$."
+      ],
+      "answer": "$4$, $4$, and $0$",
+      "figure": {
+        "type": "number-line",
+        "caption": "$|-4|$ is the distance from $-4$ to $0$.",
+        "numberLine": {
+          "min": -6,
+          "max": 6,
+          "marks": [
+            {
+              "value": -4,
+              "label": "-4",
+              "open": false
+            },
+            {
+              "value": 0,
+              "label": "0",
+              "open": false
+            },
+            {
+              "value": 4,
+              "label": "4",
+              "open": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ex-154",
+      "title": "Example 154. Compare integers on the number line",
+      "prompt": "Which is greater, $-2$ or $-5$? Which is greater, $-1$ or $2$?",
+      "steps": [
+        "On a number line, numbers increase to the right. The number farther to the right is greater.",
+        "$-2$ is to the right of $-5$, so $-2 > -5$.",
+        "$2$ is to the right of $-1$, so $2 > -1$.",
+        "A negative number is always less than a positive number, because every negative number is to the left of $0$ and every positive number is to the right of $0$."
+      ],
+      "answer": "$-2 > -5$, and $2 > -1$.",
+      "figure": {
+        "type": "number-line",
+        "caption": "Numbers increase to the right, so $-2$ is greater than $-5$.",
+        "numberLine": {
+          "min": -6,
+          "max": 3,
+          "marks": [
+            {
+              "value": -5,
+              "label": "-5",
+              "open": false
+            },
+            {
+              "value": -2,
+              "label": "-2",
+              "open": false
+            },
+            {
+              "value": -1,
+              "label": "-1",
+              "open": false
+            },
+            {
+              "value": 2,
+              "label": "2",
+              "open": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ex-155",
+      "title": "Example 155. Positive, negative, or neither",
+      "prompt": "Is $-6$ positive or negative? Is $4$ positive or negative? What about $0$?",
+      "steps": [
+        "A positive number is greater than $0$. A negative number is less than $0$.",
+        "$-6 < 0$, so $-6$ is negative.",
+        "$4 > 0$, so $4$ is positive.",
+        "Zero is neither positive nor negative. It is not greater than $0$ and not less than $0$."
+      ],
+      "answer": "$-6$ is negative. $4$ is positive. $0$ is neither."
+    },
+    {
+      "id": "ex-156",
+      "title": "Example 156. Which numbers are integers",
+      "prompt": "Which of $-4$, $0$, $\\frac{2}{3}$, and $5$ are integers?",
+      "steps": [
+        "An integer is a whole number, the opposite of a whole number, or zero.",
+        "$-4$ is the opposite of the whole number $4$, so $-4$ is an integer.",
+        "$0$ is an integer. $5$ is a whole number, so $5$ is an integer.",
+        "$\\frac{2}{3}$ is a fraction that is not a whole number, so $\\frac{2}{3}$ is not an integer."
+      ],
+      "answer": "$-4$, $0$, and $5$ are integers. $\\frac{2}{3}$ is not."
+    }
+  ],
   "exercises": [
     {
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "What is the opposite of $-9$?",
       "choices": [
-        { "id": "a", "text": "$-9$" },
-        { "id": "b", "text": "$0$" },
-        { "id": "c", "text": "$9$" },
-        { "id": "d", "text": "$18$" }
+        {
+          "id": "a",
+          "text": "$-9$"
+        },
+        {
+          "id": "b",
+          "text": "$0$"
+        },
+        {
+          "id": "c",
+          "text": "$9$"
+        },
+        {
+          "id": "d",
+          "text": "$18$"
+        }
       ],
       "answerId": "c",
       "explanation": "The opposite of a number is the number you add to it to get $0$. $(-9) + 9 = 0$, so the opposite of $-9$ is $9$. Choice $a$ repeats the original number. Choice $b$ is zero. Choice $d$ doubles $9$."
@@ -76,13 +241,27 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "What is $|-12|$?",
       "choices": [
-        { "id": "a", "text": "$-12$" },
-        { "id": "b", "text": "$12$" },
-        { "id": "c", "text": "$0$" },
-        { "id": "d", "text": "$-1$" }
+        {
+          "id": "a",
+          "text": "$-12$"
+        },
+        {
+          "id": "b",
+          "text": "$12$"
+        },
+        {
+          "id": "c",
+          "text": "$0$"
+        },
+        {
+          "id": "d",
+          "text": "$-1$"
+        }
       ],
       "answerId": "b",
       "explanation": "Absolute value is distance from $0$ on the number line. Distance is never negative. The number $-12$ is $12$ units from $0$, so $|-12| = 12$."
@@ -91,13 +270,27 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Which comparison of integers is true?",
       "choices": [
-        { "id": "a", "text": "$-4 > -1$" },
-        { "id": "b", "text": "$-4 > 0$" },
-        { "id": "c", "text": "$-1 > -4$" },
-        { "id": "d", "text": "$0 > 3$" }
+        {
+          "id": "a",
+          "text": "$-4 > -1$"
+        },
+        {
+          "id": "b",
+          "text": "$-4 > 0$"
+        },
+        {
+          "id": "c",
+          "text": "$-1 > -4$"
+        },
+        {
+          "id": "d",
+          "text": "$0 > 3$"
+        }
       ],
       "answerId": "c",
       "explanation": "On a number line, numbers increase to the right. $-1$ is to the right of $-4$, so $-1 > -4$. Also, $-4$ is less than $-1$, and every negative number is less than $0$."
@@ -106,13 +299,27 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "At 6 a.m. the temperature is $-4^\\circ$F. At noon the temperature is $3^\\circ$F. Which statement is true?",
       "choices": [
-        { "id": "a", "text": "The noon temperature is less than the morning temperature." },
-        { "id": "b", "text": "The morning temperature is greater than $0$." },
-        { "id": "c", "text": "The noon temperature is greater than the morning temperature." },
-        { "id": "d", "text": "The two temperatures have the same absolute value." }
+        {
+          "id": "a",
+          "text": "The noon temperature is less than the morning temperature."
+        },
+        {
+          "id": "b",
+          "text": "The morning temperature is greater than $0$."
+        },
+        {
+          "id": "c",
+          "text": "The noon temperature is greater than the morning temperature."
+        },
+        {
+          "id": "d",
+          "text": "The two temperatures have the same absolute value."
+        }
       ],
       "answerId": "c",
       "explanation": "On a number line, numbers increase to the right. $3$ is to the right of $-4$, so $3 > -4$. The noon temperature is greater than the morning temperature. The morning temperature $-4$ is less than $0$, not greater. $|-4| = 4$ and $|3| = 3$, so the absolute values are different."
@@ -121,13 +328,27 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Which list is in order from least to greatest?",
       "choices": [
-        { "id": "a", "text": "$-8, -3, 0, 2$" },
-        { "id": "b", "text": "$-3, -8, 0, 2$" },
-        { "id": "c", "text": "$2, 0, -3, -8$" },
-        { "id": "d", "text": "$0, -3, -8, 2$" }
+        {
+          "id": "a",
+          "text": "$-8, -3, 0, 2$"
+        },
+        {
+          "id": "b",
+          "text": "$-3, -8, 0, 2$"
+        },
+        {
+          "id": "c",
+          "text": "$2, 0, -3, -8$"
+        },
+        {
+          "id": "d",
+          "text": "$0, -3, -8, 2$"
+        }
       ],
       "answerId": "a",
       "explanation": "On the number line, numbers increase to the right. From left to right the order is $-8$, then $-3$, then $0$, then $2$. So the list from least to greatest is $-8, -3, 0, 2$. A common mistake is to think $-8$ is greater than $-3$ because $8$ is greater than $3$."
@@ -136,13 +357,27 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Which number has the greatest absolute value?",
       "choices": [
-        { "id": "a", "text": "$-2$" },
-        { "id": "b", "text": "$5$" },
-        { "id": "c", "text": "$-9$" },
-        { "id": "d", "text": "$7$" }
+        {
+          "id": "a",
+          "text": "$-2$"
+        },
+        {
+          "id": "b",
+          "text": "$5$"
+        },
+        {
+          "id": "c",
+          "text": "$-9$"
+        },
+        {
+          "id": "d",
+          "text": "$7$"
+        }
       ],
       "answerId": "c",
       "explanation": "Absolute value is distance from $0$. $|-2| = 2$, $|5| = 5$, $|-9| = 9$, and $|7| = 7$. The greatest distance is $9$, so $-9$ has the greatest absolute value. The most negative number is not always the one with the greatest absolute value, but in this list $-9$ is both the farthest from $0$ and the least number."
@@ -151,13 +386,27 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "The opposite of a number is $-6$. What is the number?",
       "choices": [
-        { "id": "a", "text": "$-6$" },
-        { "id": "b", "text": "$0$" },
-        { "id": "c", "text": "$6$" },
-        { "id": "d", "text": "$12$" }
+        {
+          "id": "a",
+          "text": "$-6$"
+        },
+        {
+          "id": "b",
+          "text": "$0$"
+        },
+        {
+          "id": "c",
+          "text": "$6$"
+        },
+        {
+          "id": "d",
+          "text": "$12$"
+        }
       ],
       "answerId": "c",
       "explanation": "The opposite of the opposite of a number is the number itself. If the opposite is $-6$, the number is $6$, because $6 + (-6) = 0$. Check: the opposite of $6$ is $-6$."
@@ -166,13 +415,27 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "A submarine is $18$ meters below sea level. A drone is $7$ meters above sea level. Sea level is $0$. Which statement correctly compares their positions?",
       "choices": [
-        { "id": "a", "text": "$-18 > 7$, because $18 > 7$" },
-        { "id": "b", "text": "$-18 < 7$, and $|-18| > |7|$" },
-        { "id": "c", "text": "$-18 = 7$, because both distances are positive" },
-        { "id": "d", "text": "$|-18| < |7|$, so the submarine is closer to sea level" }
+        {
+          "id": "a",
+          "text": "$-18 > 7$, because $18 > 7$"
+        },
+        {
+          "id": "b",
+          "text": "$-18 < 7$, and $|-18| > |7|$"
+        },
+        {
+          "id": "c",
+          "text": "$-18 = 7$, because both distances are positive"
+        },
+        {
+          "id": "d",
+          "text": "$|-18| < |7|$, so the submarine is closer to sea level"
+        }
       ],
       "answerId": "b",
       "explanation": "Below sea level is negative, so the submarine is at $-18$. Above sea level is positive, so the drone is at $7$. On the number line, $-18$ is to the left of $7$, so $-18 < 7$. Absolute values are distances from $0$: $|-18| = 18$ and $|7| = 7$, so the submarine is farther from sea level."
@@ -181,13 +444,27 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Which list is in order from greatest to least?",
       "choices": [
-        { "id": "a", "text": "$-7, -2, 0, 4$" },
-        { "id": "b", "text": "$4, 0, -2, -7$" },
-        { "id": "c", "text": "$4, 0, -7, -2$" },
-        { "id": "d", "text": "$0, 4, -2, -7$" }
+        {
+          "id": "a",
+          "text": "$-7, -2, 0, 4$"
+        },
+        {
+          "id": "b",
+          "text": "$4, 0, -2, -7$"
+        },
+        {
+          "id": "c",
+          "text": "$4, 0, -7, -2$"
+        },
+        {
+          "id": "d",
+          "text": "$0, 4, -2, -7$"
+        }
       ],
       "answerId": "b",
       "explanation": "On the number line, numbers increase to the right, so the greatest integer is farthest right. From greatest to least: $4$, then $0$, then $-2$, then $-7$. The list $-7, -2, 0, 4$ is least to greatest. The list $4, 0, -7, -2$ puts $-7$ before $-2$, but $-7$ is less than $-2$."
@@ -196,13 +473,27 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Which statement about $-8$ and $-3$ is true?",
       "choices": [
-        { "id": "a", "text": "$|-8| < |-3|$" },
-        { "id": "b", "text": "$|-8| = -8$" },
-        { "id": "c", "text": "$-8 < -3$, and $|-8| > |-3|$" },
-        { "id": "d", "text": "$-8 > -3$, because $8 > 3$" }
+        {
+          "id": "a",
+          "text": "$|-8| < |-3|$"
+        },
+        {
+          "id": "b",
+          "text": "$|-8| = -8$"
+        },
+        {
+          "id": "c",
+          "text": "$-8 < -3$, and $|-8| > |-3|$"
+        },
+        {
+          "id": "d",
+          "text": "$-8 > -3$, because $8 > 3$"
+        }
       ],
       "answerId": "c",
       "explanation": "On the number line, $-8$ is to the left of $-3$, so $-8 < -3$. Absolute value is distance from $0$: $|-8| = 8$ and $|-3| = 3$, so $|-8| > |-3|$. Absolute value is never negative, so $|-8|$ is not $-8$. Comparing $8 > 3$ does not make $-8$ greater than $-3$."
@@ -211,13 +502,27 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "The opposite of the opposite of $-11$ is which number?",
       "choices": [
-        { "id": "a", "text": "$11$" },
-        { "id": "b", "text": "$-11$" },
-        { "id": "c", "text": "$0$" },
-        { "id": "d", "text": "$|-11|$" }
+        {
+          "id": "a",
+          "text": "$11$"
+        },
+        {
+          "id": "b",
+          "text": "$-11$"
+        },
+        {
+          "id": "c",
+          "text": "$0$"
+        },
+        {
+          "id": "d",
+          "text": "$|-11|$"
+        }
       ],
       "answerId": "b",
       "explanation": "The opposite of $-11$ is $11$. The opposite of $11$ is $-11$. So the opposite of the opposite of a number is the number itself. The choice $11$ stops after taking one opposite."
@@ -226,13 +531,27 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Point $A$ is at $-5$ on the number line. Point $B$ is at $2$. Which statement is true?",
       "choices": [
-        { "id": "a", "text": "$A$ is to the right of $B$, and $|-5| < |2|$." },
-        { "id": "b", "text": "$A$ is to the left of $B$, and the distance from $A$ to $0$ is $5$." },
-        { "id": "c", "text": "$A$ and $B$ are the same distance from $0$." },
-        { "id": "d", "text": "$-5 > 2$, because $5 > 2$." }
+        {
+          "id": "a",
+          "text": "$A$ is to the right of $B$, and $|-5| < |2|$."
+        },
+        {
+          "id": "b",
+          "text": "$A$ is to the left of $B$, and the distance from $A$ to $0$ is $5$."
+        },
+        {
+          "id": "c",
+          "text": "$A$ and $B$ are the same distance from $0$."
+        },
+        {
+          "id": "d",
+          "text": "$-5 > 2$, because $5 > 2$."
+        }
       ],
       "answerId": "b",
       "explanation": "On the number line, $-5$ is to the left of $2$, so $A$ is to the left of $B$. The absolute value $|-5| = 5$ is the distance from $A$ to $0$. The distance from $B$ to $0$ is $2$, so the points are not the same distance from $0$. A larger absolute value does not make a negative number greater than a positive number."

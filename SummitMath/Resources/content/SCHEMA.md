@@ -57,7 +57,7 @@ Each lesson JSON contains:
 
 - `grades`: the grades the lesson is for, such as `[8]` or `[6, 7]`
 - `theory`: definitions, properties, theorems, proofs, notes
-- `examples`: worked steps and a final answer
+- `examples`: worked steps and a final answer. Each lesson has at least 5 worked examples.
 - `exercises`: four-choice practice questions with an explanation
 
 `course.json` lesson entries also carry the same `grades` list so the Learn screens can show a chip without opening the lesson file.

@@ -3,7 +3,10 @@
   "number": 36,
   "title": "Graphs",
   "unitId": "data-probability",
-  "grades": [6, 8],
+  "grades": [
+    6,
+    8
+  ],
   "summary": "Graphs show data in pictures: bars for categories, histograms for grouped numbers, lines for change, circle graphs for parts of a whole, and scatter plots for paired numbers. A line of fit summarizes a scatter plot. This lesson also shows how to turn a fraction of a class into a central angle of a circle graph.",
   "estimatedMinutes": 18,
   "objectives": [
@@ -22,9 +25,18 @@
         "type": "bar",
         "caption": "Bars compare separate categories.",
         "bars": [
-          { "label": "Soccer", "value": 18 },
-          { "label": "Basketball", "value": 12 },
-          { "label": "Track", "value": 8 }
+          {
+            "label": "Soccer",
+            "value": 18
+          },
+          {
+            "label": "Basketball",
+            "value": 12
+          },
+          {
+            "label": "Track",
+            "value": 8
+          }
         ]
       }
     },
@@ -36,10 +48,22 @@
         "type": "histogram",
         "caption": "Histogram bars touch because the intervals touch.",
         "bars": [
-          { "label": "60–69", "value": 5 },
-          { "label": "70–79", "value": 11 },
-          { "label": "80–89", "value": 14 },
-          { "label": "90–99", "value": 7 }
+          {
+            "label": "60–69",
+            "value": 5
+          },
+          {
+            "label": "70–79",
+            "value": 11
+          },
+          {
+            "label": "80–89",
+            "value": 14
+          },
+          {
+            "label": "90–99",
+            "value": 7
+          }
         ]
       }
     },
@@ -52,10 +76,26 @@
         "caption": "A line graph shows change over time.",
         "yLabel": "Books read",
         "series": [
-          { "x": 1, "y": 2, "label": "Mon" },
-          { "x": 2, "y": 4, "label": "Tue" },
-          { "x": 3, "y": 3, "label": "Wed" },
-          { "x": 4, "y": 6, "label": "Thu" }
+          {
+            "x": 1,
+            "y": 2,
+            "label": "Mon"
+          },
+          {
+            "x": 2,
+            "y": 4,
+            "label": "Tue"
+          },
+          {
+            "x": 3,
+            "y": 3,
+            "label": "Wed"
+          },
+          {
+            "x": 4,
+            "y": 6,
+            "label": "Thu"
+          }
         ]
       }
     },
@@ -67,9 +107,21 @@
         "type": "circle",
         "caption": "Walk $90^\\circ$, bus $120^\\circ$, other $150^\\circ$.",
         "slices": [
-          { "label": "Walk 1/4", "value": 1, "color": "navy" },
-          { "label": "Bus 1/3", "value": 4, "color": "teal" },
-          { "label": "Other 5/12", "value": 5, "color": "coral" }
+          {
+            "label": "Walk 1/4",
+            "value": 1,
+            "color": "navy"
+          },
+          {
+            "label": "Bus 1/3",
+            "value": 4,
+            "color": "teal"
+          },
+          {
+            "label": "Other 5/12",
+            "value": 5,
+            "color": "coral"
+          }
         ]
       }
     },
@@ -87,13 +139,32 @@
         "xLabel": "Study hours",
         "yLabel": "Score",
         "series": [
-          { "x": 1, "y": 62 },
-          { "x": 2, "y": 68 },
-          { "x": 3, "y": 74 },
-          { "x": 4, "y": 81 },
-          { "x": 5, "y": 88 }
+          {
+            "x": 1,
+            "y": 62
+          },
+          {
+            "x": 2,
+            "y": 68
+          },
+          {
+            "x": 3,
+            "y": 74
+          },
+          {
+            "x": 4,
+            "y": 81
+          },
+          {
+            "x": 5,
+            "y": 88
+          }
         ],
-        "fitLine": { "m": 6.5, "b": 55, "color": "coral" }
+        "fitLine": {
+          "m": 6.5,
+          "b": 55,
+          "color": "coral"
+        }
       }
     },
     {
@@ -135,6 +206,85 @@
         "Check with the angles. Walking is $90^\\circ$ and the bus is $120^\\circ$. Together that is $210^\\circ$. Left: $360 - 210 = 150$. And $\\frac{5}{12} \\times 360 = 5 \\times 30 = 150$. The angle matches the fraction."
       ],
       "answer": "$\\frac{5}{12}$"
+    },
+    {
+      "id": "ex-213",
+      "title": "Example 213. Read a bar graph",
+      "prompt": "A bar graph shows Soccer $18$, Basketball $12$, and Track $8$. How many more students chose soccer than track?",
+      "steps": [
+        "A bar graph uses bar length to show an amount in a category. The bars do not need to touch, because the categories are separate.",
+        "Soccer has $18$ and track has $8$.",
+        "The difference is $18 - 8 = 10$.",
+        "So $10$ more students chose soccer than track."
+      ],
+      "answer": "$10$ students",
+      "figure": {
+        "type": "bar",
+        "caption": "Soccer $18$, basketball $12$, track $8$.",
+        "bars": [
+          {
+            "label": "Soccer",
+            "value": 18
+          },
+          {
+            "label": "Basketball",
+            "value": 12
+          },
+          {
+            "label": "Track",
+            "value": 8
+          }
+        ]
+      }
+    },
+    {
+      "id": "ex-214",
+      "title": "Example 214. Positive association on a scatter plot",
+      "prompt": "A scatter plot of study hours and test scores climbs from left to right. What association does that show? What does a line of fit summarize?",
+      "steps": [
+        "A scatter plot shows paired numbers as points.",
+        "If the points climb together, the association is positive. More study hours go with higher scores in this cloud.",
+        "A line of fit is a straight line drawn to follow the cloud. It summarizes the trend.",
+        "The line of fit is not a promise that every point lies on the line."
+      ],
+      "answer": "Positive association. A line of fit summarizes the cloud.",
+      "figure": {
+        "type": "scatter",
+        "caption": "Positive association: study hours and scores climb together.",
+        "xMin": 0,
+        "xMax": 6,
+        "yMin": 50,
+        "yMax": 100,
+        "xLabel": "Study hours",
+        "yLabel": "Score",
+        "series": [
+          {
+            "x": 1,
+            "y": 62
+          },
+          {
+            "x": 2,
+            "y": 68
+          },
+          {
+            "x": 3,
+            "y": 74
+          },
+          {
+            "x": 4,
+            "y": 81
+          },
+          {
+            "x": 5,
+            "y": 88
+          }
+        ],
+        "fitLine": {
+          "m": 6.5,
+          "b": 55,
+          "color": "coral"
+        }
+      }
     }
   ],
   "exercises": [
@@ -142,13 +292,27 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Which graph uses the length of a bar to show an amount in a category?",
       "choices": [
-        { "id": "a", "text": "line graph" },
-        { "id": "b", "text": "bar graph" },
-        { "id": "c", "text": "scatter plot" },
-        { "id": "d", "text": "circle graph" }
+        {
+          "id": "a",
+          "text": "line graph"
+        },
+        {
+          "id": "b",
+          "text": "bar graph"
+        },
+        {
+          "id": "c",
+          "text": "scatter plot"
+        },
+        {
+          "id": "d",
+          "text": "circle graph"
+        }
       ],
       "answerId": "b",
       "explanation": "A bar graph uses the length of a bar to show an amount in a category. A line graph connects points to show change. A scatter plot shows paired numbers as points. A circle graph shows a whole cut into parts."
@@ -157,13 +321,27 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Why do the bars of a histogram touch?",
       "choices": [
-        { "id": "a", "text": "The categories are favorite colors." },
-        { "id": "b", "text": "The graph shows change over time." },
-        { "id": "c", "text": "The numerical intervals touch." },
-        { "id": "d", "text": "Every histogram is a circle graph." }
+        {
+          "id": "a",
+          "text": "The categories are favorite colors."
+        },
+        {
+          "id": "b",
+          "text": "The graph shows change over time."
+        },
+        {
+          "id": "c",
+          "text": "The numerical intervals touch."
+        },
+        {
+          "id": "d",
+          "text": "Every histogram is a circle graph."
+        }
       ],
       "answerId": "c",
       "explanation": "A histogram is a bar graph for numerical data that has been grouped into intervals. The bars touch because the intervals touch. Favorite colors are categories, which belong on a bar graph with gaps. Change over time belongs on a line graph. A histogram is not a circle graph."
@@ -172,13 +350,27 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "A circle graph shows that $\\frac{1}{6}$ of the students chose art. What is that central angle?",
       "choices": [
-        { "id": "a", "text": "$30^\\circ$" },
-        { "id": "b", "text": "$45^\\circ$" },
-        { "id": "c", "text": "$90^\\circ$" },
-        { "id": "d", "text": "$60^\\circ$" }
+        {
+          "id": "a",
+          "text": "$30^\\circ$"
+        },
+        {
+          "id": "b",
+          "text": "$45^\\circ$"
+        },
+        {
+          "id": "c",
+          "text": "$90^\\circ$"
+        },
+        {
+          "id": "d",
+          "text": "$60^\\circ$"
+        }
       ],
       "answerId": "d",
       "explanation": "The central angle is the fraction of $360^\\circ$: $\\frac{1}{6} \\times 360 = 60^\\circ$. The choice $30^\\circ$ uses $\\frac{1}{12}$. The choice $45^\\circ$ uses $\\frac{1}{8}$. The choice $90^\\circ$ uses $\\frac{1}{4}$."
@@ -187,13 +379,27 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Which graph shows change over time by connecting points?",
       "choices": [
-        { "id": "a", "text": "bar graph" },
-        { "id": "b", "text": "circle graph" },
-        { "id": "c", "text": "line graph" },
-        { "id": "d", "text": "histogram" }
+        {
+          "id": "a",
+          "text": "bar graph"
+        },
+        {
+          "id": "b",
+          "text": "circle graph"
+        },
+        {
+          "id": "c",
+          "text": "line graph"
+        },
+        {
+          "id": "d",
+          "text": "histogram"
+        }
       ],
       "answerId": "c",
       "explanation": "A line graph connects points to show change over time. A bar graph compares categories. A circle graph shows a whole cut into parts. A histogram shows grouped numerical data with touching bars."
@@ -202,13 +408,27 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "In a class, $\\frac{1}{5}$ of the students walk and $\\frac{1}{2}$ ride a bus. What fraction uses other ways?",
       "choices": [
-        { "id": "a", "text": "$\\frac{3}{10}$" },
-        { "id": "b", "text": "$\\frac{7}{10}$" },
-        { "id": "c", "text": "$\\frac{2}{7}$" },
-        { "id": "d", "text": "$\\frac{1}{10}$" }
+        {
+          "id": "a",
+          "text": "$\\frac{3}{10}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{7}{10}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{2}{7}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{1}{10}$"
+        }
       ],
       "answerId": "a",
       "explanation": "Add the known fractions: $\\frac{1}{5} + \\frac{1}{2} = \\frac{2}{10} + \\frac{5}{10} = \\frac{7}{10}$. The whole is $\\frac{10}{10}$, so the leftover is $\\frac{10}{10} - \\frac{7}{10} = \\frac{3}{10}$. The choice $\\frac{7}{10}$ is the sum of walking and bus, not the leftover. The choice $\\frac{2}{7}$ subtracts the fractions in the wrong order or with unlike denominators. The choice $\\frac{1}{10}$ is only $\\frac{1}{2} - \\frac{1}{5}$."
@@ -217,13 +437,27 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [8],
+      "grades": [
+        8
+      ],
       "prompt": "A scatter plot shows hours of sleep and number of mistakes. As sleep hours increase, mistakes tend to decrease. What is the association?",
       "choices": [
-        { "id": "a", "text": "positive" },
-        { "id": "b", "text": "no association is possible on a scatter plot" },
-        { "id": "c", "text": "negative" },
-        { "id": "d", "text": "the points must lie on one circle" }
+        {
+          "id": "a",
+          "text": "positive"
+        },
+        {
+          "id": "b",
+          "text": "no association is possible on a scatter plot"
+        },
+        {
+          "id": "c",
+          "text": "negative"
+        },
+        {
+          "id": "d",
+          "text": "the points must lie on one circle"
+        }
       ],
       "answerId": "c",
       "explanation": "If one variable climbs while the other falls, the association is negative. A positive association would mean the points climb together. A scatter plot is exactly the graph used to look for association. The points do not have to lie on a circle."
@@ -232,13 +466,27 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [8],
+      "grades": [
+        8
+      ],
       "prompt": "A line of fit is drawn on a scatter plot of study hours and quiz scores. Which statement is true?",
       "choices": [
-        { "id": "a", "text": "Every point must lie on the line." },
-        { "id": "b", "text": "The line is a summary of the cloud, not a promise that every point lies on it." },
-        { "id": "c", "text": "The line can be used only if the association is negative." },
-        { "id": "d", "text": "A line of fit is the same as a circle graph." }
+        {
+          "id": "a",
+          "text": "Every point must lie on the line."
+        },
+        {
+          "id": "b",
+          "text": "The line is a summary of the cloud, not a promise that every point lies on it."
+        },
+        {
+          "id": "c",
+          "text": "The line can be used only if the association is negative."
+        },
+        {
+          "id": "d",
+          "text": "A line of fit is the same as a circle graph."
+        }
       ],
       "answerId": "b",
       "explanation": "A straight line drawn to follow the cloud is a line of fit. It is a summary, not a promise that every point lies on it. The line can summarize a positive or a negative association. A line of fit is not a circle graph."
@@ -247,13 +495,27 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "A circle graph shows that 40% of a school’s students take the train. What is the central angle for the train part?",
       "choices": [
-        { "id": "a", "text": "$40^\\circ$" },
-        { "id": "b", "text": "$144^\\circ$" },
-        { "id": "c", "text": "$216^\\circ$" },
-        { "id": "d", "text": "$160^\\circ$" }
+        {
+          "id": "a",
+          "text": "$40^\\circ$"
+        },
+        {
+          "id": "b",
+          "text": "$144^\\circ$"
+        },
+        {
+          "id": "c",
+          "text": "$216^\\circ$"
+        },
+        {
+          "id": "d",
+          "text": "$160^\\circ$"
+        }
       ],
       "answerId": "b",
       "explanation": "40% means $\\frac{40}{100} = \\frac{2}{5}$. The central angle is $\\frac{2}{5} \\times 360^\\circ = 144^\\circ$. The choice $40^\\circ$ treats the percent as if it were already an angle. The choice $216^\\circ$ is the leftover angle, $360^\\circ - 144^\\circ = 216^\\circ$. The choice $160^\\circ$ uses $40 \\times 4$."
@@ -262,13 +524,27 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "A circle graph of 180 students shows a $90^\\circ$ sector for students who play an instrument. How many students play an instrument?",
       "choices": [
-        { "id": "a", "text": "$90$" },
-        { "id": "b", "text": "$60$" },
-        { "id": "c", "text": "$45$" },
-        { "id": "d", "text": "$30$" }
+        {
+          "id": "a",
+          "text": "$90$"
+        },
+        {
+          "id": "b",
+          "text": "$60$"
+        },
+        {
+          "id": "c",
+          "text": "$45$"
+        },
+        {
+          "id": "d",
+          "text": "$30$"
+        }
       ],
       "answerId": "c",
       "explanation": "A $90^\\circ$ sector is $\\frac{90}{360} = \\frac{1}{4}$ of the circle. One-fourth of 180 students is $\\frac{180}{4} = 45$. The choice 90 repeats the angle as a count. The choice 60 is one-third of 180. The choice 30 is one-sixth of 180."
@@ -277,13 +553,27 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "A circle graph shows that $25\\%$ of the students chose music. What is the central angle for the music part?",
       "choices": [
-        { "id": "a", "text": "$25^\\circ$" },
-        { "id": "b", "text": "$90^\\circ$" },
-        { "id": "c", "text": "$75^\\circ$" },
-        { "id": "d", "text": "$180^\\circ$" }
+        {
+          "id": "a",
+          "text": "$25^\\circ$"
+        },
+        {
+          "id": "b",
+          "text": "$90^\\circ$"
+        },
+        {
+          "id": "c",
+          "text": "$75^\\circ$"
+        },
+        {
+          "id": "d",
+          "text": "$180^\\circ$"
+        }
       ],
       "answerId": "b",
       "explanation": "A circle has $360^\\circ$. $25\\%$ of $360^\\circ$ is $0.25 \\times 360 = 90^\\circ$. The choice $25^\\circ$ copies the percent number and forgets to take that percent of $360^\\circ$."
@@ -292,13 +582,27 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [8],
+      "grades": [
+        8
+      ],
       "prompt": "A scatter plot shows hours of practice and free-throw percentage. As practice hours increase, free-throw percentage tends to increase. What is the association?",
       "choices": [
-        { "id": "a", "text": "negative" },
-        { "id": "b", "text": "positive" },
-        { "id": "c", "text": "no association is possible on a scatter plot" },
-        { "id": "d", "text": "the points must lie on one circle" }
+        {
+          "id": "a",
+          "text": "negative"
+        },
+        {
+          "id": "b",
+          "text": "positive"
+        },
+        {
+          "id": "c",
+          "text": "no association is possible on a scatter plot"
+        },
+        {
+          "id": "d",
+          "text": "the points must lie on one circle"
+        }
       ],
       "answerId": "b",
       "explanation": "A positive association means that as one quantity increases, the other tends to increase. Practice hours and free-throw percentage rising together is a positive association. A negative association would mean one quantity tends to decrease as the other increases."
@@ -307,13 +611,27 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "A circle graph of $240$ students shows a $60^\\circ$ sector for students who ride a bike. How many students ride a bike?",
       "choices": [
-        { "id": "a", "text": "$60$" },
-        { "id": "b", "text": "$40$" },
-        { "id": "c", "text": "$30$" },
-        { "id": "d", "text": "$24$" }
+        {
+          "id": "a",
+          "text": "$60$"
+        },
+        {
+          "id": "b",
+          "text": "$40$"
+        },
+        {
+          "id": "c",
+          "text": "$30$"
+        },
+        {
+          "id": "d",
+          "text": "$24$"
+        }
       ],
       "answerId": "b",
       "explanation": "A $60^\\circ$ sector is $\\frac{60}{360} = \\frac{1}{6}$ of the circle. Then $\\frac{1}{6}$ of $240$ is $40$. So $40$ students ride a bike. The choice $60$ copies the angle measure and does not find a count of students."

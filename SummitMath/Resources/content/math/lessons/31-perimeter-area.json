@@ -3,7 +3,10 @@
   "number": 31,
   "title": "Perimeter and Area",
   "unitId": "geometry",
-  "grades": [6, 7],
+  "grades": [
+    6,
+    7
+  ],
   "summary": "Perimeter is the distance around a plane figure, and area is the amount of surface it covers. Height is the perpendicular distance to the base line, not the length of a slanted side. This lesson states the area formulas for a rectangle, parallelogram, triangle, and trapezoid, and shows why those formulas work.",
   "estimatedMinutes": 20,
   "objectives": [
@@ -499,6 +502,184 @@
           }
         ]
       }
+    },
+    {
+      "id": "ex-202",
+      "title": "Example 202. Perimeter and area of a rectangle",
+      "prompt": "A rectangle is $8$ units long and $3$ units wide. Find the perimeter and the area.",
+      "steps": [
+        "Perimeter is the distance around the figure. Add the four sides: $8 + 3 + 8 + 3 = 22$. The perimeter is $22$ units.",
+        "Area is the surface inside the figure. For a rectangle, area is length times width: $8 \\times 3 = 24$. The area is $24$ square units.",
+        "Perimeter uses units of length. Area uses square units. The two measures answer different questions."
+      ],
+      "answer": "Perimeter $22$ units. Area $24$ square units.",
+      "figure": {
+        "type": "geometry",
+        "caption": "A rectangle $8$ by $3$.",
+        "shapes": [
+          {
+            "kind": "polygon",
+            "fill": true,
+            "color": "navy",
+            "vertices": [
+              {
+                "x": 0.6,
+                "y": 0.8
+              },
+              {
+                "x": 5.4,
+                "y": 0.8
+              },
+              {
+                "x": 5.4,
+                "y": 2.6
+              },
+              {
+                "x": 0.6,
+                "y": 2.6
+              }
+            ],
+            "sideLabels": [
+              "8",
+              "3",
+              "8",
+              "3"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ex-203",
+      "title": "Example 203. Area of a parallelogram",
+      "prompt": "A parallelogram has base $10$ and height $4$. Find the area.",
+      "steps": [
+        "The height of a parallelogram is the perpendicular distance between the base and the opposite side.",
+        "The area is base times height: $10 \\times 4 = 40$.",
+        "A slanted side is not the height unless that side is perpendicular to the base."
+      ],
+      "answer": "$40$ square units",
+      "figure": {
+        "type": "geometry",
+        "caption": "Base $10$ and perpendicular height $4$.",
+        "shapes": [
+          {
+            "kind": "polygon",
+            "fill": true,
+            "color": "navy",
+            "vertices": [
+              {
+                "x": 0.8,
+                "y": 0.8
+              },
+              {
+                "x": 5.2,
+                "y": 0.8
+              },
+              {
+                "x": 6.2,
+                "y": 3.0
+              },
+              {
+                "x": 1.8,
+                "y": 3.0
+              }
+            ],
+            "sideLabels": [
+              "10",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "kind": "segment",
+            "x1": 1.8,
+            "y1": 3.0,
+            "x2": 1.8,
+            "y2": 0.8,
+            "dashed": true,
+            "label": "4"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ex-204",
+      "title": "Example 204. Area of a triangle",
+      "prompt": "A triangle has base $12$ and height $5$. Find the area.",
+      "steps": [
+        "The area of a triangle is half the product of base and height: $\\frac{1}{2} \\times b \\times h$.",
+        "$\\frac{1}{2} \\times 12 \\times 5 = 6 \\times 5 = 30$.",
+        "The height is the perpendicular distance from the opposite vertex to the line of the base."
+      ],
+      "answer": "$30$ square units",
+      "figure": {
+        "type": "geometry",
+        "caption": "Base $12$ and height $5$.",
+        "shapes": [
+          {
+            "kind": "polygon",
+            "fill": true,
+            "color": "navy",
+            "vertices": [
+              {
+                "x": 0.6,
+                "y": 0.8
+              },
+              {
+                "x": 6.0,
+                "y": 0.8
+              },
+              {
+                "x": 2.4,
+                "y": 3.4
+              }
+            ],
+            "sideLabels": [
+              "12",
+              "",
+              ""
+            ]
+          },
+          {
+            "kind": "segment",
+            "x1": 2.4,
+            "y1": 3.4,
+            "x2": 2.4,
+            "y2": 0.8,
+            "dashed": true,
+            "label": "5"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ex-205",
+      "title": "Example 205. Missing height of a triangle",
+      "prompt": "A right triangle has legs $6$ and $8$, and hypotenuse $10$. Find the area using the leg $8$ as base, then find the height to the hypotenuse.",
+      "steps": [
+        "Using the legs, the area is $\\frac{1}{2} \\times 6 \\times 8 = 24$.",
+        "The same triangle has area $\\frac{1}{2} \\times 10 \\times h$, where $h$ is the height to the hypotenuse.",
+        "So $\\frac{1}{2} \\times 10 \\times h = 24$. Then $5h = 24$, and $h = \\frac{24}{5} = 4.8$."
+      ],
+      "answer": "Area $24$ square units. Height to the hypotenuse $4.8$.",
+      "figure": {
+        "type": "geometry",
+        "caption": "Legs $6$ and $8$, hypotenuse $10$.",
+        "shapes": [
+          {
+            "kind": "right-triangle",
+            "width": 8,
+            "height": 6,
+            "sideLabels": [
+              "8",
+              "6",
+              "10"
+            ]
+          }
+        ]
+      }
     }
   ],
   "exercises": [
@@ -506,7 +687,10 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [6, 7],
+      "grades": [
+        6,
+        7
+      ],
       "prompt": "A rectangle is 9 cm long and 4 cm wide. What is its perimeter?",
       "choices": [
         {
@@ -533,7 +717,10 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [6, 7],
+      "grades": [
+        6,
+        7
+      ],
       "prompt": "A triangle has base 10 in and height 6 in. What is its area?",
       "choices": [
         {
@@ -560,7 +747,10 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [6, 7],
+      "grades": [
+        6,
+        7
+      ],
       "prompt": "A parallelogram has base 12 ft and perpendicular height 5 ft. The slanted side is 7 ft. What is the area?",
       "choices": [
         {
@@ -587,7 +777,10 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [6, 7],
+      "grades": [
+        6,
+        7
+      ],
       "prompt": "A square has side $6$ cm. What is its perimeter?",
       "choices": [
         {
@@ -614,7 +807,10 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [6, 7],
+      "grades": [
+        6,
+        7
+      ],
       "prompt": "A trapezoid has bases 8 m and 14 m and height 6 m. What is its area?",
       "choices": [
         {
@@ -641,7 +837,10 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [6, 7],
+      "grades": [
+        6,
+        7
+      ],
       "prompt": "A rectangular garden is 15 ft long and 8 ft wide. A bag of seed covers 20 square feet. How many bags are needed to cover the garden?",
       "choices": [
         {
@@ -668,7 +867,10 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [6, 7],
+      "grades": [
+        6,
+        7
+      ],
       "prompt": "An obtuse triangle has base 9 cm. The height to the line containing that base is 4 cm, and that height falls outside the triangle. A slanted side is 5 cm. What is the area?",
       "choices": [
         {
@@ -695,7 +897,10 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [6, 7],
+      "grades": [
+        6,
+        7
+      ],
       "prompt": "A triangle has base $14$ m and height $9$ m. What is its area?",
       "choices": [
         {
@@ -722,7 +927,10 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [6, 7],
+      "grades": [
+        6,
+        7
+      ],
       "prompt": "A parallelogram has area 96 square inches and base 12 inches. What is the perpendicular height?",
       "choices": [
         {
@@ -749,7 +957,9 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [8],
+      "grades": [
+        8
+      ],
       "prompt": "An isosceles trapezoid has bases 7 cm and 17 cm. Each non-parallel side is 13 cm. What is the area?",
       "choices": [
         {
@@ -776,7 +986,10 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [6, 7],
+      "grades": [
+        6,
+        7
+      ],
       "prompt": "A triangle has area $40$ square inches and base $10$ inches. What is the height?",
       "choices": [
         {
@@ -803,7 +1016,10 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [6, 7],
+      "grades": [
+        6,
+        7
+      ],
       "prompt": "A right triangle has legs $9$ cm and $12$ cm. What is its area?",
       "choices": [
         {

@@ -3,7 +3,10 @@
   "number": 23,
   "title": "Inequalities",
   "unitId": "algebra",
-  "grades": [6, 7],
+  "grades": [
+    6,
+    7
+  ],
   "summary": "An inequality compares amounts that may be unequal, so it usually has many solutions. You will solve inequalities with the same inverse operations used for equations, reverse the sign when multiplying or dividing by a negative number, and graph the solutions on a number line.",
   "estimatedMinutes": 20,
   "objectives": [
@@ -37,7 +40,13 @@
         "numberLine": {
           "min": -8,
           "max": 4,
-          "rays": [{ "from": -4, "direction": "left", "open": true }]
+          "rays": [
+            {
+              "from": -4,
+              "direction": "left",
+              "open": true
+            }
+          ]
         }
       }
     }
@@ -60,7 +69,107 @@
         "numberLine": {
           "min": -8,
           "max": 4,
-          "rays": [{ "from": -4, "direction": "left", "open": true }]
+          "rays": [
+            {
+              "from": -4,
+              "direction": "left",
+              "open": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ex-173",
+      "title": "Example 173. Read inequality signs",
+      "prompt": "Write a sentence for each sign: $x < 2$, $x > 2$, $x \\le 2$, and $x \\ge 2$.",
+      "steps": [
+        "$<$ means “is less than,” so $x < 2$ means $x$ is less than $2$.",
+        "$>$ means “is greater than,” so $x > 2$ means $x$ is greater than $2$.",
+        "$\\le$ means “is less than or equal to,” so $x \\le 2$ means $x$ is less than or equal to $2$.",
+        "$\\ge$ means “is greater than or equal to,” so $x \\ge 2$ means $x$ is greater than or equal to $2$."
+      ],
+      "answer": "$x < 2$: less than $2$. $x > 2$: greater than $2$. $x \\le 2$: less than or equal to $2$. $x \\ge 2$: greater than or equal to $2$."
+    },
+    {
+      "id": "ex-174",
+      "title": "Example 174. Solve an inequality without reversing the sign",
+      "prompt": "Solve $3x + 4 \\le 19$, and graph the solutions.",
+      "steps": [
+        "Subtract $4$ from both sides: $3x \\le 15$.",
+        "Divide both sides by $3$. The divisor is positive, so the sign stays: $x \\le 5$.",
+        "Check a number less than $5$, such as $4$: $3 \\times 4 + 4 = 16$, and $16 \\le 19$. Check $5$: $3 \\times 5 + 4 = 19$, and $19 \\le 19$. The boundary is included.",
+        "Graph a closed circle at $5$ and a ray to the left."
+      ],
+      "answer": "$x \\le 5$. Closed circle at $5$, ray to the left.",
+      "figure": {
+        "type": "number-line",
+        "caption": "Solutions of $x \\le 5$.",
+        "numberLine": {
+          "min": -2,
+          "max": 8,
+          "rays": [
+            {
+              "from": 5,
+              "direction": "left",
+              "open": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ex-175",
+      "title": "Example 175. Reverse the sign and use a closed circle",
+      "prompt": "Solve $-4x \\ge 12$, and graph the solutions.",
+      "steps": [
+        "Divide both sides by $-4$. Multiplying or dividing by a negative number reverses the inequality sign.",
+        "$x \\le -3$.",
+        "Check $-3$: $-4 \\times (-3) = 12$, and $12 \\ge 12$. The boundary is included, because the sign is $\\ge$.",
+        "Check a number less than $-3$, such as $-4$: $-4 \\times (-4) = 16$, and $16 \\ge 12$.",
+        "Graph a closed circle at $-3$ and a ray to the left."
+      ],
+      "answer": "$x \\le -3$. Closed circle at $-3$, ray to the left.",
+      "figure": {
+        "type": "number-line",
+        "caption": "Solutions of $x \\le -3$.",
+        "numberLine": {
+          "min": -8,
+          "max": 2,
+          "rays": [
+            {
+              "from": -3,
+              "direction": "left",
+              "open": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ex-176",
+      "title": "Example 176. Solve x - 5 > -1",
+      "prompt": "Solve $x - 5 > -1$, and graph the solutions.",
+      "steps": [
+        "Add $5$ to both sides: $x > 4$.",
+        "The sign is $>$, so the boundary $4$ is not included.",
+        "Check $5$: $5 - 5 = 0$, and $0 > -1$. Check $4$: $4 - 5 = -1$, and $-1$ is not greater than $-1$.",
+        "Graph an open circle at $4$ and a ray to the right."
+      ],
+      "answer": "$x > 4$. Open circle at $4$, ray to the right.",
+      "figure": {
+        "type": "number-line",
+        "caption": "Solutions of $x > 4$.",
+        "numberLine": {
+          "min": -1,
+          "max": 8,
+          "rays": [
+            {
+              "from": 4,
+              "direction": "right",
+              "open": true
+            }
+          ]
         }
       }
     }
@@ -70,13 +179,27 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Which sentence matches the inequality $x \\geq 3$?",
       "choices": [
-        { "id": "a", "text": "$x$ is less than $3$." },
-        { "id": "b", "text": "$x$ is greater than $3$." },
-        { "id": "c", "text": "$x$ is greater than or equal to $3$." },
-        { "id": "d", "text": "$x$ is less than or equal to $3$." }
+        {
+          "id": "a",
+          "text": "$x$ is less than $3$."
+        },
+        {
+          "id": "b",
+          "text": "$x$ is greater than $3$."
+        },
+        {
+          "id": "c",
+          "text": "$x$ is greater than or equal to $3$."
+        },
+        {
+          "id": "d",
+          "text": "$x$ is less than or equal to $3$."
+        }
       ],
       "answerId": "c",
       "explanation": "The sign $\\geq$ means “is greater than or equal to.” So $x \\geq 3$ means $x$ is greater than or equal to $3$. The sign $>$ would mean greater than $3$ without including $3$."
@@ -85,13 +208,27 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Which number is a solution of $x < 2$?",
       "choices": [
-        { "id": "a", "text": "$2$" },
-        { "id": "b", "text": "$3$" },
-        { "id": "c", "text": "$5$" },
-        { "id": "d", "text": "$1$" }
+        {
+          "id": "a",
+          "text": "$2$"
+        },
+        {
+          "id": "b",
+          "text": "$3$"
+        },
+        {
+          "id": "c",
+          "text": "$5$"
+        },
+        {
+          "id": "d",
+          "text": "$1$"
+        }
       ],
       "answerId": "d",
       "explanation": "A solution makes the inequality true. The number $1$ is less than $2$, so $1 < 2$ is true. The number $2$ is not less than $2$. The numbers $3$ and $5$ are greater than $2$."
@@ -100,13 +237,27 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Solve $x + 4 > 10$.",
       "choices": [
-        { "id": "a", "text": "$x > 6$" },
-        { "id": "b", "text": "$x > 14$" },
-        { "id": "c", "text": "$x < 6$" },
-        { "id": "d", "text": "$x > 4$" }
+        {
+          "id": "a",
+          "text": "$x > 6$"
+        },
+        {
+          "id": "b",
+          "text": "$x > 14$"
+        },
+        {
+          "id": "c",
+          "text": "$x < 6$"
+        },
+        {
+          "id": "d",
+          "text": "$x > 4$"
+        }
       ],
       "answerId": "a",
       "explanation": "Subtract $4$ from both sides. Adding or subtracting the same number does not reverse the inequality sign, so $x > 6$. Check $x = 7$: $7 + 4 = 11 > 10$. Adding $4$ to $10$ would give $x > 14$."
@@ -115,13 +266,27 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Which number is a solution of $x \\geq 4$?",
       "choices": [
-        { "id": "a", "text": "$3$" },
-        { "id": "b", "text": "$0$" },
-        { "id": "c", "text": "$4$" },
-        { "id": "d", "text": "$-1$" }
+        {
+          "id": "a",
+          "text": "$3$"
+        },
+        {
+          "id": "b",
+          "text": "$0$"
+        },
+        {
+          "id": "c",
+          "text": "$4$"
+        },
+        {
+          "id": "d",
+          "text": "$-1$"
+        }
       ],
       "answerId": "c",
       "explanation": "The inequality $x \\geq 4$ means $x$ is greater than or equal to $4$. The number $4$ is equal to $4$, so it is a solution. The numbers $3$, $0$, and $-1$ are all less than $4$, so they are not solutions."
@@ -130,13 +295,27 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "Solve $-3x \\leq 12$.",
       "choices": [
-        { "id": "a", "text": "$x \\leq -4$" },
-        { "id": "b", "text": "$x \\geq -4$" },
-        { "id": "c", "text": "$x \\leq 4$" },
-        { "id": "d", "text": "$x \\geq 4$" }
+        {
+          "id": "a",
+          "text": "$x \\leq -4$"
+        },
+        {
+          "id": "b",
+          "text": "$x \\geq -4$"
+        },
+        {
+          "id": "c",
+          "text": "$x \\leq 4$"
+        },
+        {
+          "id": "d",
+          "text": "$x \\geq 4$"
+        }
       ],
       "answerId": "b",
       "explanation": "Divide both sides by $-3$ and reverse the inequality sign: $x \\geq -4$. Check $x = 0$: $-3(0) = 0 \\leq 12$. Check the boundary $x = -4$: $-3(-4) = 12$, and $12 \\leq 12$. Forgetting to reverse the sign gives $x \\leq -4$, which fails for $x = 0$."
@@ -145,21 +324,41 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "The graph of an inequality has an open circle at $5$ and a ray going to the right. Which inequality matches the graph?",
       "figure": {
         "type": "number-line",
         "numberLine": {
           "min": 0,
           "max": 10,
-          "rays": [{ "from": 5, "direction": "right", "open": true }]
+          "rays": [
+            {
+              "from": 5,
+              "direction": "right",
+              "open": true
+            }
+          ]
         }
       },
       "choices": [
-        { "id": "a", "text": "$x \\geq 5$" },
-        { "id": "b", "text": "$x < 5$" },
-        { "id": "c", "text": "$x > 5$" },
-        { "id": "d", "text": "$x \\leq 5$" }
+        {
+          "id": "a",
+          "text": "$x \\geq 5$"
+        },
+        {
+          "id": "b",
+          "text": "$x < 5$"
+        },
+        {
+          "id": "c",
+          "text": "$x > 5$"
+        },
+        {
+          "id": "d",
+          "text": "$x \\leq 5$"
+        }
       ],
       "answerId": "c",
       "explanation": "An open circle means the boundary is not included, so the sign is $>$ or $<$, not $\\geq$ or $\\leq$. A ray to the right includes numbers greater than $5$, so the inequality is $x > 5$. A closed circle at $5$ with a ray to the right would be $x \\geq 5$."
@@ -168,13 +367,27 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "A student needs at least $70$ points to pass. The student already has $46$ points and can earn $4$ points on each remaining quiz. If $q$ is the number of remaining quizzes, which inequality describes passing?",
       "choices": [
-        { "id": "a", "text": "$46 + 4q \\geq 70$" },
-        { "id": "b", "text": "$46 + 4q > 70$" },
-        { "id": "c", "text": "$46 + 4q \\leq 70$" },
-        { "id": "d", "text": "$4q \\geq 70$" }
+        {
+          "id": "a",
+          "text": "$46 + 4q \\geq 70$"
+        },
+        {
+          "id": "b",
+          "text": "$46 + 4q > 70$"
+        },
+        {
+          "id": "c",
+          "text": "$46 + 4q \\leq 70$"
+        },
+        {
+          "id": "d",
+          "text": "$4q \\geq 70$"
+        }
       ],
       "answerId": "a",
       "explanation": "“At least $70$” means $70$ or more, so the total score must satisfy $46 + 4q \\geq 70$. The strict inequality $>$ would not allow a score of exactly $70$. The inequality $\\leq$ would describe scoring $70$ or less. The inequality $4q \\geq 70$ ignores the $46$ points already earned."
@@ -183,13 +396,27 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Solve $x - 6 < 2$.",
       "choices": [
-        { "id": "a", "text": "$x < 8$" },
-        { "id": "b", "text": "$x < -4$" },
-        { "id": "c", "text": "$x > 8$" },
-        { "id": "d", "text": "$x < 4$" }
+        {
+          "id": "a",
+          "text": "$x < 8$"
+        },
+        {
+          "id": "b",
+          "text": "$x < -4$"
+        },
+        {
+          "id": "c",
+          "text": "$x > 8$"
+        },
+        {
+          "id": "d",
+          "text": "$x < 4$"
+        }
       ],
       "answerId": "a",
       "explanation": "Add $6$ to both sides: $x < 8$. Adding the same number to both sides keeps the inequality true and does not reverse the sign. The choice $x < -4$ subtracts $6$ instead of adding."
@@ -198,13 +425,27 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "Solve $5 - 2x < 11$.",
       "choices": [
-        { "id": "a", "text": "$x < -3$" },
-        { "id": "b", "text": "$x > -3$" },
-        { "id": "c", "text": "$x < 3$" },
-        { "id": "d", "text": "$x > 3$" }
+        {
+          "id": "a",
+          "text": "$x < -3$"
+        },
+        {
+          "id": "b",
+          "text": "$x > -3$"
+        },
+        {
+          "id": "c",
+          "text": "$x < 3$"
+        },
+        {
+          "id": "d",
+          "text": "$x > 3$"
+        }
       ],
       "answerId": "b",
       "explanation": "Subtract $5$: $-2x < 6$. Divide by $-2$ and reverse the sign: $x > -3$. Check $x = 0$: $5 - 2(0) = 5 < 11$. Check a value that should fail, such as $x = -4$: $5 - 2(-4) = 5 + 8 = 13$, and $13$ is not less than $11$. Forgetting to reverse the sign gives $x < -3$."
@@ -213,21 +454,41 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "Solve $-4x + 1 \\geq 9$, and choose the correct graph description.",
       "figure": {
         "type": "number-line",
         "numberLine": {
           "min": -6,
           "max": 4,
-          "rays": [{ "from": -2, "direction": "left", "open": false }]
+          "rays": [
+            {
+              "from": -2,
+              "direction": "left",
+              "open": false
+            }
+          ]
         }
       },
       "choices": [
-        { "id": "a", "text": "$x \\geq -2$; closed circle at $-2$, ray to the right" },
-        { "id": "b", "text": "$x \\leq -2$; open circle at $-2$, ray to the left" },
-        { "id": "c", "text": "$x \\leq 2$; closed circle at $2$, ray to the left" },
-        { "id": "d", "text": "$x \\leq -2$; closed circle at $-2$, ray to the left" }
+        {
+          "id": "a",
+          "text": "$x \\geq -2$; closed circle at $-2$, ray to the right"
+        },
+        {
+          "id": "b",
+          "text": "$x \\leq -2$; open circle at $-2$, ray to the left"
+        },
+        {
+          "id": "c",
+          "text": "$x \\leq 2$; closed circle at $2$, ray to the left"
+        },
+        {
+          "id": "d",
+          "text": "$x \\leq -2$; closed circle at $-2$, ray to the left"
+        }
       ],
       "answerId": "d",
       "explanation": "Subtract $1$: $-4x \\geq 8$. Divide by $-4$ and reverse the sign: $x \\leq -2$. The sign $\\leq$ includes the boundary, so the graph has a closed circle at $-2$ and a ray to the left. Check $x = -2$: $-4(-2) + 1 = 8 + 1 = 9$, and $9 \\geq 9$. An open circle would be wrong because equality is allowed. Forgetting to reverse the sign would give $x \\geq -2$."
@@ -236,13 +497,27 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "Solve $-2x + 3 > 11$.",
       "choices": [
-        { "id": "a", "text": "$x > -4$" },
-        { "id": "b", "text": "$x < -4$" },
-        { "id": "c", "text": "$x > 4$" },
-        { "id": "d", "text": "$x < 4$" }
+        {
+          "id": "a",
+          "text": "$x > -4$"
+        },
+        {
+          "id": "b",
+          "text": "$x < -4$"
+        },
+        {
+          "id": "c",
+          "text": "$x > 4$"
+        },
+        {
+          "id": "d",
+          "text": "$x < 4$"
+        }
       ],
       "answerId": "b",
       "explanation": "Subtract $3$: $-2x > 8$. Divide by $-2$ and reverse the inequality: $x < -4$. Check with $x = -5$: $-2(-5) + 3 = 10 + 3 = 13$, and $13 > 11$. The choice $x > -4$ forgets to reverse the sign when dividing by a negative number."
@@ -251,13 +526,27 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "A gym charges a $\\$20$ fee plus $\\$5$ for each visit. Luis can spend at most $\\$55$. If $v$ is the number of visits, which inequality describes the visits he can afford, and what is the greatest whole number of visits?",
       "choices": [
-        { "id": "a", "text": "$20 + 5v \\leq 55$, so at most $7$ visits" },
-        { "id": "b", "text": "$20 + 5v \\geq 55$, so at most $7$ visits" },
-        { "id": "c", "text": "$5v \\leq 55$, so at most $11$ visits" },
-        { "id": "d", "text": "$20 + 5v < 55$, so at most $6$ visits" }
+        {
+          "id": "a",
+          "text": "$20 + 5v \\leq 55$, so at most $7$ visits"
+        },
+        {
+          "id": "b",
+          "text": "$20 + 5v \\geq 55$, so at most $7$ visits"
+        },
+        {
+          "id": "c",
+          "text": "$5v \\leq 55$, so at most $11$ visits"
+        },
+        {
+          "id": "d",
+          "text": "$20 + 5v < 55$, so at most $6$ visits"
+        }
       ],
       "answerId": "a",
       "explanation": "At most $\\$55$ means the cost is less than or equal to $55$: $20 + 5v \\leq 55$. Subtract $20$: $5v \\leq 35$. Divide by $5$: $v \\leq 7$. The greatest whole number of visits is $7$. Check: $20 + 5 \\times 7 = 55$. Ignoring the $\\$20$ fee would allow too many visits. The strict inequality $< 55$ would wrongly rule out exactly $7$ visits."

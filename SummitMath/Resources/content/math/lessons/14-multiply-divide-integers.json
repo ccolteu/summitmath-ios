@@ -3,7 +3,9 @@
   "number": 14,
   "title": "Multiplying and dividing integers",
   "unitId": "integers",
-  "grades": [7],
+  "grades": [
+    7
+  ],
   "summary": "The sign of a product or quotient depends on whether the factors have the same sign or different signs. You will use the sign-rule theorem and its proof, and you will multiply and divide integers, including a power of a negative base.",
   "estimatedMinutes": 20,
   "objectives": [
@@ -68,6 +70,30 @@
         "Three negative factors is an odd count, so the product is negative."
       ],
       "answer": "$-8$"
+    },
+    {
+      "id": "ex-159",
+      "title": "Example 159. Negative times positive",
+      "prompt": "Compute $(-7) \\times 3$, and explain the sign.",
+      "steps": [
+        "A negative times a positive is negative. The product of two numbers with different signs is negative.",
+        "Multiply the absolute values: $7 \\times 3 = 21$.",
+        "Keep the negative sign: $(-7) \\times 3 = -21$.",
+        "Reason: $(-7) \\times 3$ means $3$ groups of $-7$, which is $-7 + (-7) + (-7) = -21$."
+      ],
+      "answer": "$-21$"
+    },
+    {
+      "id": "ex-160",
+      "title": "Example 160. Divide two negative integers",
+      "prompt": "Compute $\\frac{-24}{-6}$, and explain the sign.",
+      "steps": [
+        "Division uses the same sign rules as multiplication. A negative divided by a negative is positive.",
+        "Divide the absolute values: $24 \\div 6 = 4$.",
+        "The quotient is positive: $\\frac{-24}{-6} = 4$.",
+        "Check by multiplying: $4 \\times (-6) = -24$. The product is the original dividend."
+      ],
+      "answer": "$4$"
     }
   ],
   "exercises": [
@@ -75,13 +101,27 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "Compute $(-7) \\times 3$.",
       "choices": [
-        { "id": "a", "text": "$21$" },
-        { "id": "b", "text": "$-21$" },
-        { "id": "c", "text": "$-4$" },
-        { "id": "d", "text": "$4$" }
+        {
+          "id": "a",
+          "text": "$21$"
+        },
+        {
+          "id": "b",
+          "text": "$-21$"
+        },
+        {
+          "id": "c",
+          "text": "$-4$"
+        },
+        {
+          "id": "d",
+          "text": "$4$"
+        }
       ],
       "answerId": "b",
       "explanation": "One factor is negative and one is positive. The product of a positive and a negative is negative. Multiply the absolute values: $7 \\times 3 = 21$. The product is $-21$."
@@ -90,13 +130,27 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "Compute $(-8) \\times (-2)$.",
       "choices": [
-        { "id": "a", "text": "$-16$" },
-        { "id": "b", "text": "$-10$" },
-        { "id": "c", "text": "$16$" },
-        { "id": "d", "text": "$10$" }
+        {
+          "id": "a",
+          "text": "$-16$"
+        },
+        {
+          "id": "b",
+          "text": "$-10$"
+        },
+        {
+          "id": "c",
+          "text": "$16$"
+        },
+        {
+          "id": "d",
+          "text": "$10$"
+        }
       ],
       "answerId": "c",
       "explanation": "Both factors are negative. The product of two negatives is positive. Multiply the absolute values: $8 \\times 2 = 16$. The product is $16$."
@@ -105,13 +159,27 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "Compute $\\frac{24}{-6}$.",
       "choices": [
-        { "id": "a", "text": "$4$" },
-        { "id": "b", "text": "$-4$" },
-        { "id": "c", "text": "$18$" },
-        { "id": "d", "text": "$-18$" }
+        {
+          "id": "a",
+          "text": "$4$"
+        },
+        {
+          "id": "b",
+          "text": "$-4$"
+        },
+        {
+          "id": "c",
+          "text": "$18$"
+        },
+        {
+          "id": "d",
+          "text": "$-18$"
+        }
       ],
       "answerId": "b",
       "explanation": "The dividend is positive and the divisor is negative. Different signs give a negative quotient. Divide the absolute values: $\\frac{24}{6} = 4$. The quotient is $-4$. Check: $(-4) \\times (-6) = 24$."
@@ -120,13 +188,27 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "Compute $(-5) \\times (-6)$.",
       "choices": [
-        { "id": "a", "text": "$-30$" },
-        { "id": "b", "text": "$-11$" },
-        { "id": "c", "text": "$11$" },
-        { "id": "d", "text": "$30$" }
+        {
+          "id": "a",
+          "text": "$-30$"
+        },
+        {
+          "id": "b",
+          "text": "$-11$"
+        },
+        {
+          "id": "c",
+          "text": "$11$"
+        },
+        {
+          "id": "d",
+          "text": "$30$"
+        }
       ],
       "answerId": "d",
       "explanation": "A negative times a negative is positive. $5 \\times 6 = 30$, so $(-5) \\times (-6) = 30$. The choice $-30$ uses the rule for a negative times a positive."
@@ -135,13 +217,27 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "Compute $\\frac{-36}{-9}$.",
       "choices": [
-        { "id": "a", "text": "$-4$" },
-        { "id": "b", "text": "$4$" },
-        { "id": "c", "text": "$-27$" },
-        { "id": "d", "text": "$27$" }
+        {
+          "id": "a",
+          "text": "$-4$"
+        },
+        {
+          "id": "b",
+          "text": "$4$"
+        },
+        {
+          "id": "c",
+          "text": "$-27$"
+        },
+        {
+          "id": "d",
+          "text": "$27$"
+        }
       ],
       "answerId": "b",
       "explanation": "The dividend and the divisor are both negative. Same signs give a positive quotient. Divide the absolute values: $\\frac{36}{9} = 4$. The quotient is $4$. Check: $4 \\times (-9) = -36$."
@@ -150,13 +246,27 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "Compute $(-3)^2$.",
       "choices": [
-        { "id": "a", "text": "$-9$" },
-        { "id": "b", "text": "$-6$" },
-        { "id": "c", "text": "$6$" },
-        { "id": "d", "text": "$9$" }
+        {
+          "id": "a",
+          "text": "$-9$"
+        },
+        {
+          "id": "b",
+          "text": "$-6$"
+        },
+        {
+          "id": "c",
+          "text": "$6$"
+        },
+        {
+          "id": "d",
+          "text": "$9$"
+        }
       ],
       "answerId": "d",
       "explanation": "$(-3)^2$ means $(-3) \\times (-3)$. Two negatives give a positive product: $3 \\times 3 = 9$. An even count of negative factors gives a positive product. The answer is $9$, not $-9$."
@@ -165,13 +275,27 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "Which statement about integer multiplication and division is true?",
       "choices": [
-        { "id": "a", "text": "A negative times a negative is negative." },
-        { "id": "b", "text": "A positive times a negative is positive." },
-        { "id": "c", "text": "A negative divided by a negative is positive." },
-        { "id": "d", "text": "Division by zero is allowed when the dividend is negative." }
+        {
+          "id": "a",
+          "text": "A negative times a negative is negative."
+        },
+        {
+          "id": "b",
+          "text": "A positive times a negative is positive."
+        },
+        {
+          "id": "c",
+          "text": "A negative divided by a negative is positive."
+        },
+        {
+          "id": "d",
+          "text": "Division by zero is allowed when the dividend is negative."
+        }
       ],
       "answerId": "c",
       "explanation": "The same sign rules hold for division. A negative divided by a negative is positive, just as a negative times a negative is positive. Division by zero is still not allowed, even if the dividend is negative."
@@ -180,13 +304,27 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "A hiker's elevation changes by $-40$ feet each hour for $3$ hours. What is the total change in elevation?",
       "choices": [
-        { "id": "a", "text": "$120$ feet" },
-        { "id": "b", "text": "$-120$ feet" },
-        { "id": "c", "text": "$-43$ feet" },
-        { "id": "d", "text": "$-37$ feet" }
+        {
+          "id": "a",
+          "text": "$120$ feet"
+        },
+        {
+          "id": "b",
+          "text": "$-120$ feet"
+        },
+        {
+          "id": "c",
+          "text": "$-43$ feet"
+        },
+        {
+          "id": "d",
+          "text": "$-37$ feet"
+        }
       ],
       "answerId": "b",
       "explanation": "The total change is $3 \\times (-40)$. A positive times a negative is negative. $3 \\times 40 = 120$, so the total change is $-120$ feet. The hiker is $120$ feet lower after $3$ hours."
@@ -195,13 +333,27 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "Compute $(-1)^5 \\times (-4)$.",
       "choices": [
-        { "id": "a", "text": "$-4$" },
-        { "id": "b", "text": "$4$" },
-        { "id": "c", "text": "$-5$" },
-        { "id": "d", "text": "$5$" }
+        {
+          "id": "a",
+          "text": "$-4$"
+        },
+        {
+          "id": "b",
+          "text": "$4$"
+        },
+        {
+          "id": "c",
+          "text": "$-5$"
+        },
+        {
+          "id": "d",
+          "text": "$5$"
+        }
       ],
       "answerId": "b",
       "explanation": "$(-1)^5$ means five factors of $-1$. An odd count of negative factors is negative, so $(-1)^5 = -1$. Then $(-1) \\times (-4) = 4$, because two negatives give a positive product. The product is $4$."
@@ -210,13 +362,27 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "Compute $\\frac{-48}{-8} + (-3) \\times 2$.",
       "choices": [
-        { "id": "a", "text": "$0$" },
-        { "id": "b", "text": "$12$" },
-        { "id": "c", "text": "$-12$" },
-        { "id": "d", "text": "$6$" }
+        {
+          "id": "a",
+          "text": "$0$"
+        },
+        {
+          "id": "b",
+          "text": "$12$"
+        },
+        {
+          "id": "c",
+          "text": "$-12$"
+        },
+        {
+          "id": "d",
+          "text": "$6$"
+        }
       ],
       "answerId": "a",
       "explanation": "A negative divided by a negative is positive: $\\frac{-48}{-8} = 6$. Then $(-3) \\times 2 = -6$. Add: $6 + (-6) = 0$. The choice $12$ treats the product $(-3) \\times 2$ as $+6$."
@@ -225,13 +391,27 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "Compute $(-2)^3 \\times (-5)$.",
       "choices": [
-        { "id": "a", "text": "$-40$" },
-        { "id": "b", "text": "$40$" },
-        { "id": "c", "text": "$-30$" },
-        { "id": "d", "text": "$30$" }
+        {
+          "id": "a",
+          "text": "$-40$"
+        },
+        {
+          "id": "b",
+          "text": "$40$"
+        },
+        {
+          "id": "c",
+          "text": "$-30$"
+        },
+        {
+          "id": "d",
+          "text": "$30$"
+        }
       ],
       "answerId": "b",
       "explanation": "$(-2)^3$ means $(-2) \\times (-2) \\times (-2)$. First $(-2) \\times (-2) = 4$, then $4 \\times (-2) = -8$. Then $(-8) \\times (-5) = 40$. A negative times a negative is positive. The choice $-40$ forgets that $(-2)^3$ is already negative and then mishandles the second sign."
@@ -240,13 +420,27 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "The temperature falls $4^\\circ$C each hour for $5$ hours. What is the total change in temperature?",
       "choices": [
-        { "id": "a", "text": "$20^\\circ$C" },
-        { "id": "b", "text": "$-20^\\circ$C" },
-        { "id": "c", "text": "$-9^\\circ$C" },
-        { "id": "d", "text": "$-1^\\circ$C" }
+        {
+          "id": "a",
+          "text": "$20^\\circ$C"
+        },
+        {
+          "id": "b",
+          "text": "$-20^\\circ$C"
+        },
+        {
+          "id": "c",
+          "text": "$-9^\\circ$C"
+        },
+        {
+          "id": "d",
+          "text": "$-1^\\circ$C"
+        }
       ],
       "answerId": "b",
       "explanation": "A fall of $4^\\circ$C is $-4$. Over $5$ hours the total change is $(-4) \\times 5 = -20$. The temperature changes by $-20^\\circ$C. The choice $20^\\circ$C drops the negative sign. Adding $-4 + 5 = 1$ does not match a repeated change."

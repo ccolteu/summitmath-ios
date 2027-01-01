@@ -3,7 +3,9 @@
   "number": 13,
   "title": "Adding and subtracting integers",
   "unitId": "integers",
-  "grades": [7],
+  "grades": [
+    7
+  ],
   "summary": "Adding a positive number moves right on the number line, and adding a negative number moves left. Subtracting a number is adding its opposite, so the same sign rules cover both operations.",
   "estimatedMinutes": 20,
   "objectives": [
@@ -73,6 +75,50 @@
         "On the number line, start at $-5$ and move $7$ units to the left. You land on $-12$."
       ],
       "answer": "$-12$"
+    },
+    {
+      "id": "ex-157",
+      "title": "Example 157. Add two negative integers",
+      "prompt": "Compute $-3 + (-2)$.",
+      "steps": [
+        "The signs are the same, and both are negative. Add the absolute values: $3 + 2 = 5$.",
+        "Keep the common sign. The sum is negative, so $-3 + (-2) = -5$.",
+        "On the number line, start at $-3$ and move $2$ units left. You land on $-5$.",
+        "Check: $-5 + 2 = -3$, which undoes the addition of $-2$."
+      ],
+      "answer": "$-5$",
+      "figure": {
+        "type": "number-line",
+        "caption": "Start at $-3$ and move $2$ units left to $-5$.",
+        "numberLine": {
+          "min": -6,
+          "max": 2,
+          "marks": [
+            {
+              "value": -5,
+              "label": "-5",
+              "open": false
+            },
+            {
+              "value": -3,
+              "label": "-3",
+              "open": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ex-158",
+      "title": "Example 158. Why subtracting a negative adds",
+      "prompt": "Compute $9 - (-5)$, and explain why the result is $9 + 5$.",
+      "steps": [
+        "Subtraction is adding the opposite. The opposite of $-5$ is $5$, so $9 - (-5) = 9 + 5$.",
+        "Add: $9 + 5 = 14$.",
+        "Check by undoing the subtraction: $14 + (-5) = 9$. The check recovers the original number.",
+        "Subtracting a negative removes a debt, which increases the amount. That is why $9 - (-5)$ is greater than $9$."
+      ],
+      "answer": "$14$"
     }
   ],
   "exercises": [
@@ -80,13 +126,27 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "Compute $-6 + (-4)$.",
       "choices": [
-        { "id": "a", "text": "$-10$" },
-        { "id": "b", "text": "$-2$" },
-        { "id": "c", "text": "$2$" },
-        { "id": "d", "text": "$10$" }
+        {
+          "id": "a",
+          "text": "$-10$"
+        },
+        {
+          "id": "b",
+          "text": "$-2$"
+        },
+        {
+          "id": "c",
+          "text": "$2$"
+        },
+        {
+          "id": "d",
+          "text": "$10$"
+        }
       ],
       "answerId": "a",
       "explanation": "The signs are the same. Add the absolute values: $6 + 4 = 10$. Keep the negative sign. So $-6 + (-4) = -10$. On the number line, start at $-6$ and move $4$ units to the left, landing on $-10$."
@@ -95,13 +155,27 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "Compute $9 + (-5)$.",
       "choices": [
-        { "id": "a", "text": "$-14$" },
-        { "id": "b", "text": "$-4$" },
-        { "id": "c", "text": "$4$" },
-        { "id": "d", "text": "$14$" }
+        {
+          "id": "a",
+          "text": "$-14$"
+        },
+        {
+          "id": "b",
+          "text": "$-4$"
+        },
+        {
+          "id": "c",
+          "text": "$4$"
+        },
+        {
+          "id": "d",
+          "text": "$14$"
+        }
       ],
       "answerId": "c",
       "explanation": "The signs are different. Subtract the smaller absolute value from the larger: $9 - 5 = 4$. The larger absolute value belongs to $9$, so the sum is positive. $9 + (-5) = 4$."
@@ -110,13 +184,27 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "Which addition is equal to $7 - 3$?",
       "choices": [
-        { "id": "a", "text": "$7 + 3$" },
-        { "id": "b", "text": "$7 + (-3)$" },
-        { "id": "c", "text": "$-7 + 3$" },
-        { "id": "d", "text": "$-7 + (-3)$" }
+        {
+          "id": "a",
+          "text": "$7 + 3$"
+        },
+        {
+          "id": "b",
+          "text": "$7 + (-3)$"
+        },
+        {
+          "id": "c",
+          "text": "$-7 + 3$"
+        },
+        {
+          "id": "d",
+          "text": "$-7 + (-3)$"
+        }
       ],
       "answerId": "b",
       "explanation": "Subtracting a number is adding its opposite: $a - b = a + (-b)$. So $7 - 3 = 7 + (-3)$. The opposite of $3$ is $-3$, not $3$."
@@ -125,13 +213,27 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "Compute $8 + (-3)$.",
       "choices": [
-        { "id": "a", "text": "$11$" },
-        { "id": "b", "text": "$5$" },
-        { "id": "c", "text": "$-5$" },
-        { "id": "d", "text": "$-11$" }
+        {
+          "id": "a",
+          "text": "$11$"
+        },
+        {
+          "id": "b",
+          "text": "$5$"
+        },
+        {
+          "id": "c",
+          "text": "$-5$"
+        },
+        {
+          "id": "d",
+          "text": "$-11$"
+        }
       ],
       "answerId": "b",
       "explanation": "The signs are different. Subtract the absolute values: $8 - 3 = 5$. The larger absolute value belongs to $8$, which is positive, so the sum is $5$. Adding the absolute values would give $11$, which ignores the negative sign."
@@ -140,13 +242,27 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "Compute $2 - 9$.",
       "choices": [
-        { "id": "a", "text": "$11$" },
-        { "id": "b", "text": "$7$" },
-        { "id": "c", "text": "$-7$" },
-        { "id": "d", "text": "$-11$" }
+        {
+          "id": "a",
+          "text": "$11$"
+        },
+        {
+          "id": "b",
+          "text": "$7$"
+        },
+        {
+          "id": "c",
+          "text": "$-7$"
+        },
+        {
+          "id": "d",
+          "text": "$-11$"
+        }
       ],
       "answerId": "c",
       "explanation": "Rewrite as addition of the opposite: $2 - 9 = 2 + (-9)$. Different signs: $9 - 2 = 7$. The larger absolute value belongs to $-9$, so the result is $-7$."
@@ -155,13 +271,27 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "On the number line, start at $-4$ and add $-6$. Where do you land?",
       "choices": [
-        { "id": "a", "text": "$2$" },
-        { "id": "b", "text": "$-2$" },
-        { "id": "c", "text": "$10$" },
-        { "id": "d", "text": "$-10$" }
+        {
+          "id": "a",
+          "text": "$2$"
+        },
+        {
+          "id": "b",
+          "text": "$-2$"
+        },
+        {
+          "id": "c",
+          "text": "$10$"
+        },
+        {
+          "id": "d",
+          "text": "$-10$"
+        }
       ],
       "answerId": "d",
       "explanation": "Adding a negative number moves left. Start at $-4$ and move $6$ units to the left. You land on $-10$. Same signs: $4 + 6 = 10$, and the sum keeps the negative sign."
@@ -170,13 +300,27 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "A football team gains $8$ yards, then loses $15$ yards. What is the team's net change in yards?",
       "choices": [
-        { "id": "a", "text": "$23$ yards" },
-        { "id": "b", "text": "$7$ yards" },
-        { "id": "c", "text": "$-7$ yards" },
-        { "id": "d", "text": "$-23$ yards" }
+        {
+          "id": "a",
+          "text": "$23$ yards"
+        },
+        {
+          "id": "b",
+          "text": "$7$ yards"
+        },
+        {
+          "id": "c",
+          "text": "$-7$ yards"
+        },
+        {
+          "id": "d",
+          "text": "$-23$ yards"
+        }
       ],
       "answerId": "c",
       "explanation": "A gain of $8$ yards is $+8$. A loss of $15$ yards is $-15$. The net change is $8 + (-15)$. Different signs: $15 - 8 = 7$. The larger absolute value belongs to $-15$, so the net change is $-7$ yards. The team ends $7$ yards behind where it started."
@@ -185,13 +329,27 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "The temperature is $-6^\\circ$C. It then drops $9^\\circ$C. What is the new temperature?",
       "choices": [
-        { "id": "a", "text": "$3^\\circ$C" },
-        { "id": "b", "text": "$-3^\\circ$C" },
-        { "id": "c", "text": "$15^\\circ$C" },
-        { "id": "d", "text": "$-15^\\circ$C" }
+        {
+          "id": "a",
+          "text": "$3^\\circ$C"
+        },
+        {
+          "id": "b",
+          "text": "$-3^\\circ$C"
+        },
+        {
+          "id": "c",
+          "text": "$15^\\circ$C"
+        },
+        {
+          "id": "d",
+          "text": "$-15^\\circ$C"
+        }
       ],
       "answerId": "d",
       "explanation": "A drop of $9^\\circ$C is subtracting $9$, which is adding the opposite: $-6 - 9 = -6 + (-9)$. Same signs: $6 + 9 = 15$. Keep the negative sign. The new temperature is $-15^\\circ$C. On the number line, start at $-6$ and move $9$ units to the left."
@@ -200,13 +358,27 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "Compute $-3 - (-8)$.",
       "choices": [
-        { "id": "a", "text": "$-11$" },
-        { "id": "b", "text": "$-5$" },
-        { "id": "c", "text": "$5$" },
-        { "id": "d", "text": "$11$" }
+        {
+          "id": "a",
+          "text": "$-11$"
+        },
+        {
+          "id": "b",
+          "text": "$-5$"
+        },
+        {
+          "id": "c",
+          "text": "$5$"
+        },
+        {
+          "id": "d",
+          "text": "$11$"
+        }
       ],
       "answerId": "c",
       "explanation": "Subtracting a number is adding its opposite. The opposite of $-8$ is $8$, so $-3 - (-8) = -3 + 8$. Different signs: $8 - 3 = 5$. The larger absolute value belongs to $8$, so the result is $5$."
@@ -215,13 +387,27 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "Compute $-12 - 5 + (-3)$.",
       "choices": [
-        { "id": "a", "text": "$-20$" },
-        { "id": "b", "text": "$-10$" },
-        { "id": "c", "text": "$-4$" },
-        { "id": "d", "text": "$20$" }
+        {
+          "id": "a",
+          "text": "$-20$"
+        },
+        {
+          "id": "b",
+          "text": "$-10$"
+        },
+        {
+          "id": "c",
+          "text": "$-4$"
+        },
+        {
+          "id": "d",
+          "text": "$20$"
+        }
       ],
       "answerId": "a",
       "explanation": "Rewrite subtraction as adding the opposite: $-12 - 5 + (-3) = -12 + (-5) + (-3)$. All three addends are negative, so add the absolute values: $12 + 5 + 3 = 20$. Keep the negative sign. The result is $-20$. The choice $-4$ drops the minus signs and computes $-12 + 5 + 3 = -4$."
@@ -230,13 +416,27 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "A diver is $14$ meters below sea level. The diver then rises $6$ meters. What is the diver's new position?",
       "choices": [
-        { "id": "a", "text": "$20$ meters below sea level" },
-        { "id": "b", "text": "$8$ meters below sea level" },
-        { "id": "c", "text": "$8$ meters above sea level" },
-        { "id": "d", "text": "$6$ meters below sea level" }
+        {
+          "id": "a",
+          "text": "$20$ meters below sea level"
+        },
+        {
+          "id": "b",
+          "text": "$8$ meters below sea level"
+        },
+        {
+          "id": "c",
+          "text": "$8$ meters above sea level"
+        },
+        {
+          "id": "d",
+          "text": "$6$ meters below sea level"
+        }
       ],
       "answerId": "b",
       "explanation": "Below sea level is negative, so the start is $-14$. Rising $6$ meters is $+6$. Then $-14 + 6$. Different signs: $14 - 6 = 8$. The larger absolute value belongs to $-14$, so the result is $-8$. The diver is $8$ meters below sea level. Adding $14 + 6 = 20$ ignores the direction of the first position."
@@ -245,13 +445,27 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "Which expression equals $-2$?",
       "choices": [
-        { "id": "a", "text": "$-7 + 5$" },
-        { "id": "b", "text": "$-7 - 5$" },
-        { "id": "c", "text": "$7 - 5$" },
-        { "id": "d", "text": "$-7 + (-5)$" }
+        {
+          "id": "a",
+          "text": "$-7 + 5$"
+        },
+        {
+          "id": "b",
+          "text": "$-7 - 5$"
+        },
+        {
+          "id": "c",
+          "text": "$7 - 5$"
+        },
+        {
+          "id": "d",
+          "text": "$-7 + (-5)$"
+        }
       ],
       "answerId": "a",
       "explanation": "$-7 + 5$: different signs, $7 - 5 = 2$, and the larger absolute value is negative, so the sum is $-2$. $-7 - 5 = -12$, $7 - 5 = 2$, and $-7 + (-5) = -12$. Only $-7 + 5$ equals $-2$."

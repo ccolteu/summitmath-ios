@@ -1,15 +1,25 @@
-Summit Math is a must-have for the high school entrance exam. It gives your student a clear path through middle-school math, and steady practice for exam day.
+Summit Math offers middle-school math in a concise, easy-to-follow way. It is a great tool for learning throughout middle school, and for preparing for the high school entrance exam.
 
-Summit Math is built for families. A new timed test arrives every week. Progress stays on the phone, and a parent check-in sits behind a PIN.
+The course is built as a clear path: short lessons, worked examples, practice, and a weekly timed test. A parent can check progress overall and for each unit, so they can focus the student on what matters.
 
-WHY PARENTS CHOOSE IT
-This is a must-have if your student is preparing for the high school entrance exam. The exam expects more than memorized steps. Students need to work with fractions and decimals, use ratios and percents, solve equations, measure shapes, and read graphs and averages. They also need to do that work carefully when the clock is running. Summit Math covers that full middle-school path in 37 lessons, then checks understanding with quizzes and a weekly 34-question test.
+WHY THIS APP
+Middle-school math is a long stretch of ideas, from place value and fractions through algebra, geometry, and data. Summit Math presents that material in plain steps a student can follow. The same path also prepares a student for the high school entrance exam, where fractions, ratios, percents, equations, measurement, graphs, and careful work under time constraints all matter.
+
+WHAT THE APP INCLUDES
+The course has a wealth of material:
+8 units
+37 lessons
+At least 5 detailed worked examples in every lesson
+A 12-question practice in every lesson, with questions in increasing level of difficulty
+A 12-question mixed quiz
+A 12-question quiz for each unit
+A new timed test with 34 questions every week
 
 HOW THE MATH IS TAUGHT
-Each lesson starts with the words a student must know, such as factor, slope, hypotenuse, and median. Definitions and properties come next, then the reasons and proofs in simple, detailed steps.
+Each lesson starts with the words a student must know, such as factor, slope, hypotenuse, and median. Definitions and properties come next, then the reasons and proofs in simple, detailed steps. The writing stays concise, so a student can follow the idea without wading through extra pages.
 
 MORE THAN A WORKBOOK
-A workbook often jumps straight to a page of problems. Summit Math teaches in a set order. First the vocabulary. Then the definitions. Then the properties and the reasons behind them. Then worked examples, line by line. Then practice, quizzes, and a weekly timed test. Every step is written in detail, so a student can follow the idea before being asked to use it.
+A workbook often jumps straight to a page of problems. Summit Math teaches in a set order. First the vocabulary. Then the definitions. Then the properties and the reasons behind them. Then at least 5 worked examples, line by line. Then a 12-question lesson practice, easier questions first. A mixed quiz, a quiz for each unit, and a weekly timed test come after that.
 
 EVERY QUESTION IS FULLY EXPLAINED
 Examples are worked line by line, with each step written out and a final answer.
@@ -17,16 +27,19 @@ Lesson practice shows a full explanation after the student checks an answer: why
 Quiz and timed-test reviews list every question with the same kind of explanation, so a missed item becomes a short lesson instead of a bare score.
 
 LEARN
-Open a lesson. Read the definitions, properties, and proofs. Study the examples. Then practice 12 four-choice questions.
+Open a lesson. Read the definitions, properties, and proofs. Study at least 5 detailed examples. Then take the lesson practice: 12 four-choice questions, in increasing level of difficulty.
 
 QUIZ
-A mixed quiz draws 12 questions from every unit, easier ones first. You can also quiz one unit at a time.
+A mixed quiz draws 12 questions from every unit, easier ones first. Each unit also has its own 12-question quiz.
 
 TIMED TEST
 Each week has its own test: 34 questions in 45 minutes. Home shows the current week and how many days remain. A new test starts on Sunday. There is no penalty for guessing, so students should answer every question.
 
 PROGRESS
-Home shows today's goal, the weekly streak, and the course map. Progress lists lesson completion and recent scores, so you can see what is done and what still needs work.
+Home shows today's goal, the weekly streak, and course progress. Progress lists lesson completion and recent scores, so you can see what is done and what still needs work.
+
+PARENT
+A parent can check overall progress and progress in each unit. The check-in shows questions answered, percent correct, lessons done, timed-test scores, and a grade for each unit, so the parent can see what is going well and what still needs work, and guide the student to that practice.
 
 WHAT THE 37 LESSONS COVER
 
@@ -83,6 +96,3 @@ Data and probability
 36. Graphs
 37. Probability
 
-Portrait. Phone. Lessons on the device. Weekly test download.
-
-Summit Math. A must-have for the high school entrance exam.

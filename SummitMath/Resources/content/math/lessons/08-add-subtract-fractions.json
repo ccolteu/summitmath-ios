@@ -3,7 +3,9 @@
   "number": 8,
   "title": "Adding and Subtracting Fractions",
   "unitId": "fractions-decimals",
-  "grades": [6],
+  "grades": [
+    6
+  ],
   "summary": "Fractions with the same denominator add and subtract by the numerators. If the denominators differ, first rewrite the fractions with a common denominator, and the smallest positive common denominator is the LCM of the denominators. Same-size pieces can be counted together; different-size pieces must be cut to a common size first.",
   "estimatedMinutes": 18,
   "objectives": [
@@ -64,6 +66,42 @@
         "Factor $10 = 2 \\times 5$ and $12 = 2 \\times 2 \\times 3$. Cut the shared $2$. The top keeps $5$. The bottom keeps $2 \\times 3 = 6$. Left $\\frac{5}{6}$. The check matches."
       ],
       "answer": "$\\frac{7}{12}$"
+    },
+    {
+      "id": "ex-140",
+      "title": "Example 140. Add fractions with the same denominator",
+      "prompt": "Compute $\\frac{2}{7} + \\frac{3}{7}$.",
+      "steps": [
+        "The denominators are already the same. The pieces are the same size, so add the numerators and keep the denominator.",
+        "$2 + 3 = 5$, so the sum is $\\frac{5}{7}$.",
+        "$5$ and $7$ share no prime factor, so $\\frac{5}{7}$ is already in lowest terms.",
+        "Check by subtracting: $\\frac{5}{7} - \\frac{3}{7} = \\frac{2}{7}$."
+      ],
+      "answer": "$\\frac{5}{7}$"
+    },
+    {
+      "id": "ex-141",
+      "title": "Example 141. Least common denominator of 8 and 12",
+      "prompt": "Find the least common denominator of $\\frac{5}{8}$ and $\\frac{1}{12}$, and rewrite both fractions with that denominator.",
+      "steps": [
+        "The least common denominator is the LCM of the denominators.",
+        "$8 = 2 \\times 2 \\times 2$ and $12 = 2 \\times 2 \\times 3$. Take each prime the greater number of times: three $2$s and one $3$. The LCM is $2 \\times 2 \\times 2 \\times 3 = 24$.",
+        "$8 \\times 3 = 24$, so $\\frac{5}{8} = \\frac{5 \\times 3}{8 \\times 3} = \\frac{15}{24}$.",
+        "$12 \\times 2 = 24$, so $\\frac{1}{12} = \\frac{1 \\times 2}{12 \\times 2} = \\frac{2}{24}$."
+      ],
+      "answer": "The LCD is $24$. The fractions become $\\frac{15}{24}$ and $\\frac{2}{24}$."
+    },
+    {
+      "id": "ex-142",
+      "title": "Example 142. Add unlike fractions and check",
+      "prompt": "Compute $\\frac{5}{8} + \\frac{1}{12}$, and check by subtracting.",
+      "steps": [
+        "The LCD of $8$ and $12$ is $24$. Rewrite: $\\frac{5}{8} = \\frac{15}{24}$ and $\\frac{1}{12} = \\frac{2}{24}$.",
+        "Add the numerators: $\\frac{15}{24} + \\frac{2}{24} = \\frac{17}{24}$.",
+        "$17$ is prime and does not divide $24$, so $\\frac{17}{24}$ is in lowest terms.",
+        "Check: $\\frac{17}{24} - \\frac{1}{12} = \\frac{17}{24} - \\frac{2}{24} = \\frac{15}{24} = \\frac{5}{8}$."
+      ],
+      "answer": "$\\frac{17}{24}$"
     }
   ],
   "exercises": [
@@ -71,13 +109,27 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Compute $\\frac{2}{9} + \\frac{5}{9}$.",
       "choices": [
-        { "id": "a", "text": "$\\frac{7}{18}$" },
-        { "id": "b", "text": "$\\frac{7}{9}$" },
-        { "id": "c", "text": "$\\frac{10}{9}$" },
-        { "id": "d", "text": "$\\frac{3}{9}$" }
+        {
+          "id": "a",
+          "text": "$\\frac{7}{18}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{7}{9}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{10}{9}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{3}{9}$"
+        }
       ],
       "answerId": "b",
       "explanation": "The denominators are the same, so add the numerators and keep the denominator: $\\frac{2}{9} + \\frac{5}{9} = \\frac{2 + 5}{9} = \\frac{7}{9}$. Choice $a$ adds the denominators as well. Choice $c$ multiplies the numerators. Choice $d$ subtracts the numerators."
@@ -86,13 +138,27 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Compute $\\frac{7}{10} - \\frac{3}{10}$.",
       "choices": [
-        { "id": "a", "text": "$\\frac{4}{0}$" },
-        { "id": "b", "text": "$\\frac{4}{10}$" },
-        { "id": "c", "text": "$\\frac{10}{10}$" },
-        { "id": "d", "text": "$\\frac{4}{20}$" }
+        {
+          "id": "a",
+          "text": "$\\frac{4}{0}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{4}{10}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{10}{10}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{4}{20}$"
+        }
       ],
       "answerId": "b",
       "explanation": "The denominators are the same, so subtract the numerators and keep the denominator: $\\frac{7}{10} - \\frac{3}{10} = \\frac{7 - 3}{10} = \\frac{4}{10}$. The fraction $\\frac{4}{10}$ can later be simplified to $\\frac{2}{5}$, but $\\frac{4}{10}$ is the direct result of the subtraction rule. Choice $a$ subtracts the denominators. Choice $c$ adds the numerators. Choice $d$ subtracts the numerators and adds the denominators."
@@ -101,13 +167,27 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "What is the least common denominator of $\\frac{1}{3}$ and $\\frac{1}{4}$?",
       "choices": [
-        { "id": "a", "text": "$7$" },
-        { "id": "b", "text": "$12$" },
-        { "id": "c", "text": "$1$" },
-        { "id": "d", "text": "$24$" }
+        {
+          "id": "a",
+          "text": "$7$"
+        },
+        {
+          "id": "b",
+          "text": "$12$"
+        },
+        {
+          "id": "c",
+          "text": "$1$"
+        },
+        {
+          "id": "d",
+          "text": "$24$"
+        }
       ],
       "answerId": "b",
       "explanation": "The least common denominator is the LCM of the denominators. Factor: $3 = 3$ and $4 = 2 \\times 2$. The LCM uses each prime the greater number of times: two $2$s and one $3$, so $2 \\times 2 \\times 3 = 12$. Choice $a$ adds the denominators. Choice $c$ is the GCF of $3$ and $4$. Choice $d$ is a common denominator, but it is not the least."
@@ -116,13 +196,27 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Compute $\\frac{3}{8} + \\frac{1}{8}$.",
       "choices": [
-        { "id": "a", "text": "$\\frac{4}{16}$" },
-        { "id": "b", "text": "$\\frac{4}{8}$" },
-        { "id": "c", "text": "$\\frac{3}{8}$" },
-        { "id": "d", "text": "$\\frac{2}{8}$" }
+        {
+          "id": "a",
+          "text": "$\\frac{4}{16}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{4}{8}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{3}{8}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{2}{8}$"
+        }
       ],
       "answerId": "b",
       "explanation": "The fractions already have the same denominator, so add the numerators and keep the denominator: $\\frac{3}{8} + \\frac{1}{8} = \\frac{4}{8}$. Adding the denominators as well would give $\\frac{4}{16}$, which changes the size of each piece."
@@ -131,13 +225,27 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Compute $\\frac{1}{2} + \\frac{1}{3}$.",
       "choices": [
-        { "id": "a", "text": "$\\frac{2}{5}$" },
-        { "id": "b", "text": "$\\frac{2}{6}$" },
-        { "id": "c", "text": "$\\frac{5}{6}$" },
-        { "id": "d", "text": "$\\frac{1}{6}$" }
+        {
+          "id": "a",
+          "text": "$\\frac{2}{5}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{2}{6}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{5}{6}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{1}{6}$"
+        }
       ],
       "answerId": "c",
       "explanation": "The least common denominator of $2$ and $3$ is $6$. Rewrite: $\\frac{1}{2} = \\frac{3}{6}$ and $\\frac{1}{3} = \\frac{2}{6}$. Add: $\\frac{3}{6} + \\frac{2}{6} = \\frac{5}{6}$. Choice $a$ adds the numerators and adds the denominators. Choice $b$ multiplies the denominators but adds the original numerators without rewriting. Choice $d$ multiplies the fractions instead of adding."
@@ -146,13 +254,27 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Compute $\\frac{5}{8} - \\frac{1}{6}$.",
       "choices": [
-        { "id": "a", "text": "$\\frac{4}{2}$" },
-        { "id": "b", "text": "$\\frac{11}{24}$" },
-        { "id": "c", "text": "$\\frac{4}{24}$" },
-        { "id": "d", "text": "$\\frac{7}{24}$" }
+        {
+          "id": "a",
+          "text": "$\\frac{4}{2}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{11}{24}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{4}{24}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{7}{24}$"
+        }
       ],
       "answerId": "b",
       "explanation": "Factor the denominators: $8 = 2 \\times 2 \\times 2$ and $6 = 2 \\times 3$. The LCM is $2 \\times 2 \\times 2 \\times 3 = 24$. Rewrite: $\\frac{5}{8} = \\frac{15}{24}$ and $\\frac{1}{6} = \\frac{4}{24}$. Subtract: $\\frac{15}{24} - \\frac{4}{24} = \\frac{11}{24}$. The number $11$ is prime and $24 = 2 \\times 2 \\times 2 \\times 3$, so $\\frac{11}{24}$ is already in lowest terms. Choice $a$ subtracts numerators and subtracts denominators. Choice $c$ rewrites only $\\frac{1}{6}$ and then subtracts $5 - 1$. Choice $d$ uses $15 - 8$ by a rewriting error."
@@ -161,13 +283,27 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Lila walked $\\frac{2}{5}$ of a mile in the morning and $\\frac{1}{4}$ of a mile in the afternoon. How far did she walk in all?",
       "choices": [
-        { "id": "a", "text": "$\\frac{3}{9}$ of a mile" },
-        { "id": "b", "text": "$\\frac{3}{20}$ of a mile" },
-        { "id": "c", "text": "$\\frac{13}{20}$ of a mile" },
-        { "id": "d", "text": "$\\frac{8}{9}$ of a mile" }
+        {
+          "id": "a",
+          "text": "$\\frac{3}{9}$ of a mile"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{3}{20}$ of a mile"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{13}{20}$ of a mile"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{8}{9}$ of a mile"
+        }
       ],
       "answerId": "c",
       "explanation": "Add $\\frac{2}{5} + \\frac{1}{4}$. The least common denominator of $5$ and $4$ is $20$. Rewrite: $\\frac{2}{5} = \\frac{8}{20}$ and $\\frac{1}{4} = \\frac{5}{20}$. Add: $\\frac{8}{20} + \\frac{5}{20} = \\frac{13}{20}$. Choice $a$ adds numerators and adds denominators. Choice $b$ multiplies the fractions. Choice $d$ rewrites with a common denominator of $20$ incorrectly as $\\frac{8}{9}$."
@@ -176,13 +312,27 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Compute $\\frac{2}{3} + \\frac{1}{6}$.",
       "choices": [
-        { "id": "a", "text": "$\\frac{3}{9}$" },
-        { "id": "b", "text": "$\\frac{3}{6}$" },
-        { "id": "c", "text": "$\\frac{5}{6}$" },
-        { "id": "d", "text": "$\\frac{1}{2}$" }
+        {
+          "id": "a",
+          "text": "$\\frac{3}{9}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{3}{6}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{5}{6}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{1}{2}$"
+        }
       ],
       "answerId": "c",
       "explanation": "The least common denominator of $3$ and $6$ is $6$. Rewrite $\\frac{2}{3} = \\frac{4}{6}$. Then $\\frac{4}{6} + \\frac{1}{6} = \\frac{5}{6}$. Adding numerators and denominators would give $\\frac{3}{9}$, which is not the sum. $\\frac{5}{6}$ is already in lowest terms, so it is not equal to $\\frac{1}{2}$."
@@ -191,13 +341,27 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Compute $\\frac{7}{12} + \\frac{5}{8}$.",
       "choices": [
-        { "id": "a", "text": "$\\frac{12}{20}$" },
-        { "id": "b", "text": "$\\frac{29}{24}$" },
-        { "id": "c", "text": "$\\frac{19}{24}$" },
-        { "id": "d", "text": "$\\frac{35}{24}$" }
+        {
+          "id": "a",
+          "text": "$\\frac{12}{20}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{29}{24}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{19}{24}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{35}{24}$"
+        }
       ],
       "answerId": "b",
       "explanation": "Factor: $12 = 2 \\times 2 \\times 3$ and $8 = 2 \\times 2 \\times 2$. The LCM is $2 \\times 2 \\times 2 \\times 3 = 24$. Rewrite: $\\frac{7}{12} = \\frac{14}{24}$ and $\\frac{5}{8} = \\frac{15}{24}$. Add: $\\frac{14}{24} + \\frac{15}{24} = \\frac{29}{24}$. The number $29$ is prime, so $\\frac{29}{24}$ is in lowest terms. Choice $a$ adds numerators and adds denominators. Choice $c$ rewrites $\\frac{5}{8}$ as $\\frac{5}{24}$ and then adds $14 + 5$. Choice $d$ uses $20 + 15$ after rewriting $\\frac{7}{12}$ incorrectly as $\\frac{20}{24}$."
@@ -206,13 +370,27 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "A recipe uses $\\frac{3}{4}$ cup of oats. Maya has already measured $\\frac{2}{5}$ cup. How much more oats does she need?",
       "choices": [
-        { "id": "a", "text": "$\\frac{1}{1}$ cup" },
-        { "id": "b", "text": "$\\frac{7}{20}$ cup" },
-        { "id": "c", "text": "$\\frac{23}{20}$ cup" },
-        { "id": "d", "text": "$\\frac{1}{20}$ cup" }
+        {
+          "id": "a",
+          "text": "$\\frac{1}{1}$ cup"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{7}{20}$ cup"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{23}{20}$ cup"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{1}{20}$ cup"
+        }
       ],
       "answerId": "b",
       "explanation": "Subtract $\\frac{3}{4} - \\frac{2}{5}$. The least common denominator of $4$ and $5$ is $20$. Rewrite: $\\frac{3}{4} = \\frac{15}{20}$ and $\\frac{2}{5} = \\frac{8}{20}$. Subtract: $\\frac{15}{20} - \\frac{8}{20} = \\frac{7}{20}$. Check: $\\frac{7}{20} + \\frac{2}{5} = \\frac{7}{20} + \\frac{8}{20} = \\frac{15}{20} = \\frac{3}{4}$. Choice $a$ subtracts numerators and subtracts denominators. Choice $c$ adds the fractions. Choice $d$ rewrites $\\frac{3}{4}$ as $\\frac{9}{20}$ by multiplying only the denominator’s partner incorrectly, then subtracts $9 - 8$."
@@ -221,13 +399,27 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Compute $\\frac{5}{6} - \\frac{3}{8}$.",
       "choices": [
-        { "id": "a", "text": "$\\frac{2}{2}$" },
-        { "id": "b", "text": "$\\frac{11}{24}$" },
-        { "id": "c", "text": "$\\frac{2}{24}$" },
-        { "id": "d", "text": "$\\frac{8}{14}$" }
+        {
+          "id": "a",
+          "text": "$\\frac{2}{2}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{11}{24}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{2}{24}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{8}{14}$"
+        }
       ],
       "answerId": "b",
       "explanation": "The least common denominator of $6$ and $8$ is $24$. Rewrite $\\frac{5}{6} = \\frac{20}{24}$ and $\\frac{3}{8} = \\frac{9}{24}$. Then $\\frac{20}{24} - \\frac{9}{24} = \\frac{11}{24}$. Subtracting numerators and denominators would give $\\frac{2}{2} = 1$, which is not the difference. $\\frac{11}{24}$ is already in lowest terms."
@@ -236,13 +428,27 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [6],
+      "grades": [
+        6
+      ],
       "prompt": "Noah ran $\\frac{3}{5}$ of a mile, then walked $\\frac{1}{4}$ of a mile. How much farther did he run than walk?",
       "choices": [
-        { "id": "a", "text": "$\\frac{2}{1}$ of a mile" },
-        { "id": "b", "text": "$\\frac{7}{20}$ of a mile" },
-        { "id": "c", "text": "$\\frac{17}{20}$ of a mile" },
-        { "id": "d", "text": "$\\frac{2}{9}$ of a mile" }
+        {
+          "id": "a",
+          "text": "$\\frac{2}{1}$ of a mile"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{7}{20}$ of a mile"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{17}{20}$ of a mile"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{2}{9}$ of a mile"
+        }
       ],
       "answerId": "b",
       "explanation": "The question asks for a difference: $\\frac{3}{5} - \\frac{1}{4}$. The least common denominator is $20$. Rewrite $\\frac{3}{5} = \\frac{12}{20}$ and $\\frac{1}{4} = \\frac{5}{20}$. Then $\\frac{12}{20} - \\frac{5}{20} = \\frac{7}{20}$. The sum $\\frac{17}{20}$ answers how far he went in all, not how much farther he ran. Subtracting numerators and denominators would give $\\frac{2}{1}$."

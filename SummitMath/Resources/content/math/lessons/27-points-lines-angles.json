@@ -3,7 +3,9 @@
   "number": 27,
   "title": "Points, lines, and angles",
   "unitId": "geometry",
-  "grades": [7],
+  "grades": [
+    7
+  ],
   "summary": "Geometry begins with points, lines, segments, rays, and planes. You will classify angles, use complementary and supplementary pairs, and prove that vertical angles are equal.",
   "estimatedMinutes": 22,
   "objectives": [
@@ -337,6 +339,76 @@
           }
         ]
       }
+    },
+    {
+      "id": "ex-186",
+      "title": "Example 186. Point, line, segment, and ray",
+      "prompt": "Which figure has two endpoints? Which has one endpoint? Which has no endpoint?",
+      "steps": [
+        "A line segment has two endpoints and contains every point between them.",
+        "A ray has one endpoint and goes on without end in one direction.",
+        "A line has no endpoint and goes on without end in both directions.",
+        "A point has no size. A plane is a flat surface that goes on without end."
+      ],
+      "answer": "A segment has two endpoints. A ray has one endpoint. A line has no endpoint."
+    },
+    {
+      "id": "ex-187",
+      "title": "Example 187. Classify angles",
+      "prompt": "Classify $40^\\circ$, $90^\\circ$, $125^\\circ$, and $180^\\circ$.",
+      "steps": [
+        "An acute angle measures less than $90^\\circ$. So $40^\\circ$ is acute.",
+        "A right angle measures exactly $90^\\circ$. So $90^\\circ$ is right.",
+        "An obtuse angle measures more than $90^\\circ$ and less than $180^\\circ$. So $125^\\circ$ is obtuse.",
+        "A straight angle measures $180^\\circ$. So $180^\\circ$ is straight."
+      ],
+      "answer": "$40^\\circ$ acute, $90^\\circ$ right, $125^\\circ$ obtuse, $180^\\circ$ straight."
+    },
+    {
+      "id": "ex-188",
+      "title": "Example 188. Complementary and supplementary angles",
+      "prompt": "An angle measures $35^\\circ$. Find its complement and its supplement.",
+      "steps": [
+        "Complementary angles add to $90^\\circ$. The complement of $35^\\circ$ is $90 - 35 = 55^\\circ$.",
+        "Supplementary angles add to $180^\\circ$. The supplement of $35^\\circ$ is $180 - 35 = 145^\\circ$.",
+        "Check: $35 + 55 = 90$, and $35 + 145 = 180$."
+      ],
+      "answer": "Complement $55^\\circ$. Supplement $145^\\circ$."
+    },
+    {
+      "id": "ex-189",
+      "title": "Example 189. Adjacent angles and a linear pair",
+      "prompt": "Two adjacent angles form a straight line. One measures $72^\\circ$. Find the other.",
+      "steps": [
+        "Adjacent angles share a vertex and a ray, and they do not overlap.",
+        "A linear pair is a pair of adjacent angles whose nonshared rays form a straight line. A linear pair is supplementary.",
+        "The other angle is $180 - 72 = 108^\\circ$.",
+        "Check: $72 + 108 = 180$."
+      ],
+      "answer": "$108^\\circ$",
+      "figure": {
+        "type": "geometry",
+        "caption": "A linear pair adds to $180^\\circ$.",
+        "shapes": [
+          {
+            "kind": "angle",
+            "x": 0,
+            "y": 0,
+            "x1": 3,
+            "y1": 0,
+            "x2": 1,
+            "y2": 2.2,
+            "measure": "72°"
+          },
+          {
+            "kind": "ray",
+            "x1": 0,
+            "y1": 0,
+            "x2": -3,
+            "y2": 0
+          }
+        ]
+      }
     }
   ],
   "exercises": [
@@ -344,7 +416,9 @@
       "id": "q1",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "Which figure has one endpoint and goes on without end in one direction?",
       "choices": [
         {
@@ -371,7 +445,9 @@
       "id": "q2",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "An angle that measures $48^\\circ$ is which type?",
       "choices": [
         {
@@ -398,7 +474,9 @@
       "id": "q3",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "Two angles are complementary. One measures $27^\\circ$. What is the measure of the other?",
       "choices": [
         {
@@ -425,7 +503,9 @@
       "id": "q9",
       "type": "multiple-choice",
       "difficulty": "easy",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "An angle that measures $90^\\circ$ is which type?",
       "choices": [
         {
@@ -452,7 +532,9 @@
       "id": "q4",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "Two lines cross. One angle measures $112^\\circ$. What is the measure of an adjacent angle?",
       "choices": [
         {
@@ -479,7 +561,9 @@
       "id": "q5",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "Which statement about complementary angles is true?",
       "choices": [
         {
@@ -506,7 +590,9 @@
       "id": "q6",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "A ramp meets the sidewalk and forms a $90^\\circ$ angle with a vertical post. The ramp and the post are which of the following?",
       "choices": [
         {
@@ -533,7 +619,9 @@
       "id": "q10",
       "type": "multiple-choice",
       "difficulty": "medium",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "Two angles are supplementary. One measures $64^\\circ$. What is the measure of the other?",
       "choices": [
         {
@@ -560,7 +648,9 @@
       "id": "q7",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "Two lines cross. One angle measures $(3x + 10)^\\circ$ and its vertical angle measures $(5x - 20)^\\circ$. What is $x$?",
       "choices": [
         {
@@ -587,7 +677,9 @@
       "id": "q8",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "In the proof that vertical angles are equal, why does angle $1$ equal angle $3$?",
       "choices": [
         {
@@ -614,7 +706,9 @@
       "id": "q11",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "Two lines cross. One angle measures $(4x + 8)^\\circ$ and an adjacent angle measures $(2x + 22)^\\circ$. What is $x$?",
       "choices": [
         {
@@ -641,7 +735,9 @@
       "id": "q12",
       "type": "multiple-choice",
       "difficulty": "hard",
-      "grades": [7],
+      "grades": [
+        7
+      ],
       "prompt": "In the proof that vertical angles are equal, two lines cross and form angles $1$, $2$, $3$, and $4$ in order around the point. Why does angle $2$ equal angle $4$?",
       "choices": [
         {

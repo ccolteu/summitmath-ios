@@ -113,15 +113,13 @@ struct HomeScreen: View {
         let unitTitle = unit.map { worldTitle($0.id) } ?? "Numbers World"
         let unitLine = leftInUnit == 1 ? "\(unitTitle) (1 lesson left)" : "\(unitTitle) (\(leftInUnit) lessons left)"
         return SummitCard(
-            onClick: { if let id = continueLesson?.id { onOpenLesson(id) } else { onOpenLearn() } },
-            background: continueLook.soft,
-            border: continueLook.color
+            onClick: { if let id = continueLesson?.id { onOpenLesson(id) } else { onOpenLearn() } }
         ) {
             SectionLabel(text: "Next")
             WorldBanner(unitId: continueUnitId, height: 108)
             Text(headline).font(.system(size: 20, weight: .semibold)).foregroundColor(Palette.ink).padding(.top, 12)
             Text(unitLine).foregroundColor(continueLook.color).padding(.top, 6)
-            SummitButton(text: "Start", color: continueLook.color) {
+            SummitButton(text: "Start") {
                 if let id = continueLesson?.id { onOpenLesson(id) } else { onOpenLearn() }
             }
             .padding(.top, 12)
@@ -322,21 +320,326 @@ struct AboutScreen: View {
         let description = (Bundle.main.url(forResource: "full_description", withExtension: "txt")
             .flatMap { try? String(contentsOf: $0, encoding: .utf8) } ?? "")
             .trimmingCharacters(in: .whitespacesAndNewlines)
-        let blocks = description.components(separatedBy: "\n\n").map { $0.trimmingCharacters(in: .whitespacesAndNewlines) }.filter { !$0.isEmpty }
+        let about = parseAbout(description)
         VStack(spacing: 0) {
             ScreenBar(title: "About", onBack: onBack)
             ScrollView {
-                VStack(alignment: .leading, spacing: 12) {
-                    ForEach(Array(blocks.enumerated()), id: \.offset) { _, block in
-                        let heading = !block.contains("\n") && block == block.uppercased() && block.contains(where: \.isLetter)
-                        Text(block)
-                            .font(.system(size: heading ? 18 : 16, weight: heading ? .semibold : .regular))
-                            .foregroundColor(heading ? Palette.navy : Palette.ink)
+                VStack(alignment: .leading, spacing: 14) {
+                    Text("Summit Math")
+                        .font(.system(size: 30, weight: .bold))
+                        .foregroundColor(Palette.ink)
+                    ForEach(Array(about.intro.enumerated()), id: \.offset) { _, paragraph in
+                        Text(paragraph)
+                            .font(.system(size: 16))
+                            .foregroundColor(Palette.ink)
+                    }
+                    if !about.facts.isEmpty {
+                        VStack(spacing: 10) {
+                            ForEach(Array(stride(from: 0, to: about.facts.count, by: 2)), id: \.self) { start in
+                                HStack(spacing: 10) {
+                                    AboutFactCard(fact: about.facts[start])
+                                    if start + 1 < about.facts.count {
+                                        AboutFactCard(fact: about.facts[start + 1])
+                                    } else {
+                                        Color.clear.frame(maxWidth: .infinity)
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    ForEach(Array(about.sections.enumerated()), id: \.offset) { _, section in
+                        AboutSectionCard(section: section)
+                    }
+                    if !about.units.isEmpty {
+                        Text(about.lessonsHeading.isEmpty ? "What the 37 lessons cover" : about.lessonsHeading)
+                            .font(.system(size: 20, weight: .semibold))
+                            .foregroundColor(Palette.ink)
+                            .padding(.top, 4)
+                        ForEach(Array(about.units.enumerated()), id: \.offset) { _, unit in
+                            AboutUnitCard(unit: unit)
+                        }
+                    }
+                    ForEach(Array(about.footer.enumerated()), id: \.offset) { _, line in
+                        Text(line)
+                            .font(.system(size: 14))
+                            .foregroundColor(Palette.muted)
                     }
                 }
                 .padding(20)
             }
         }
         .background(Palette.cream)
+    }
+}
+
+private struct AboutFactCard: View {
+    var fact: AboutFact
+    var body: some View {
+        SummitCard {
+            Text(fact.value)
+                .font(.system(size: 24, weight: .bold))
+                .foregroundColor(Palette.navy)
+            Text(fact.label)
+                .font(.system(size: 14))
+                .foregroundColor(Palette.muted)
+                .padding(.top, 4)
+            Spacer(minLength: 0)
+        }
+        .frame(maxHeight: .infinity, alignment: .top)
+    }
+}
+
+private struct AboutSectionCard: View {
+    var section: AboutSection
+    var body: some View {
+        SummitCard {
+            Text(section.title)
+                .font(.system(size: 20, weight: .semibold))
+                .foregroundColor(Palette.ink)
+            ForEach(Array(section.paragraphs.enumerated()), id: \.offset) { index, paragraph in
+                Text(paragraph)
+                    .font(.system(size: 16))
+                    .foregroundColor(Palette.ink)
+                    .padding(.top, index == 0 ? 10 : 8)
+            }
+            ForEach(Array(section.steps.enumerated()), id: \.offset) { index, step in
+                HStack(alignment: .top, spacing: 12) {
+                    Text("\(index + 1)")
+                        .font(.system(size: 14, weight: .semibold))
+                        .foregroundColor(Palette.cream)
+                        .frame(width: 28, height: 28)
+                        .background(Palette.navy)
+                        .clipShape(Circle())
+                    Text(step)
+                        .font(.system(size: 16))
+                        .foregroundColor(Palette.ink)
+                }
+                .padding(.top, index == 0 && section.paragraphs.isEmpty ? 10 : 12)
+            }
+            ForEach(Array(section.items.enumerated()), id: \.offset) { index, item in
+                HStack(alignment: .top, spacing: 10) {
+                    Circle()
+                        .fill(Palette.navy)
+                        .frame(width: 8, height: 8)
+                        .padding(.top, 6)
+                    Text(item)
+                        .font(.system(size: 16))
+                        .foregroundColor(Palette.ink)
+                }
+                .padding(.top, index == 0 && section.paragraphs.isEmpty && section.steps.isEmpty ? 10 : 10)
+            }
+            if let closing = section.closing {
+                Text(closing)
+                    .font(.system(size: 16))
+                    .foregroundColor(Palette.ink)
+                    .padding(.top, 12)
+            }
+        }
+    }
+}
+
+private struct AboutUnitCard: View {
+    var unit: AboutUnit
+    var body: some View {
+        let look = unitLook(unit.unitId)
+        SummitCard(background: look.soft, border: look.color) {
+            Text(unit.name)
+                .font(.system(size: 20, weight: .semibold))
+                .foregroundColor(look.color)
+            ForEach(Array(unit.lessons.enumerated()), id: \.offset) { index, lesson in
+                Text(lesson)
+                    .font(.system(size: 16))
+                    .foregroundColor(Palette.ink)
+                    .padding(.top, index == 0 ? 10 : 6)
+            }
+        }
+    }
+}
+
+private struct AboutFact {
+    var value: String
+    var label: String
+}
+
+private struct AboutSection {
+    var title: String
+    var paragraphs: [String] = []
+    var items: [String] = []
+    var steps: [String] = []
+    var closing: String? = nil
+}
+
+private struct AboutUnit {
+    var name: String
+    var unitId: String
+    var lessons: [String]
+}
+
+private struct AboutContent {
+    var intro: [String] = []
+    var facts: [AboutFact] = []
+    var sections: [AboutSection] = []
+    var lessonsHeading: String = ""
+    var units: [AboutUnit] = []
+    var footer: [String] = []
+}
+
+private func parseAbout(_ text: String) -> AboutContent {
+    let lines = text.components(separatedBy: "\n").map { $0.trimmingCharacters(in: .whitespaces) }
+    var about = AboutContent()
+    var heading: String?
+    var inLessons = false
+    var introBuf = ""
+    var body: [String] = []
+    var unitName: String?
+    var unitLessons: [String] = []
+
+    func isHeading(_ line: String) -> Bool {
+        !line.isEmpty && line == line.uppercased() && line.contains(where: \.isLetter)
+    }
+
+    func flushIntro() {
+        let paragraph = introBuf.trimmingCharacters(in: .whitespacesAndNewlines)
+        if !paragraph.isEmpty { about.intro.append(paragraph) }
+        introBuf = ""
+    }
+
+    func flushUnit() {
+        if let name = unitName, !unitLessons.isEmpty {
+            about.units.append(AboutUnit(name: name, unitId: aboutUnitId(name), lessons: unitLessons))
+        }
+        unitName = nil
+        unitLessons = []
+    }
+
+    func flushSection() {
+        guard let current = heading else { return }
+        let block = body.joined(separator: "\n").trimmingCharacters(in: .whitespacesAndNewlines)
+        body = []
+        if block.isEmpty || inLessons { return }
+        let section = aboutSection(current, block)
+        if about.facts.isEmpty && !section.items.isEmpty {
+            about.facts = aboutFacts(section.items)
+        }
+        about.sections.append(section)
+    }
+
+    for line in lines {
+        if isHeading(line) {
+            flushIntro()
+            flushSection()
+            flushUnit()
+            heading = line
+            inLessons = line.hasPrefix("WHAT THE") && line.contains("LESSON")
+            if inLessons { about.lessonsHeading = aboutTitle(line) }
+        } else if heading == nil && line.isEmpty {
+            flushIntro()
+        } else if heading == nil {
+            introBuf += introBuf.isEmpty ? line : " \(line)"
+        } else if inLessons && line.isEmpty {
+            flushUnit()
+        } else if inLessons && line.first?.isNumber == true {
+            unitLessons.append(line)
+        } else if inLessons && !aboutUnitId(line).isEmpty {
+            flushUnit()
+            unitName = line
+        } else if inLessons && !line.isEmpty {
+            flushUnit()
+            about.footer.append(line)
+        } else {
+            body.append(line)
+        }
+    }
+    flushIntro()
+    flushSection()
+    flushUnit()
+    return about
+}
+
+private func aboutSection(_ heading: String, _ block: String) -> AboutSection {
+    let title = aboutTitle(heading)
+    let lines = block.components(separatedBy: "\n").map { $0.trimmingCharacters(in: .whitespaces) }.filter { !$0.isEmpty }
+    if heading == "WHAT THE APP INCLUDES" {
+        return AboutSection(
+            title: title,
+            paragraphs: lines.filter { $0.hasSuffix(":") },
+            items: lines.filter { !$0.hasSuffix(":") }
+        )
+    }
+    if heading == "MORE THAN A WORKBOOK" {
+        let sentences = block.replacingOccurrences(of: "\n", with: " ")
+            .components(separatedBy: ". ")
+            .map { $0.trimmingCharacters(in: .whitespacesAndNewlines) }
+            .filter { !$0.isEmpty }
+            .map { $0.hasSuffix(".") ? $0 : $0 + "." }
+        let steps = sentences
+            .filter { $0.hasPrefix("First ") || $0.hasPrefix("Then ") }
+            .map { sentence -> String in
+                var step = sentence
+                if step.hasPrefix("First ") { step.removeFirst(6) }
+                if step.hasPrefix("Then ") { step.removeFirst(5) }
+                step = step.trimmingCharacters(in: CharacterSet(charactersIn: "."))
+                return step.prefix(1).uppercased() + step.dropFirst()
+            }
+        let others = sentences.filter { !$0.hasPrefix("First ") && !$0.hasPrefix("Then ") }
+        let closing = others.count > 1 && sentences.last == others.last ? others.last : nil
+        let lead = closing == nil ? others : Array(others.dropLast())
+        return AboutSection(title: title, paragraphs: lead, steps: steps, closing: closing)
+    }
+    if heading == "EVERY QUESTION IS FULLY EXPLAINED" {
+        return AboutSection(title: title, items: lines)
+    }
+    return AboutSection(title: title, paragraphs: [block.replacingOccurrences(of: "\n", with: " ")])
+}
+
+private func aboutFacts(_ items: [String]) -> [AboutFact] {
+    var facts: [AboutFact] = []
+    for item in items {
+        if let match = item.range(of: #"^(\d+) units$"#, options: .regularExpression) {
+            facts.append(AboutFact(value: String(item[match]).replacingOccurrences(of: " units", with: ""), label: "Units"))
+        }
+        if let match = item.range(of: #"^(\d+) lessons$"#, options: .regularExpression) {
+            facts.append(AboutFact(value: String(item[match]).replacingOccurrences(of: " lessons", with: ""), label: "Lessons"))
+        }
+        if let match = item.range(of: #"At least (\d+)"#, options: .regularExpression) {
+            let digits = item[match].replacingOccurrences(of: "At least ", with: "")
+            facts.append(AboutFact(value: "\(digits)+", label: "Examples in every lesson"))
+        }
+        if let match = item.range(of: #"(\d+)-question practice"#, options: .regularExpression) {
+            let digits = item[match].replacingOccurrences(of: "-question practice", with: "")
+            facts.append(AboutFact(value: digits, label: "Practice questions in every lesson"))
+        }
+        if let match = item.range(of: #"(\d+)-question mixed quiz"#, options: .regularExpression) {
+            let digits = item[match].replacingOccurrences(of: "-question mixed quiz", with: "")
+            facts.append(AboutFact(value: digits, label: "Questions on the mixed quiz"))
+        }
+        if let match = item.range(of: #"(\d+)-question quiz for each unit"#, options: .regularExpression) {
+            let digits = item[match].replacingOccurrences(of: "-question quiz for each unit", with: "")
+            facts.append(AboutFact(value: digits, label: "Questions on each unit quiz"))
+        }
+        if let match = item.range(of: #"(\d+) questions every week"#, options: .regularExpression) {
+            let digits = item[match].replacingOccurrences(of: " questions every week", with: "")
+            facts.append(AboutFact(value: digits, label: "Questions on the weekly test"))
+        }
+    }
+    facts.append(AboutFact(value: "Parent", label: "Monitor overall and unit progress to guide the student"))
+    return facts
+}
+
+private func aboutTitle(_ heading: String) -> String {
+    heading.prefix(1).uppercased() + heading.dropFirst().lowercased()
+}
+
+private func aboutUnitId(_ name: String) -> String {
+    switch name {
+    case "Numbers": return "number-sense"
+    case "Fractions and decimals": return "fractions-decimals"
+    case "Integers": return "integers"
+    case "Ratios, units, and percent": return "ratios-percent"
+    case "Exponents and notation": return "exponents"
+    case "Algebra": return "algebra"
+    case "Geometry": return "geometry"
+    case "Data and probability": return "data-probability"
+    default: return ""
     }
 }
