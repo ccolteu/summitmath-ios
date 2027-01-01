@@ -255,15 +255,29 @@ struct StudentAvatar: View {
     var size: CGFloat = 52
     var selected: Bool = false
     var locked: Bool = false
+    var showLockBadge: Bool? = nil
     var body: some View {
         let option = studentAvatar(avatarId)
-        Image(systemName: option.symbol)
-            .font(.system(size: size * 0.42))
-            .foregroundColor(locked ? Palette.muted : option.tint)
-            .frame(width: size, height: size)
-            .background(locked ? Palette.softNavy : option.background)
-            .overlay(Circle().stroke(selected ? Palette.navy : Palette.line, lineWidth: selected ? 2 : 1))
-            .clipShape(Circle())
+        let badge = showLockBadge ?? locked
+        ZStack(alignment: .bottomTrailing) {
+            Image(systemName: option.symbol)
+                .font(.system(size: size * 0.42))
+                .foregroundColor(locked ? Palette.muted : option.tint)
+                .frame(width: size, height: size)
+                .background(locked ? Palette.softNavy : option.background)
+                .overlay(Circle().stroke(selected ? Palette.navy : Palette.line, lineWidth: selected ? 2 : 1))
+                .clipShape(Circle())
+            if badge {
+                Image(systemName: "lock")
+                    .font(.system(size: size * 0.22, weight: .semibold))
+                    .foregroundColor(Palette.navy)
+                    .frame(width: size * 0.50, height: size * 0.50)
+                    .background(Palette.card)
+                    .overlay(Circle().stroke(Palette.line, lineWidth: 1))
+                    .clipShape(Circle())
+            }
+        }
+        .frame(width: size, height: size)
     }
 }
 

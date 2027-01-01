@@ -114,14 +114,14 @@ struct LessonFigure: View {
     var figure: Figure
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 8) {
+        VStack(alignment: .leading, spacing: 4) {
             figureCanvas
             if let caption = figure.caption, !caption.isEmpty {
                 MathText(text: caption, textSize: 13, textColor: "#5C6778")
                     .padding(.horizontal, 4)
             }
         }
-        .padding(10)
+        .padding(6)
         .frame(maxWidth: .infinity)
         .background(Palette.card)
         .overlay(RoundedRectangle(cornerRadius: 14).stroke(Palette.line, lineWidth: 1))

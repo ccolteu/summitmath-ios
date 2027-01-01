@@ -208,7 +208,6 @@ struct ProfileScreen: View {
                     Text(firstRun ? "What should we call you?" : "Change your name or avatar")
                         .font(.system(size: 20, weight: .semibold))
                         .foregroundColor(Palette.ink)
-                    Text("This stays on this phone.").foregroundColor(Palette.muted)
                     TextField("First name", text: $name)
                         .onChange(of: name) { name = String($0.prefix(20)) }
                         .padding(12)
@@ -228,16 +227,10 @@ struct ProfileScreen: View {
                         }
                     }
                     ForEach(studentAvatars.filter { !avatarUnlocked($0.id, course: model.course, progress: model.progress) }) { option in
-                        let label: String = {
-                            switch option.id {
-                            case "trophy": return "Trophy"
-                            case "flame": return "Flame"
-                            case "spark": return "Spark"
-                            case "medal": return "Medal"
-                            default: return option.id.prefix(1).uppercased() + option.id.dropFirst()
-                            }
-                        }()
-                        Text("\(label) · \(avatarUnlockHint(option.id) ?? "")").foregroundColor(Palette.muted)
+                        HStack(spacing: 10) {
+                            StudentAvatar(avatarId: option.id, size: 52, locked: true, showLockBadge: false)
+                            Text(avatarUnlockHint(option.id) ?? "").foregroundColor(Palette.muted)
+                        }
                     }
                     SummitButton(text: "Save", enabled: !cleaned.isEmpty && selectedUnlocked) {
                         model.saveProfile(name: cleaned, avatarId: avatarId)
