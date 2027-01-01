@@ -25,7 +25,7 @@ struct GeometryCanvas: View {
             flushGeoLabels(&context, size: size, scene: scene)
         }
         .frame(maxWidth: .infinity)
-        .frame(height: tall ? 280 : 240)
+        .frame(height: tall ? 300 : 260)
     }
 }
 
@@ -125,33 +125,50 @@ private func flushGeoLabels(_ context: inout GraphicsContext, size: CGSize, scen
 }
 
 private func placeGeoLabel(_ label: PendingGeoLabel, strokes: [GeoStroke], placed: [FigureLabelBox], size: CGSize) -> CGPoint {
+    let originBox = measureFigureLabel(label.text, at: label.at, align: label.align, textSize: 16)
+    let reach = max(originBox.right - originBox.left, originBox.bottom - originBox.top) + 18
     var candidates = [label.at]
     let preferLen = hypot(label.prefer.x, label.prefer.y)
-    if preferLen > 0.1 && !label.stayOnPrefer {
+    if preferLen > 0.1 {
         let ux = label.prefer.x / preferLen
         let uy = label.prefer.y / preferLen
-        for dist: CGFloat in [10, 18, 26, 34, 44] {
+        var dist: CGFloat = 4
+        let maxPrefer = label.stayOnPrefer ? reach + 12 : reach + 28
+        while dist <= maxPrefer {
             candidates.append(CGPoint(x: label.at.x + ux * dist, y: label.at.y + uy * dist))
+            dist += 4
         }
     }
     if !label.stayOnPrefer {
-        for dist: CGFloat in [12, 20, 28, 36, 46] {
-            for step in 0..<8 {
-                let ang = Double(step) * (.pi / 4)
+        var dist: CGFloat = 5
+        while dist <= reach + 20 {
+            for step in 0..<16 {
+                let ang = Double(step) * (.pi / 8)
                 candidates.append(CGPoint(x: label.at.x + dist * CGFloat(cos(ang)), y: label.at.y + dist * CGFloat(sin(ang))))
             }
+            dist += 5
         }
     }
     let origin = clampFigureLabelAt(label.text, at: label.at, align: label.align, textSize: 16, canvasWidth: size.width, canvasHeight: size.height)
+    var best = origin
+    var bestHits = Int.max
+    var bestMove = CGFloat.greatestFiniteMagnitude
     for candidate in candidates {
         let clamped = clampFigureLabelAt(label.text, at: candidate, align: label.align, textSize: 16, canvasWidth: size.width, canvasHeight: size.height)
         let box = measureFigureLabel(label.text, at: clamped, align: label.align, textSize: 16)
-        let hitsStroke = strokes.contains { segmentHitsBox($0.a, $0.b, box, 5) }
-        let hitsLabel = placed.contains { box.overlaps($0, pad: 4) }
+        let strokeHits = strokes.filter { segmentHitsBox($0.a, $0.b, box, 5) }.count
+        let labelHits = placed.filter { box.overlaps($0, pad: 4) }.count
         let crossedStroke = strokes.contains { segmentCrossesSegment(origin, clamped, $0.a, $0.b) }
-        if !hitsStroke && !hitsLabel && !crossedStroke { return clamped }
+        if strokeHits == 0 && labelHits == 0 && !crossedStroke { return clamped }
+        let hits = strokeHits + labelHits + (crossedStroke ? 1 : 0)
+        let move = hypot(clamped.x - origin.x, clamped.y - origin.y)
+        if hits < bestHits || (hits == bestHits && move < bestMove) {
+            best = clamped
+            bestHits = hits
+            bestMove = move
+        }
     }
-    return origin
+    return best
 }
 
 private func segmentCrossesSegment(_ a: CGPoint, _ b: CGPoint, _ c: CGPoint, _ d: CGPoint) -> Bool {
@@ -213,7 +230,7 @@ private func geometryMap(_ shapes: [GeometryShape], size: CGSize) -> GeoMap {
     let padX = (xMax - xMin) * 0.16
     let padY = (yMax - yMin) * 0.18
     xMin -= padX; xMax += padX; yMin -= padY; yMax += padY
-    let padLeft: CGFloat = 28, padRight: CGFloat = 28, padTop: CGFloat = 24, padBottom: CGFloat = 24
+    let padLeft: CGFloat = 36, padRight: CGFloat = 36, padTop: CGFloat = 30, padBottom: CGFloat = 32
     let availW = size.width - padLeft - padRight
     let availH = size.height - padTop - padBottom
     let xSpan = max(xMax - xMin, 1)
@@ -309,9 +326,25 @@ private func drawAngleShape(_ context: inout GraphicsContext, scene: GeoScene, s
         drawGeoLabel(scene, measure, CGPoint(x: v.x + bis.x * 29, y: v.y + bis.y * 29 + 4), Palette.coral, .center, bis, stayOnPrefer: true)
     }
     if let label = shape.label {
-        let dist: CGFloat = shape.measure != nil ? 43 : 41
+        let minDist: CGFloat = shape.measure != nil ? 43 : 41
+        let dist = angleLabelDistance(v, p1, p2, label, minDist)
         drawGeoLabel(scene, label, CGPoint(x: v.x + bis.x * dist, y: v.y + bis.y * dist + 4), labelColor, .center, bis, stayOnPrefer: true)
     }
+}
+
+private func angleLabelDistance(_ v: CGPoint, _ p1: CGPoint, _ p2: CGPoint, _ text: String, _ minDist: CGFloat) -> CGFloat {
+    let bis = bisector(v, p1, p2)
+    let ray1 = extendPoint(v, p1, 240)
+    let ray2 = extendPoint(v, p2, 240)
+    var dist = minDist
+    for _ in 0..<18 {
+        let at = CGPoint(x: v.x + bis.x * dist, y: v.y + bis.y * dist + 4)
+        let box = measureFigureLabel(text, at: at, align: .center, textSize: 16)
+        let hitsSide = segmentHitsBox(v, ray1, box, 6) || segmentHitsBox(v, ray2, box, 6)
+        if !hitsSide { return dist + 4 }
+        dist += 7
+    }
+    return dist
 }
 
 private func drawPolygonShape(_ context: inout GraphicsContext, scene: GeoScene, shape: GeometryShape, map: GeoMap, color: Color) {
@@ -345,7 +378,9 @@ private func drawPolygonShape(_ context: inout GraphicsContext, scene: GeoScene,
         let b = pts[(index + 1) % pts.count]
         let mid = CGPoint(x: (a.x + b.x) / 2, y: (a.y + b.y) / 2)
         let n = outwardNormal(a, b, centroid)
-        drawGeoLabel(scene, label, CGPoint(x: mid.x + n.x * 13, y: mid.y + n.y * 13 + 3), Palette.teal, .center, n)
+        let box = measureFigureLabel(label, at: .zero, align: .center, textSize: 16)
+        let dist = max(box.right - box.left, box.bottom - box.top) * 0.55 + 9
+        drawGeoLabel(scene, label, CGPoint(x: mid.x + n.x * dist, y: mid.y + n.y * dist + 3), Palette.teal, .center, n)
     }
 }
 
@@ -465,9 +500,9 @@ private func drawCrossingLines(_ context: inout GraphicsContext, size: CGSize, s
 private func drawRightTrianglePreset(_ context: inout GraphicsContext, size: CGSize, scene: GeoScene, shape: GeometryShape) {
     let legA = CGFloat(shape.width ?? 3)
     let legB = CGFloat(shape.height ?? 4)
-    let scale = min((size.width - 80) / max(legA, 1), (size.height - 70) / max(legB, 1))
+    let scale = min((size.width - 60) / max(legA, 1), (size.height - 55) / max(legB, 1))
     let ox = (size.width - legA * scale) / 2
-    let oy = (size.height + legB * scale) / 2
+    let oy = (size.height + legB * scale) / 2 - 4
     let a = CGPoint(x: ox, y: oy)
     let b = CGPoint(x: ox + legA * scale, y: oy)
     let c = CGPoint(x: ox, y: oy - legB * scale)
@@ -478,9 +513,17 @@ private func drawRightTrianglePreset(_ context: inout GraphicsContext, size: CGS
     scene.addPolyline([a, b, c], closed: true)
     drawRightAngleMark(&context, scene: scene, v: a, p1: b, p2: c, color: Palette.coral)
     let labels = shape.sideLabels.isEmpty ? shape.labels : shape.sideLabels
-    if let first = labels.first { drawGeoLabel(scene, first, CGPoint(x: (a.x + b.x) / 2, y: a.y + 15), Palette.teal, .center, CGPoint(x: 0, y: 1)) }
-    if labels.count > 1 { drawGeoLabel(scene, labels[1], CGPoint(x: a.x - 15, y: (a.y + c.y) / 2), Palette.teal, .center, CGPoint(x: -1, y: 0)) }
-    if labels.count > 2 { drawGeoLabel(scene, labels[2], CGPoint(x: (b.x + c.x) / 2 + 13, y: (b.y + c.y) / 2 - 4), Palette.coral, .center, CGPoint(x: 1, y: -1)) }
+    let centroid = CGPoint(x: (a.x + b.x + c.x) / 3, y: (a.y + b.y + c.y) / 3)
+    func placeSide(_ label: String, _ p: CGPoint, _ q: CGPoint, _ color: Color) {
+        let mid = CGPoint(x: (p.x + q.x) / 2, y: (p.y + q.y) / 2)
+        let n = outwardNormal(p, q, centroid)
+        let box = measureFigureLabel(label, at: .zero, align: .center, textSize: 16)
+        let dist = max(box.right - box.left, box.bottom - box.top) * 0.55 + 9
+        drawGeoLabel(scene, label, CGPoint(x: mid.x + n.x * dist, y: mid.y + n.y * dist + 3), color, .center, n)
+    }
+    if let first = labels.first { placeSide(first, a, b, Palette.teal) }
+    if labels.count > 1 { placeSide(labels[1], a, c, Palette.teal) }
+    if labels.count > 2 { placeSide(labels[2], b, c, Palette.coral) }
     if let label = shape.label { drawGeoLabel(scene, label, CGPoint(x: size.width / 2, y: 16), Palette.ink, .center, .zero) }
 }
 
