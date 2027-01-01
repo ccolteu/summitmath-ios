@@ -40,6 +40,7 @@ private struct PendingGeoLabel {
     var color: Color
     var align: FigureAlign
     var prefer: CGPoint
+    var stayOnPrefer: Bool = false
 }
 
 private final class GeoScene {
@@ -126,17 +127,19 @@ private func flushGeoLabels(_ context: inout GraphicsContext, size: CGSize, scen
 private func placeGeoLabel(_ label: PendingGeoLabel, strokes: [GeoStroke], placed: [FigureLabelBox], size: CGSize) -> CGPoint {
     var candidates = [label.at]
     let preferLen = hypot(label.prefer.x, label.prefer.y)
-    if preferLen > 0.1 {
+    if preferLen > 0.1 && !label.stayOnPrefer {
         let ux = label.prefer.x / preferLen
         let uy = label.prefer.y / preferLen
         for dist: CGFloat in [10, 18, 26, 34, 44] {
             candidates.append(CGPoint(x: label.at.x + ux * dist, y: label.at.y + uy * dist))
         }
     }
-    for dist: CGFloat in [12, 20, 28, 36, 46] {
-        for step in 0..<8 {
-            let ang = Double(step) * (.pi / 4)
-            candidates.append(CGPoint(x: label.at.x + dist * CGFloat(cos(ang)), y: label.at.y + dist * CGFloat(sin(ang))))
+    if !label.stayOnPrefer {
+        for dist: CGFloat in [12, 20, 28, 36, 46] {
+            for step in 0..<8 {
+                let ang = Double(step) * (.pi / 4)
+                candidates.append(CGPoint(x: label.at.x + dist * CGFloat(cos(ang)), y: label.at.y + dist * CGFloat(sin(ang))))
+            }
         }
     }
     let origin = clampFigureLabelAt(label.text, at: label.at, align: label.align, textSize: 16, canvasWidth: size.width, canvasHeight: size.height)
@@ -264,8 +267,8 @@ private func drawPlaneShape(_ context: inout GraphicsContext, size: CGSize, scen
     }
 }
 
-private func drawGeoLabel(_ scene: GeoScene, _ text: String, _ at: CGPoint, _ color: Color, _ align: FigureAlign, _ prefer: CGPoint) {
-    scene.labels.append(PendingGeoLabel(text: text, at: at, color: color, align: align, prefer: prefer))
+private func drawGeoLabel(_ scene: GeoScene, _ text: String, _ at: CGPoint, _ color: Color, _ align: FigureAlign, _ prefer: CGPoint, stayOnPrefer: Bool = false) {
+    scene.labels.append(PendingGeoLabel(text: text, at: at, color: color, align: align, prefer: prefer, stayOnPrefer: stayOnPrefer))
 }
 
 private func drawSegmentShape(_ context: inout GraphicsContext, scene: GeoScene, shape: GeometryShape, map: GeoMap, color: Color, extendStart: Bool, extendEnd: Bool, arrowEnd: Bool) {
@@ -303,11 +306,11 @@ private func drawAngleShape(_ context: inout GraphicsContext, scene: GeoScene, s
     let bis = bisector(v, p1, p2)
     let labelColor = colorNamed(shape.color, fallback: Palette.coral)
     if let measure = shape.measure {
-        drawGeoLabel(scene, measure, CGPoint(x: v.x + bis.x * 29, y: v.y + bis.y * 29 + 4), Palette.coral, .center, bis)
+        drawGeoLabel(scene, measure, CGPoint(x: v.x + bis.x * 29, y: v.y + bis.y * 29 + 4), Palette.coral, .center, bis, stayOnPrefer: true)
     }
     if let label = shape.label {
         let dist: CGFloat = shape.measure != nil ? 43 : 41
-        drawGeoLabel(scene, label, CGPoint(x: v.x + bis.x * dist, y: v.y + bis.y * dist + 4), labelColor, .center, bis)
+        drawGeoLabel(scene, label, CGPoint(x: v.x + bis.x * dist, y: v.y + bis.y * dist + 4), labelColor, .center, bis, stayOnPrefer: true)
     }
 }
 
@@ -445,11 +448,13 @@ private func drawCrossingLines(_ context: inout GraphicsContext, size: CGSize, s
     inkLine(&context, scene: scene, color: Palette.navy, start: CGPoint(x: 28, y: size.height * 0.28), end: CGPoint(x: size.width - 28, y: size.height * 0.72), width: 2)
     inkLine(&context, scene: scene, color: Palette.teal, start: CGPoint(x: 28, y: size.height * 0.72), end: CGPoint(x: size.width - 28, y: size.height * 0.28), width: 2)
     let labels = shape.labels.count >= 4 ? shape.labels : ["1", "2", "1", "2"]
+    // Two slanted lines make top, right, bottom, and left angles. Place each
+    // label on the bisector of that opening so it sits inside the angle.
     let spots = [
-        CGPoint(x: c.x + 39, y: c.y - 21),
-        CGPoint(x: c.x - 39, y: c.y - 21),
-        CGPoint(x: c.x - 39, y: c.y + 27),
-        CGPoint(x: c.x + 39, y: c.y + 27),
+        CGPoint(x: c.x, y: c.y - 36),
+        CGPoint(x: c.x + 44, y: c.y + 5),
+        CGPoint(x: c.x, y: c.y + 42),
+        CGPoint(x: c.x - 44, y: c.y + 5),
     ]
     for (index, label) in labels.prefix(4).enumerated() {
         let text = (shape.givenIndex == index + 1 && !(shape.given ?? "").isEmpty) ? shape.given! : label
