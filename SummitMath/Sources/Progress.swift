@@ -1,6 +1,7 @@
 import Foundation
 
 let dailyGoal = 8
+let unitAnswerWindow = 20
 
 struct LessonProgress: Codable {
     var theoryRead: Bool = false
@@ -31,6 +32,11 @@ struct SetScore: Codable {
     var total: Int
 }
 
+struct DayScore: Codable {
+    var answered: Int = 0
+    var correct: Int = 0
+}
+
 struct CourseProgress: Codable {
     var lessons: [String: LessonProgress] = [:]
     var tests: [TestAttempt] = []
@@ -51,6 +57,8 @@ struct CourseProgress: Codable {
     var avatarId: String = "star"
     var profileComplete: Bool = false
     var lastSets: [String: SetScore] = [:]
+    var dailyHistory: [String: DayScore]? = nil
+    var unitAnswers: [String: [Bool]]? = nil
 }
 
 final class ProgressStore {
@@ -84,7 +92,7 @@ final class ProgressStore {
         }
     }
 
-    func recordAnswer(courseId: String, lessonId: String, exerciseId: String, correct: Bool) {
+    func recordAnswer(courseId: String, lessonId: String, exerciseId: String, correct: Bool, unitId: String? = nil) {
         let today = todayStamp()
         let yesterday = yesterdayStamp()
         let twoDaysAgo = dayStamp(-2)
@@ -119,12 +127,34 @@ final class ProgressStore {
             var days = current.practiceDays
             if !days.contains(today) { days.append(today) }
             if days.count > 60 { days = Array(days.suffix(60)) }
+            var history = current.dailyHistory ?? [:]
+            if let previous = current.dailyDate, previous != today, history[previous] == nil, current.dailyCount > 0 {
+                history[previous] = DayScore(answered: current.dailyCount, correct: current.dailyCorrect)
+            }
+            let todayScore = history[today] ?? (sameDay ? DayScore(answered: current.dailyCount, correct: current.dailyCorrect) : DayScore())
+            history[today] = DayScore(
+                answered: todayScore.answered + 1,
+                correct: todayScore.correct + (correct ? 1 : 0)
+            )
+            if history.count > 60 {
+                let keep = history.keys.sorted().suffix(60)
+                history = history.filter { keep.contains($0.key) }
+            }
             next.dailyDate = today
             next.lastActiveDate = today
             next.missed = missed
             next.practiceDays = days
             next.totalAnswered = priorAnswered + 1
             next.totalCorrect = current.totalCorrect + (correct ? 1 : 0)
+            next.dailyHistory = history
+            if let unitId, !unitId.isEmpty {
+                var answers = current.unitAnswers ?? [:]
+                var unit = answers[unitId] ?? []
+                unit.append(correct)
+                if unit.count > unitAnswerWindow { unit = Array(unit.suffix(unitAnswerWindow)) }
+                answers[unitId] = unit
+                next.unitAnswers = answers
+            }
             if usedFreeze { next.freezeWeek = week }
             return next
         }
@@ -184,6 +214,17 @@ final class ProgressStore {
         updateCourse(courseId) { current in
             var next = current
             next.profileComplete = true
+            return next
+        }
+    }
+
+    func seedUnitAnswers(courseId: String, lessonUnits: [String: String]) {
+        updateCourse(courseId) { current in
+            if (current.unitAnswers ?? [:]).values.contains(where: { !$0.isEmpty }) {
+                return current
+            }
+            var next = current
+            next.unitAnswers = reconstructedUnitAnswers(current, lessonUnits)
             return next
         }
     }
@@ -292,6 +333,75 @@ func dailyCountToday(_ progress: CourseProgress) -> Int {
 
 func dailyCorrectToday(_ progress: CourseProgress) -> Int {
     progress.dailyDate == todayStamp() ? progress.dailyCorrect : 0
+}
+
+func unitProficiency(_ progress: CourseProgress, _ unitId: String, lessonUnits: [String: String] = [:]) -> Double {
+    let stored = progress.unitAnswers?[unitId] ?? []
+    let answers = stored.isEmpty ? (reconstructedUnitAnswers(progress, lessonUnits)[unitId] ?? []) : stored
+    guard !answers.isEmpty else { return 0 }
+    return Double(answers.filter { $0 }.count) / Double(answers.count)
+}
+
+func reconstructedUnitAnswers(_ progress: CourseProgress, _ lessonUnits: [String: String]) -> [String: [Bool]] {
+    guard !lessonUnits.isEmpty else { return [:] }
+    var byUnit: [String: [Bool]] = [:]
+    let lessonsByRecent = lessonUnits.keys.sorted {
+        (progress.lessons[$0]?.lastVisited ?? 0) > (progress.lessons[$1]?.lastVisited ?? 0)
+    }
+    for lessonId in lessonsByRecent {
+        guard let unitId = lessonUnits[lessonId] else { continue }
+        var answers = byUnit[unitId] ?? []
+        if answers.count >= unitAnswerWindow { continue }
+        let lessonProgress = progress.lessons[lessonId] ?? LessonProgress()
+        let mastered = Set(lessonProgress.masteredIds.map { normalizeExerciseId(lessonId, $0) })
+        let missed = progress.missed
+            .filter { $0.lessonId == lessonId }
+            .map { normalizeExerciseId(lessonId, $0.exerciseId) }
+            .filter { !mastered.contains($0) }
+        var seenMissed = Set<String>()
+        for exerciseId in missed where seenMissed.insert(exerciseId).inserted {
+            answers.append(false)
+        }
+        for _ in mastered {
+            answers.append(true)
+        }
+        byUnit[unitId] = answers
+    }
+    return byUnit.mapValues { Array($0.prefix(unitAnswerWindow)) }.filter { !$0.value.isEmpty }
+}
+
+private func normalizeExerciseId(_ lessonId: String, _ exerciseId: String) -> String {
+    let prefix = "\(lessonId)-"
+    return exerciseId.hasPrefix(prefix) ? String(exerciseId.dropFirst(prefix.count)) : exerciseId
+}
+
+func dailyScoreOn(_ progress: CourseProgress, _ date: String) -> DayScore? {
+    if let score = progress.dailyHistory?[date] { return score }
+    if progress.dailyDate == date && progress.dailyCount > 0 {
+        return DayScore(answered: progress.dailyCount, correct: progress.dailyCorrect)
+    }
+    return nil
+}
+
+func recentCorrectPercents(_ progress: CourseProgress, days: Int = 14) -> [(String, Double?)] {
+    let stamp = DateFormatter()
+    stamp.locale = Locale(identifier: "en_US_POSIX")
+    stamp.dateFormat = "yyyy-MM-dd"
+    let label = DateFormatter()
+    label.locale = Locale(identifier: "en_US_POSIX")
+    label.dateFormat = "M/d"
+    let points = (0..<days).reversed().map { offset in
+        let date = dayStamp(-offset)
+        let score = dailyScoreOn(progress, date)
+        let percent: Double? = {
+            guard let score, score.answered > 0 else { return nil }
+            return Double(score.correct) / Double(score.answered)
+        }()
+        let shown = stamp.date(from: date).map { label.string(from: $0) } ?? date
+        return (shown, percent)
+    }
+    guard let first = points.firstIndex(where: { $0.1 != nil }) else { return points }
+    return Array(points[first...])
 }
 
 func practicedOn(_ progress: CourseProgress, _ date: String) -> Bool {

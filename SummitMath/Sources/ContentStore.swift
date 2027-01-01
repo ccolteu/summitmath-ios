@@ -152,6 +152,9 @@ final class WeeklyTestStore {
             guard question.choices.contains(where: { $0.id == question.answerId }) else {
                 throw ContentError.message("Question \(question.id) has an answer that is not one of the choices.")
             }
+            guard !question.unitId.isEmpty else {
+                throw ContentError.message("Question \(question.id) is missing a unit.")
+            }
         }
     }
 

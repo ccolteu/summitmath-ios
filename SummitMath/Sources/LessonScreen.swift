@@ -320,14 +320,15 @@ private struct PracticeTab: View {
             checked = true
             score += 1
             missedIds.remove(current.id)
-            model.recordAnswer(lessonId: lesson.id, exerciseId: current.id, correct: true)
+            model.recordAnswer(lessonId: lesson.id, exerciseId: current.id, correct: true, unitId: lesson.unitId)
         } else if attempts == 1 {
             firstWrongId = selected
             selected = nil
+            model.recordAnswer(lessonId: lesson.id, exerciseId: current.id, correct: false, unitId: lesson.unitId)
         } else {
             checked = true
             missedIds.insert(current.id)
-            model.recordAnswer(lessonId: lesson.id, exerciseId: current.id, correct: false)
+            model.recordAnswer(lessonId: lesson.id, exerciseId: current.id, correct: false, unitId: lesson.unitId)
         }
     }
 

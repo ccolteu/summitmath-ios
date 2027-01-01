@@ -39,6 +39,7 @@ struct RootView: View {
                             onOpenTest: { tab = 3 },
                             onOpenProgress: { homePath.append(.progress) },
                             onOpenParent: { homePath.append(.parent) },
+                            onOpenAbout: { homePath.append(.about) },
                             onOpenProfile: { homePath.append(.profile) }
                         )
                         .navigationDestination(for: Route.self) { route in
@@ -121,6 +122,9 @@ struct RootView: View {
             .navigationBarHidden(true)
         case .parent:
             ParentScreen(model: model, onBack: { path.wrappedValue.removeLast() })
+                .navigationBarHidden(true)
+        case .about:
+            AboutScreen(onBack: { path.wrappedValue.removeLast() })
                 .navigationBarHidden(true)
         case .profile:
             ProfileScreen(

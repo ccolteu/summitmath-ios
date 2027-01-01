@@ -209,6 +209,7 @@ struct QuestionSession: View {
     @State private var remaining = 0
     @State private var startedAt = Date()
     @State private var resultsSaved = false
+    @State private var recorded: Set<Int> = []
 
     var body: some View {
         Group {
@@ -228,7 +229,40 @@ struct QuestionSession: View {
                 try? await Task.sleep(nanoseconds: 1_000_000_000)
                 if !finished { remaining -= 1 }
             }
-            if !finished { finished = true }
+            if !finished {
+                recordRemainingTimedAnswers()
+                finished = true
+            }
+        }
+    }
+
+    private func recordQuestion(_ questionIndex: Int, choice: String?) {
+        guard !recorded.contains(questionIndex), items.indices.contains(questionIndex) else { return }
+        let item = items[questionIndex]
+        recorded.insert(questionIndex)
+        if let choice {
+            answers[questionIndex] = choice
+            model.recordAnswer(
+                lessonId: item.lessonId,
+                exerciseId: item.exercise.id,
+                correct: choice == item.exercise.answerId,
+                unitId: item.unitId
+            )
+        } else if timedSeconds != nil {
+            model.recordAnswer(
+                lessonId: item.lessonId,
+                exerciseId: item.exercise.id,
+                correct: false,
+                unitId: item.unitId
+            )
+        }
+    }
+
+    private func recordRemainingTimedAnswers() {
+        guard timedSeconds != nil else { return }
+        for questionIndex in items.indices {
+            let choice = answers[questionIndex] ?? (questionIndex == index ? selected : nil)
+            recordQuestion(questionIndex, choice: choice)
         }
     }
 
@@ -325,11 +359,9 @@ struct QuestionSession: View {
                     ) { selected = choice.id }
                 }
                 SummitButton(text: index == items.count - 1 ? "Finish" : "Next", enabled: selected != nil || timedSeconds != nil) {
-                    if let selected {
-                        answers[index] = selected
-                        model.recordAnswer(lessonId: item.lessonId, exerciseId: item.exercise.id, correct: selected == item.exercise.answerId)
-                    }
+                    recordQuestion(index, choice: selected)
                     if index == items.count - 1 {
+                        recordRemainingTimedAnswers()
                         finished = true
                     } else {
                         index += 1

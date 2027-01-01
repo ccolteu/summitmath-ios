@@ -25,6 +25,7 @@
 		6F12D42E93894F4F96DCC6C5 /* content in Resources */ = {isa = PBXBuildFile; fileRef = 8CFDBF0C83DA45679F6073A1 /* content */; };
 		D5F97F3CBC1E4C148591F5F8 /* katex in Resources */ = {isa = PBXBuildFile; fileRef = 2E1CB1447C284EC5AF9A6050 /* katex */; };
 		56866C33BBC3425DA4EBB6DE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CB40F6CD8330441DB76CD4B0 /* Assets.xcassets */; };
+		C8E1A4B70F2D4C91A6B5D3E2 /* full_description.txt in Resources */ = {isa = PBXBuildFile; fileRef = D9F2B5C81A3E4D02B7C6E4F3 /* full_description.txt */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -47,6 +48,7 @@
 		2E1CB1447C284EC5AF9A6050 /* katex */ = {isa = PBXFileReference; lastKnownFileType = folder; path = katex; sourceTree = "<group>"; };
 		CB40F6CD8330441DB76CD4B0 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		D2C9DA7B28DA49E387B08938 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		D9F2B5C81A3E4D02B7C6E4F3 /* full_description.txt */ = {isa = PBXFileReference; lastKnownFileType = text; name = full_description.txt; path = store/full_description.txt; sourceTree = SOURCE_ROOT; };
 		24F09F2B562241D6B67AA6B0 /* SummitMath.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SummitMath.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -88,6 +90,7 @@
 			children = (
 				8CFDBF0C83DA45679F6073A1 /* content */,
 				2E1CB1447C284EC5AF9A6050 /* katex */,
+				D9F2B5C81A3E4D02B7C6E4F3 /* full_description.txt */,
 			);
 			path = Resources;
 			sourceTree = "<group>";
@@ -175,6 +178,7 @@
 				6F12D42E93894F4F96DCC6C5 /* content in Resources */,
 				D5F97F3CBC1E4C148591F5F8 /* katex in Resources */,
 				56866C33BBC3425DA4EBB6DE /* Assets.xcassets in Resources */,
+				C8E1A4B70F2D4C91A6B5D3E2 /* full_description.txt in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

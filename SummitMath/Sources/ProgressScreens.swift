@@ -82,7 +82,7 @@ struct ParentScreen: View {
                 Text(needsSetup ? "Set a 4-digit parent PIN" : "Enter the parent PIN")
                     .font(.system(size: 20, weight: .semibold))
                     .foregroundColor(Palette.ink)
-                Text(needsSetup ? "This keeps the parent view separate from the student screens." : "This view shows practice, scores, and topics that keep coming back.")
+                Text(needsSetup ? "This keeps the parent view separate from the student screens." : "This view shows practice and scores.")
                     .foregroundColor(Palette.muted)
                     .padding(.top, 8)
                 pinField($pin, "PIN").padding(.top, 12)
@@ -129,12 +129,8 @@ struct ParentScreen: View {
 
     private func parentBody(_ loaded: Course) -> some View {
         let lessonsDone = loaded.lessons.filter { lessonCompletion(model.progress.lessons[$0.id]) >= 1 }.count
-        let missTopics = Dictionary(grouping: model.progress.missed, by: \.lessonId)
-            .map { lessonId, misses -> (String, Int, Int) in
-                let title = loaded.lessons.first { $0.id == lessonId }?.title ?? lessonId
-                return (title, misses.count, model.progress.recoveredByLesson[lessonId] ?? 0)
-            }
-            .sorted { $0.1 > $1.1 }
+        let lessonCompletionPercent = loaded.lessons.isEmpty ? 0.0 : loaded.lessons.map { lessonCompletion(model.progress.lessons[$0.id]) }.reduce(0, +) / Double(loaded.lessons.count)
+        let correctPercent = model.progress.totalAnswered <= 0 ? 0.0 : Double(model.progress.totalCorrect) / Double(model.progress.totalAnswered)
         let lastTest = model.progress.tests.first
         return ScrollView {
             VStack(alignment: .leading, spacing: 12) {
@@ -150,12 +146,45 @@ struct ParentScreen: View {
                     } else {
                         TwoStats(leftLabel: "Answered", leftValue: "\(model.progress.totalAnswered)", rightLabel: "Correct", rightValue: "\(model.progress.totalCorrect)")
                             .padding(.top, 10)
+                        Text("\(Int((correctPercent * 100).rounded()))% correct").padding(.top, 12)
+                        ProgressBar(value: correctPercent).padding(.top, 8)
                     }
+                }
+                SummitCard {
+                    Text("Trend").font(.system(size: 20, weight: .semibold)).foregroundColor(Palette.ink)
+                    CorrectByDayChart(points: recentCorrectPercents(model.progress))
+                        .padding(.top, 10)
                 }
                 SummitCard {
                     Text("Lessons").font(.system(size: 20, weight: .semibold)).foregroundColor(Palette.ink)
                     TwoStats(leftLabel: "Lessons done", leftValue: "\(lessonsDone) / \(loaded.lessons.count)", rightLabel: "Lessons left", rightValue: "\(loaded.lessons.count - lessonsDone)")
                         .padding(.top, 10)
+                    Text("\(Int((lessonCompletionPercent * 100).rounded()))% complete").padding(.top, 12)
+                    ProgressBar(value: lessonCompletionPercent).padding(.top, 8)
+                }
+                SummitCard {
+                    Text("Proficiency").font(.system(size: 20, weight: .semibold)).foregroundColor(Palette.ink)
+                    ForEach(loaded.units) { unit in
+                        let look = unitLook(unit.id)
+                        let value = unitProficiency(
+                            model.progress,
+                            unit.id,
+                            lessonUnits: Dictionary(uniqueKeysWithValues: loaded.lessons.map { ($0.id, $0.unitId) })
+                        )
+                        HStack {
+                            Text(badgeLabel(unit.id, unit.title))
+                                .font(.system(size: 16, weight: .semibold))
+                                .foregroundColor(look.color)
+                            Spacer()
+                            Text("\(Int((value * 100).rounded()))%")
+                                .foregroundColor(Palette.muted)
+                        }
+                        .padding(.top, 12)
+                        ProgressBar(value: value, color: look.color).padding(.top, 6)
+                    }
+                    Text("Each bar is a grade for that unit: the percent correct on the last 20 questions from that unit. A right answer raises the grade, and a wrong answer lowers it.")
+                        .foregroundColor(Palette.muted)
+                        .padding(.top, 12)
                 }
                 SummitCard {
                     Text("Last timed test").font(.system(size: 20, weight: .semibold)).foregroundColor(Palette.ink)
@@ -167,15 +196,15 @@ struct ParentScreen: View {
                     }
                 }
                 SummitCard {
-                    Text("Topics that keep coming back").font(.system(size: 20, weight: .semibold)).foregroundColor(Palette.ink)
-                    if missTopics.isEmpty {
-                        Text("No saved misses right now.").foregroundColor(Palette.muted).padding(.top, 8)
+                    Text("Timed test scores").font(.system(size: 20, weight: .semibold)).foregroundColor(Palette.ink)
+                    if model.progress.tests.isEmpty {
+                        Text("No timed test yet.").foregroundColor(Palette.muted).padding(.top, 8)
                     } else {
-                        ForEach(Array(missTopics.enumerated()), id: \.offset) { _, topic in
-                            Text(topic.0).font(.system(size: 16, weight: .semibold)).padding(.top, 8)
-                            Text(topic.2 > 0 ? "\(topic.1) still open · came back to \(topic.2) earlier miss\(topic.2 == 1 ? "" : "es")" : "\(topic.1) still open · not retried yet")
-                                .foregroundColor(Palette.muted)
-                        }
+                        CorrectByDayChart(points: model.progress.tests.reversed().enumerated().map { index, test in
+                            let percent = test.total > 0 ? Double(test.score) / Double(test.total) : 0
+                            return ("\(index + 1)", percent)
+                        })
+                        .padding(.top, 10)
                     }
                 }
                 let weakest = weakestLessons(lessons, model.progress)
@@ -303,6 +332,95 @@ struct ProfileScreen: View {
             .padding(.top, 8)
         }
         .buttonStyle(.plain)
+    }
+}
+
+private struct CorrectByDayChart: View {
+    var points: [(String, Double?)]
+
+    var body: some View {
+        if points.allSatisfy({ $0.1 == nil }) {
+            Text("No answers yet.").foregroundColor(Palette.muted)
+        } else {
+            VStack(spacing: 6) {
+                HStack(alignment: .center, spacing: 6) {
+                    VStack {
+                        Text("100%")
+                        Spacer()
+                        Text("50%")
+                        Spacer()
+                        Text("0%")
+                    }
+                    .font(.system(size: 11))
+                    .foregroundColor(Palette.muted)
+                    .frame(width: 36, height: 148)
+                    Canvas { context, size in
+                        let top: CGFloat = 8
+                        let bottom = size.height - 8
+                        func py(_ value: Double) -> CGFloat {
+                            bottom - CGFloat(min(max(value, 0), 1)) * (bottom - top)
+                        }
+                        func px(_ index: Int) -> CGFloat {
+                            let inset: CGFloat = 20
+                            if points.count <= 1 { return inset }
+                            return inset + CGFloat(index) / CGFloat(points.count - 1) * (size.width - 2 * inset)
+                        }
+                        for tick in [0.0, 0.5, 1.0] {
+                            var grid = Path()
+                            grid.move(to: CGPoint(x: 0, y: py(tick)))
+                            grid.addLine(to: CGPoint(x: size.width, y: py(tick)))
+                            context.stroke(grid, with: .color(Palette.line), lineWidth: 1)
+                        }
+                        var path = Path()
+                        var started = false
+                        for (index, point) in points.enumerated() {
+                            guard let percent = point.1 else {
+                                started = false
+                                continue
+                            }
+                            let position = CGPoint(x: px(index), y: py(percent))
+                            if started {
+                                path.addLine(to: position)
+                            } else {
+                                path.move(to: position)
+                                started = true
+                            }
+                        }
+                        context.stroke(path, with: .color(Palette.teal), style: StrokeStyle(lineWidth: 2.5, lineCap: .round))
+                        for (index, point) in points.enumerated() {
+                            guard let percent = point.1 else { continue }
+                            let position = CGPoint(x: px(index), y: py(percent))
+                            let dot = Path(ellipseIn: CGRect(x: position.x - 4, y: position.y - 4, width: 8, height: 8))
+                            context.fill(dot, with: .color(Palette.teal))
+                        }
+                    }
+                    .frame(height: 148)
+                }
+                HStack(spacing: 0) {
+                    Color.clear.frame(width: 42)
+                    GeometryReader { geo in
+                        ForEach(Array(points.enumerated()), id: \.offset) { index, point in
+                            let showLabel = points.count <= 8 || index == 0 || index == points.count - 1 || (index % 4 == 0 && index < points.count - 2)
+                            if showLabel {
+                                Text(point.0)
+                                    .font(.system(size: 11))
+                                    .foregroundColor(Palette.muted)
+                                    .lineLimit(1)
+                                    .position(
+                                        x: {
+                                            let inset: CGFloat = 20
+                                            if points.count <= 1 { return inset }
+                                            return inset + CGFloat(index) / CGFloat(points.count - 1) * (geo.size.width - 2 * inset)
+                                        }(),
+                                        y: 8
+                                    )
+                            }
+                        }
+                    }
+                    .frame(height: 16)
+                }
+            }
+        }
     }
 }
 

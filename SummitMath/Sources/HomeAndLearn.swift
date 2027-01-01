@@ -7,6 +7,7 @@ enum Route: Hashable {
     case testRun
     case progress
     case parent
+    case about
     case profile
 }
 
@@ -19,6 +20,7 @@ struct HomeScreen: View {
     var onOpenTest: () -> Void
     var onOpenProgress: () -> Void
     var onOpenParent: () -> Void
+    var onOpenAbout: () -> Void
     var onOpenProfile: () -> Void
 
     var body: some View {
@@ -86,6 +88,7 @@ struct HomeScreen: View {
                         .padding(.top, 10)
                 }
                 SummitButton(text: "Parent check-in", action: onOpenParent)
+                SummitButton(text: "About", action: onOpenAbout)
             }
             .padding(.horizontal, 20)
             .padding(.top, 20)
@@ -306,6 +309,32 @@ struct UnitScreen: View {
                     }
                     .padding(20)
                 }
+            }
+        }
+        .background(Palette.cream)
+    }
+}
+
+struct AboutScreen: View {
+    var onBack: () -> Void
+
+    var body: some View {
+        let description = (Bundle.main.url(forResource: "full_description", withExtension: "txt")
+            .flatMap { try? String(contentsOf: $0, encoding: .utf8) } ?? "")
+            .trimmingCharacters(in: .whitespacesAndNewlines)
+        let blocks = description.components(separatedBy: "\n\n").map { $0.trimmingCharacters(in: .whitespacesAndNewlines) }.filter { !$0.isEmpty }
+        VStack(spacing: 0) {
+            ScreenBar(title: "About", onBack: onBack)
+            ScrollView {
+                VStack(alignment: .leading, spacing: 12) {
+                    ForEach(Array(blocks.enumerated()), id: \.offset) { _, block in
+                        let heading = !block.contains("\n") && block == block.uppercased() && block.contains(where: \.isLetter)
+                        Text(block)
+                            .font(.system(size: heading ? 18 : 16, weight: heading ? .semibold : .regular))
+                            .foregroundColor(heading ? Palette.navy : Palette.ink)
+                    }
+                }
+                .padding(20)
             }
         }
         .background(Palette.cream)

@@ -30,7 +30,12 @@ final class AppModel: ObservableObject {
             repository.clearCache()
             let loadedCatalog = try repository.loadCatalog()
             catalog = loadedCatalog
-            course = try repository.loadCourse(loadedCatalog.defaultCourseId)
+            let loadedCourse = try repository.loadCourse(loadedCatalog.defaultCourseId)
+            course = loadedCourse
+            progressStore.seedUnitAnswers(
+                courseId: loadedCourse.id,
+                lessonUnits: Dictionary(uniqueKeysWithValues: loadedCourse.lessons.map { ($0.id, $0.unitId) })
+            )
         } catch {
             self.error = error.localizedDescription
         }
@@ -61,18 +66,19 @@ final class AppModel: ObservableObject {
         if let weekly = await refreshWeeklyTest() {
             let lessons = Dictionary(uniqueKeysWithValues: ((try? allLessons()) ?? []).map { ($0.id, $0) })
             return weekly.practiceItems(courseId: courseId()).map { item in
-                if !item.exercise.grades.isEmpty { return item }
                 let lesson = lessons[item.lessonId]
                 let match = lesson?.exercises.first {
                     item.exercise.id == $0.id || item.exercise.id == "\(item.lessonId)-\($0.id)"
                 }
                 var exercise = item.exercise
-                exercise.grades = !(match?.grades.isEmpty ?? true) ? (match?.grades ?? []) : (lesson?.grades ?? [])
+                if exercise.grades.isEmpty {
+                    exercise.grades = !(match?.grades.isEmpty ?? true) ? (match?.grades ?? []) : (lesson?.grades ?? [])
+                }
                 return PracticeItem(
                     courseId: item.courseId,
                     lessonId: item.lessonId,
                     lessonTitle: item.lessonTitle,
-                    unitId: item.unitId,
+                    unitId: item.unitId.isEmpty ? (lesson?.unitId ?? "") : item.unitId,
                     exercise: exercise
                 )
             }
@@ -96,8 +102,11 @@ final class AppModel: ObservableObject {
         reloadProgress()
     }
 
-    func recordAnswer(lessonId: String, exerciseId: String, correct: Bool) {
-        progressStore.recordAnswer(courseId: courseId(), lessonId: lessonId, exerciseId: exerciseId, correct: correct)
+    func recordAnswer(lessonId: String, exerciseId: String, correct: Bool, unitId: String? = nil) {
+        let resolvedUnitId = [unitId, course?.lessons.first { $0.id == lessonId }?.unitId]
+            .compactMap { $0 }
+            .first { !$0.isEmpty }
+        progressStore.recordAnswer(courseId: courseId(), lessonId: lessonId, exerciseId: exerciseId, correct: correct, unitId: resolvedUnitId)
         reloadProgress()
     }
 
