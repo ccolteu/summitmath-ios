@@ -161,7 +161,7 @@ private func equalPlot(_ figure: Figure, size: CGSize) -> PlotMap {
     let padLeft: CGFloat = 36
     let padRight: CGFloat = 18
     let padTop: CGFloat = 16
-    let padBottom: CGFloat = 28
+    let padBottom: CGFloat = 40
     let availW = size.width - padLeft - padRight
     let availH = size.height - padTop - padBottom
     let xSpan = max(figure.xMax - figure.xMin, 1)
@@ -233,7 +233,10 @@ private struct CoordinateCanvas: View {
                 drawLabel(&context, size: size, text: "rise", at: CGPoint(x: corner.x + 14, y: (corner.y + end.y) / 2), color: Palette.teal, clamp: true)
             }
             let strokes = coordinateLabelStrokes(figure, plot: plot)
-            var occupied: [FigureLabelBox] = []
+            var occupied: [FigureLabelBox] = figure.points.map { point in
+                let pos = plot.toScreen(point.x, point.y)
+                return FigureLabelBox(left: pos.x - 6, top: pos.y - 6, right: pos.x + 6, bottom: pos.y + 6)
+            }
             figure.points.forEach { point in
                 if let label = point.label, !label.isEmpty {
                     let pos = plot.toScreen(point.x, point.y)
@@ -250,7 +253,7 @@ private struct CoordinateCanvas: View {
             }
         }
         .frame(maxWidth: .infinity)
-        .frame(height: 280)
+        .frame(height: 300)
     }
 }
 
@@ -516,8 +519,25 @@ private func drawCoordinateRightAngle(_ context: inout GraphicsContext, vertex: 
 
 private func coordinateLabelStrokes(_ figure: Figure, plot: PlotMap) -> [(CGPoint, CGPoint)] {
     var strokes: [(CGPoint, CGPoint)] = []
+    figure.lines.forEach { line in
+        if let x = line.x {
+            strokes.append((plot.toScreen(x, figure.yMin), plot.toScreen(x, figure.yMax)))
+        } else if let m = line.m, let clipped = clipLine(m, line.b ?? 0, figure.xMin, figure.xMax, figure.yMin, figure.yMax) {
+            strokes.append((
+                plot.toScreen(clipped.0.0, clipped.0.1),
+                plot.toScreen(clipped.1.0, clipped.1.1)
+            ))
+        }
+    }
+    figure.verticalGuides.forEach { x in
+        strokes.append((plot.toScreen(x, figure.yMax), plot.toScreen(x, figure.yMin)))
+    }
     figure.segments.forEach { segment in
         strokes.append((plot.toScreen(segment.x1, segment.y1), plot.toScreen(segment.x2, segment.y2)))
+    }
+    if let rise = figure.riseRun {
+        strokes.append((plot.toScreen(rise.x1, rise.y1), plot.toScreen(rise.x2, rise.y1)))
+        strokes.append((plot.toScreen(rise.x2, rise.y1), plot.toScreen(rise.x2, rise.y2)))
     }
     figure.rightAngles.forEach { mark in
         let v = plot.toScreen(mark.x, mark.y)
@@ -568,6 +588,12 @@ private func placeCoordinatePointLabel(
         (CGPoint(x: pos.x - 14, y: pos.y - 14), .right),
         (CGPoint(x: pos.x + 14, y: pos.y + 16), .left),
         (CGPoint(x: pos.x - 14, y: pos.y + 16), .right),
+        (CGPoint(x: pos.x + 20, y: pos.y - 18), .left),
+        (CGPoint(x: pos.x - 20, y: pos.y - 18), .right),
+        (CGPoint(x: pos.x + 20, y: pos.y + 20), .left),
+        (CGPoint(x: pos.x - 20, y: pos.y + 20), .right),
+        (CGPoint(x: pos.x, y: pos.y - 21), .center),
+        (CGPoint(x: pos.x, y: pos.y + 23), .center),
     ]
     var best = candidates[0]
     var bestScore = CGFloat.greatestFiniteMagnitude
@@ -624,7 +650,7 @@ private func drawAxesLabels(_ context: inout GraphicsContext, size: CGSize, figu
     if originY, xStart <= xEnd {
         for x in stride(from: xStart, through: xEnd, by: step) where x != 0 {
             let pos = plot.toScreen(Double(x), 0)
-            drawLabel(&context, size: size, text: "\(x)", at: CGPoint(x: pos.x, y: pos.y + 13), color: Palette.muted, clamp: true)
+            drawLabel(&context, size: size, text: "\(x)", at: CGPoint(x: pos.x, y: pos.y + 18), color: Palette.muted, clamp: true)
         }
     }
     if originX, yStart <= yEnd {
@@ -635,7 +661,7 @@ private func drawAxesLabels(_ context: inout GraphicsContext, size: CGSize, figu
     }
     if originX && originY {
         let origin = plot.toScreen(0, 0)
-        drawLabel(&context, size: size, text: "0", at: CGPoint(x: origin.x - 7, y: origin.y + 12), color: Palette.muted, align: .right, clamp: true)
+        drawLabel(&context, size: size, text: "0", at: CGPoint(x: origin.x - 7, y: origin.y + 18), color: Palette.muted, align: .right, clamp: true)
     }
     let xEndPos = plot.toScreen(figure.xMax, 0)
     drawLabel(&context, size: size, text: figure.xLabel ?? "x", at: CGPoint(x: xEndPos.x - 2, y: xEndPos.y - 8), color: Palette.ink, clamp: true)
