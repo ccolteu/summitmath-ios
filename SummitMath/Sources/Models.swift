@@ -195,6 +195,7 @@ struct Figure: Codable {
     var points: [FigurePoint]
     var lines: [FigureLine]
     var segments: [FigureSegment]
+    var rightAngles: [FigureRightAngle]
     var riseRun: FigureRiseRun?
     var verticalGuides: [Double]
     var numberLine: FigureNumberLine?
@@ -206,7 +207,7 @@ struct Figure: Codable {
 
     enum CodingKeys: String, CodingKey {
         case type, caption, xMin, xMax, yMin, yMax, xLabel, yLabel
-        case points, lines, segments, riseRun, verticalGuides, numberLine
+        case points, lines, segments, rightAngles, riseRun, verticalGuides, numberLine
         case bars, series, slices, fitLine, shapes
     }
 
@@ -223,6 +224,7 @@ struct Figure: Codable {
         points = try c.decodeIfPresent([FigurePoint].self, forKey: .points) ?? []
         lines = try c.decodeIfPresent([FigureLine].self, forKey: .lines) ?? []
         segments = try c.decodeIfPresent([FigureSegment].self, forKey: .segments) ?? []
+        rightAngles = try c.decodeIfPresent([FigureRightAngle].self, forKey: .rightAngles) ?? []
         riseRun = try c.decodeIfPresent(FigureRiseRun.self, forKey: .riseRun)
         verticalGuides = try c.decodeIfPresent([Double].self, forKey: .verticalGuides) ?? []
         numberLine = try c.decodeIfPresent(FigureNumberLine.self, forKey: .numberLine)
@@ -268,6 +270,15 @@ struct FigureSegment: Codable {
         dashed = try c.decodeIfPresent(Bool.self, forKey: .dashed) ?? false
         color = try c.decodeIfPresent(String.self, forKey: .color)
     }
+}
+
+struct FigureRightAngle: Codable {
+    var x: Double
+    var y: Double
+    var x1: Double
+    var y1: Double
+    var x2: Double
+    var y2: Double
 }
 
 struct FigureRiseRun: Codable {

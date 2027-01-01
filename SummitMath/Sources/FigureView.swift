@@ -203,6 +203,14 @@ private struct CoordinateCanvas: View {
                     dash: segment.dashed ? [5, 4] : nil
                 )
             }
+            figure.rightAngles.forEach { mark in
+                drawCoordinateRightAngle(
+                    &context,
+                    vertex: plot.toScreen(mark.x, mark.y),
+                    p1: plot.toScreen(mark.x1, mark.y1),
+                    p2: plot.toScreen(mark.x2, mark.y2)
+                )
+            }
             if let rise = figure.riseRun {
                 let start = plot.toScreen(rise.x1, rise.y1)
                 let corner = plot.toScreen(rise.x2, rise.y1)
@@ -224,10 +232,20 @@ private struct CoordinateCanvas: View {
                 drawLabel(&context, size: size, text: "run", at: CGPoint(x: (start.x + corner.x) / 2, y: start.y + 14), color: Palette.coral, clamp: true)
                 drawLabel(&context, size: size, text: "rise", at: CGPoint(x: corner.x + 14, y: (corner.y + end.y) / 2), color: Palette.teal, clamp: true)
             }
+            let strokes = coordinateLabelStrokes(figure, plot: plot)
+            var occupied: [FigureLabelBox] = []
             figure.points.forEach { point in
                 if let label = point.label, !label.isEmpty {
                     let pos = plot.toScreen(point.x, point.y)
-                    drawLabel(&context, size: size, text: label, at: CGPoint(x: pos.x + 8, y: pos.y - 9), color: Palette.ink, align: .left, clamp: true)
+                    let placed = placeCoordinatePointLabel(
+                        label,
+                        pos: pos,
+                        strokes: strokes,
+                        occupied: occupied,
+                        canvasSize: size
+                    )
+                    drawLabel(&context, size: size, text: label, at: placed.at, color: Palette.ink, align: placed.align, clamp: true)
+                    occupied.append(measureFigureLabel(label, at: placed.at, align: placed.align, textSize: 13))
                 }
             }
         }
@@ -483,6 +501,116 @@ private func drawAxes(_ context: inout GraphicsContext, figure: Figure, plot: Pl
             strokeLine(&context, Palette.ink, CGPoint(x: pos.x - 3, y: pos.y), CGPoint(x: pos.x + 3, y: pos.y), 1.2)
         }
     }
+}
+
+private func drawCoordinateRightAngle(_ context: inout GraphicsContext, vertex: CGPoint, p1: CGPoint, p2: CGPoint) {
+    let u1 = coordinateUnit(vertex, p1)
+    let u2 = coordinateUnit(vertex, p2)
+    let s: CGFloat = 8
+    let a = CGPoint(x: vertex.x + u1.x * s, y: vertex.y + u1.y * s)
+    let b = CGPoint(x: vertex.x + (u1.x + u2.x) * s, y: vertex.y + (u1.y + u2.y) * s)
+    let c = CGPoint(x: vertex.x + u2.x * s, y: vertex.y + u2.y * s)
+    strokeLine(&context, Palette.coral, a, b, 1.5)
+    strokeLine(&context, Palette.coral, b, c, 1.5)
+}
+
+private func coordinateLabelStrokes(_ figure: Figure, plot: PlotMap) -> [(CGPoint, CGPoint)] {
+    var strokes: [(CGPoint, CGPoint)] = []
+    figure.segments.forEach { segment in
+        strokes.append((plot.toScreen(segment.x1, segment.y1), plot.toScreen(segment.x2, segment.y2)))
+    }
+    figure.rightAngles.forEach { mark in
+        let v = plot.toScreen(mark.x, mark.y)
+        let p1 = plot.toScreen(mark.x1, mark.y1)
+        let p2 = plot.toScreen(mark.x2, mark.y2)
+        let u1 = coordinateUnit(v, p1)
+        let u2 = coordinateUnit(v, p2)
+        let s: CGFloat = 8
+        let a = CGPoint(x: v.x + u1.x * s, y: v.y + u1.y * s)
+        let b = CGPoint(x: v.x + (u1.x + u2.x) * s, y: v.y + (u1.y + u2.y) * s)
+        let c = CGPoint(x: v.x + u2.x * s, y: v.y + u2.y * s)
+        strokes.append((a, b))
+        strokes.append((b, c))
+    }
+    if figure.yMin <= 0 && figure.yMax >= 0 {
+        strokes.append((plot.toScreen(figure.xMin, 0), plot.toScreen(figure.xMax, 0)))
+    }
+    if figure.xMin <= 0 && figure.xMax >= 0 {
+        strokes.append((plot.toScreen(0, figure.yMin), plot.toScreen(0, figure.yMax)))
+    }
+    return strokes
+}
+
+private func coordinateUnit(_ from: CGPoint, _ to: CGPoint) -> CGPoint {
+    let dx = to.x - from.x
+    let dy = to.y - from.y
+    let len = max(hypot(dx, dy), 1)
+    return CGPoint(x: dx / len, y: dy / len)
+}
+
+private func placeCoordinatePointLabel(
+    _ text: String,
+    pos: CGPoint,
+    strokes: [(CGPoint, CGPoint)],
+    occupied: [FigureLabelBox],
+    canvasSize: CGSize
+) -> (at: CGPoint, align: FigureAlign) {
+    let candidates: [(CGPoint, FigureAlign)] = [
+        (CGPoint(x: pos.x + 8, y: pos.y - 9), .left),
+        (CGPoint(x: pos.x + 8, y: pos.y + 12), .left),
+        (CGPoint(x: pos.x - 8, y: pos.y - 9), .right),
+        (CGPoint(x: pos.x - 8, y: pos.y + 12), .right),
+        (CGPoint(x: pos.x + 11, y: pos.y + 3), .left),
+        (CGPoint(x: pos.x - 11, y: pos.y + 3), .right),
+        (CGPoint(x: pos.x, y: pos.y - 14), .center),
+        (CGPoint(x: pos.x, y: pos.y + 17), .center),
+        (CGPoint(x: pos.x + 14, y: pos.y - 14), .left),
+        (CGPoint(x: pos.x - 14, y: pos.y - 14), .right),
+        (CGPoint(x: pos.x + 14, y: pos.y + 16), .left),
+        (CGPoint(x: pos.x - 14, y: pos.y + 16), .right),
+    ]
+    var best = candidates[0]
+    var bestScore = CGFloat.greatestFiniteMagnitude
+    for candidate in candidates {
+        let at = clampFigureLabelAt(text, at: candidate.0, align: candidate.1, textSize: 13, canvasWidth: canvasSize.width, canvasHeight: canvasSize.height)
+        let box = measureFigureLabel(text, at: at, align: candidate.1, textSize: 13)
+        let hitsStroke = strokes.contains { coordinateSegmentHitsBox($0.0, $0.1, box, pad: 4) }
+        let hitsLabel = occupied.contains { $0.overlaps(box, pad: 3) }
+        let dist = hypot(at.x - candidate.0.x, at.y - candidate.0.y)
+        let score = (hitsStroke ? 1000 : 0) + (hitsLabel ? 400 : 0) + dist
+        if score < bestScore {
+            bestScore = score
+            best = (at, candidate.1)
+        }
+        if !hitsStroke && !hitsLabel && dist < 1 {
+            return (at, candidate.1)
+        }
+    }
+    return (best.0, best.1)
+}
+
+private func coordinateSegmentHitsBox(_ a: CGPoint, _ b: CGPoint, _ box: FigureLabelBox, pad: CGFloat) -> Bool {
+    let left = box.left - pad
+    let top = box.top - pad
+    let right = box.right + pad
+    let bottom = box.bottom + pad
+    if max(a.x, b.x) < left || min(a.x, b.x) > right || max(a.y, b.y) < top || min(a.y, b.y) > bottom {
+        return false
+    }
+    func inside(_ p: CGPoint) -> Bool { p.x >= left && p.x <= right && p.y >= top && p.y <= bottom }
+    if inside(a) || inside(b) { return true }
+    func crosses(_ p1: CGPoint, _ p2: CGPoint, _ p3: CGPoint, _ p4: CGPoint) -> Bool {
+        let d = (p2.x - p1.x) * (p4.y - p3.y) - (p2.y - p1.y) * (p4.x - p3.x)
+        if abs(d) < 1e-5 { return false }
+        let t = ((p3.x - p1.x) * (p4.y - p3.y) - (p3.y - p1.y) * (p4.x - p3.x)) / d
+        let u = ((p3.x - p1.x) * (p2.y - p1.y) - (p3.y - p1.y) * (p2.x - p1.x)) / d
+        return t >= 0 && t <= 1 && u >= 0 && u <= 1
+    }
+    let tl = CGPoint(x: left, y: top)
+    let tr = CGPoint(x: right, y: top)
+    let br = CGPoint(x: right, y: bottom)
+    let bl = CGPoint(x: left, y: bottom)
+    return crosses(a, b, tl, tr) || crosses(a, b, tr, br) || crosses(a, b, br, bl) || crosses(a, b, bl, tl)
 }
 
 private func drawAxesLabels(_ context: inout GraphicsContext, size: CGSize, figure: Figure, plot: PlotMap) {

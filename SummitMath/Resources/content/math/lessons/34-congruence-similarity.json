@@ -213,7 +213,7 @@
       "body": "A 90° counterclockwise turn about the origin sends the point $(x, y)$ to $(-y, x)$. A turn about the origin does not change the distance from the origin. You can check a rotation by comparing $x^2 + y^2$ before and after the turn.",
       "figure": {
         "type": "coordinate",
-        "caption": "A $90^\\circ$ counterclockwise turn about the origin sends $(x, y)$ to $(-y, x)$.",
+        "caption": "A $90^\\circ$ counterclockwise turn sends $(2, 1)$ to $(-1, 2)$. Both points stay the same distance from the origin.",
         "xMin": -3,
         "xMax": 3,
         "yMin": -3,
@@ -224,6 +224,38 @@
             "y": 1,
             "label": "(2, 1)",
             "color": "navy"
+          },
+          {
+            "x": -1,
+            "y": 2,
+            "label": "(-1, 2)",
+            "color": "teal"
+          }
+        ],
+        "segments": [
+          {
+            "x1": 0,
+            "y1": 0,
+            "x2": 2,
+            "y2": 1,
+            "color": "navy"
+          },
+          {
+            "x1": 0,
+            "y1": 0,
+            "x2": -1,
+            "y2": 2,
+            "color": "teal"
+          }
+        ],
+        "rightAngles": [
+          {
+            "x": 0,
+            "y": 0,
+            "x1": 2,
+            "y1": 1,
+            "x2": -1,
+            "y2": 2
           }
         ]
       }
@@ -308,7 +340,7 @@
       "answer": "$(-1, 2)$",
       "figure": {
         "type": "coordinate",
-        "caption": "The point $(2, 1)$ before the turn. The image is found from the rotation rule.",
+        "caption": "A $90^\\circ$ counterclockwise turn sends $(2, 1)$ to $(-1, 2)$. The segments from the origin are equal and meet at a right angle.",
         "xMin": -3,
         "xMax": 3,
         "yMin": -3,
@@ -319,6 +351,38 @@
             "y": 1,
             "label": "(2, 1)",
             "color": "navy"
+          },
+          {
+            "x": -1,
+            "y": 2,
+            "label": "(-1, 2)",
+            "color": "teal"
+          }
+        ],
+        "segments": [
+          {
+            "x1": 0,
+            "y1": 0,
+            "x2": 2,
+            "y2": 1,
+            "color": "navy"
+          },
+          {
+            "x1": 0,
+            "y1": 0,
+            "x2": -1,
+            "y2": 2,
+            "color": "teal"
+          }
+        ],
+        "rightAngles": [
+          {
+            "x": 0,
+            "y": 0,
+            "x1": 2,
+            "y1": 1,
+            "x2": -1,
+            "y2": 2
           }
         ]
       }
