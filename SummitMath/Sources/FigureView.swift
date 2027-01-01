@@ -82,21 +82,10 @@ func drawLabel(
     color: Color,
     align: FigureAlign = .center,
     textSize: CGFloat = 13,
-    halo: Bool = false,
     clamp: Bool = false
 ) {
     let shown = plainFigureLabel(text)
     let placed = clamp ? clampFigureLabelAt(shown, at: at, align: align, textSize: textSize, canvasWidth: size.width, canvasHeight: size.height) : at
-    if halo {
-        let box = measureFigureLabel(shown, at: placed, align: align, textSize: textSize)
-        let rect = CGRect(
-            x: box.left - 3,
-            y: box.top - 2,
-            width: max(8, box.right - box.left + 6),
-            height: max(8, box.bottom - box.top + 4)
-        )
-        context.fill(Path(roundedRect: rect, cornerRadius: 3), with: .color(Palette.card))
-    }
     let anchor: UnitPoint
     switch align {
     case .left: anchor = .leading
@@ -232,13 +221,13 @@ private struct CoordinateCanvas: View {
                 let start = plot.toScreen(rise.x1, rise.y1)
                 let corner = plot.toScreen(rise.x2, rise.y1)
                 let end = plot.toScreen(rise.x2, rise.y2)
-                drawLabel(&context, size: size, text: "run", at: CGPoint(x: (start.x + corner.x) / 2, y: start.y + 14), color: Palette.coral, halo: true, clamp: true)
-                drawLabel(&context, size: size, text: "rise", at: CGPoint(x: corner.x + 14, y: (corner.y + end.y) / 2), color: Palette.teal, halo: true, clamp: true)
+                drawLabel(&context, size: size, text: "run", at: CGPoint(x: (start.x + corner.x) / 2, y: start.y + 14), color: Palette.coral, clamp: true)
+                drawLabel(&context, size: size, text: "rise", at: CGPoint(x: corner.x + 14, y: (corner.y + end.y) / 2), color: Palette.teal, clamp: true)
             }
             figure.points.forEach { point in
                 if let label = point.label, !label.isEmpty {
                     let pos = plot.toScreen(point.x, point.y)
-                    drawLabel(&context, size: size, text: label, at: CGPoint(x: pos.x + 8, y: pos.y - 9), color: Palette.ink, align: .left, halo: true, clamp: true)
+                    drawLabel(&context, size: size, text: label, at: CGPoint(x: pos.x + 8, y: pos.y - 9), color: Palette.ink, align: .left, clamp: true)
                 }
             }
         }
@@ -507,23 +496,23 @@ private func drawAxesLabels(_ context: inout GraphicsContext, size: CGSize, figu
     if originY, xStart <= xEnd {
         for x in stride(from: xStart, through: xEnd, by: step) where x != 0 {
             let pos = plot.toScreen(Double(x), 0)
-            drawLabel(&context, size: size, text: "\(x)", at: CGPoint(x: pos.x, y: pos.y + 13), color: Palette.muted, halo: true, clamp: true)
+            drawLabel(&context, size: size, text: "\(x)", at: CGPoint(x: pos.x, y: pos.y + 13), color: Palette.muted, clamp: true)
         }
     }
     if originX, yStart <= yEnd {
         for y in stride(from: yStart, through: yEnd, by: step) where y != 0 {
             let pos = plot.toScreen(0, Double(y))
-            drawLabel(&context, size: size, text: "\(y)", at: CGPoint(x: pos.x - 7, y: pos.y + 3), color: Palette.muted, align: .right, halo: true, clamp: true)
+            drawLabel(&context, size: size, text: "\(y)", at: CGPoint(x: pos.x - 7, y: pos.y + 3), color: Palette.muted, align: .right, clamp: true)
         }
     }
     if originX && originY {
         let origin = plot.toScreen(0, 0)
-        drawLabel(&context, size: size, text: "0", at: CGPoint(x: origin.x - 7, y: origin.y + 12), color: Palette.muted, align: .right, halo: true, clamp: true)
+        drawLabel(&context, size: size, text: "0", at: CGPoint(x: origin.x - 7, y: origin.y + 12), color: Palette.muted, align: .right, clamp: true)
     }
     let xEndPos = plot.toScreen(figure.xMax, 0)
-    drawLabel(&context, size: size, text: figure.xLabel ?? "x", at: CGPoint(x: xEndPos.x - 2, y: xEndPos.y - 8), color: Palette.ink, halo: true, clamp: true)
+    drawLabel(&context, size: size, text: figure.xLabel ?? "x", at: CGPoint(x: xEndPos.x - 2, y: xEndPos.y - 8), color: Palette.ink, clamp: true)
     let yEndPos = plot.toScreen(0, figure.yMax)
-    drawLabel(&context, size: size, text: figure.yLabel ?? "y", at: CGPoint(x: yEndPos.x + 8, y: yEndPos.y + 7), color: Palette.ink, halo: true, clamp: true)
+    drawLabel(&context, size: size, text: figure.yLabel ?? "y", at: CGPoint(x: yEndPos.x + 8, y: yEndPos.y + 7), color: Palette.ink, clamp: true)
 }
 
 private func drawLineSpec(_ context: inout GraphicsContext, line: FigureLine, figure: Figure, plot: PlotMap) {
@@ -543,7 +532,7 @@ private func drawLineSpecLabels(_ context: inout GraphicsContext, size: CGSize, 
     if let x = line.x {
         if let label = line.label {
             let pos = plot.toScreen(x, figure.yMax)
-            drawLabel(&context, size: size, text: label, at: CGPoint(x: pos.x + 6, y: pos.y + 10), color: color, align: .left, halo: true, clamp: true)
+            drawLabel(&context, size: size, text: label, at: CGPoint(x: pos.x + 6, y: pos.y + 10), color: color, align: .left, clamp: true)
         }
         return
     }
@@ -553,7 +542,7 @@ private func drawLineSpecLabels(_ context: inout GraphicsContext, size: CGSize, 
     let midX = (clipped.0.0 + clipped.1.0) / 2
     let midY = (clipped.0.1 + clipped.1.1) / 2
     let pos = plot.toScreen(midX, midY)
-    drawLabel(&context, size: size, text: label, at: CGPoint(x: pos.x + 7, y: pos.y - 8), color: color, align: .left, halo: true, clamp: true)
+    drawLabel(&context, size: size, text: label, at: CGPoint(x: pos.x + 7, y: pos.y - 8), color: color, align: .left, clamp: true)
 }
 
 private func clipLine(_ m: Double, _ b: Double, _ xMin: Double, _ xMax: Double, _ yMin: Double, _ yMax: Double) -> ((Double, Double), (Double, Double))? {

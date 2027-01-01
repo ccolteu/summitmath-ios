@@ -149,7 +149,7 @@ private func flushGeoLabels(_ context: inout GraphicsContext, size: CGSize, scen
     var placed: [FigureLabelBox] = []
     for label in scene.labels {
         let chosen = placeGeoLabel(label, strokes: scene.strokes, placed: placed, size: size)
-        drawLabel(&context, size: size, text: label.text, at: chosen, color: label.color, align: label.align, textSize: geoLabelSize, halo: false, clamp: true)
+        drawLabel(&context, size: size, text: label.text, at: chosen, color: label.color, align: label.align, textSize: geoLabelSize, clamp: true)
         placed.append(measureFigureLabel(label.text, at: chosen, align: label.align, textSize: geoLabelSize))
     }
 }
