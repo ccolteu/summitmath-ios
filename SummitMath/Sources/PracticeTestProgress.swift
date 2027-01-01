@@ -161,10 +161,10 @@ struct TestRunScreen: View {
         }()
         VStack(spacing: 0) {
             if items == nil {
-                ScreenBar(title: "Timed test - \(weekLabel)")
+                ScreenBar(title: weekLabel)
                 CenterMessage { ProgressView() }
             } else if items?.isEmpty == true {
-                ScreenBar(title: "Timed test - \(weekLabel)")
+                ScreenBar(title: weekLabel)
                 CenterMessage { Text("Add lesson practice questions before taking a test.") }
             } else if let items {
                 QuestionSession(
@@ -172,7 +172,7 @@ struct TestRunScreen: View {
                     items: items,
                     timedSeconds: minutes * 60,
                     setLabel: nil,
-                    headerTitle: "Timed test - \(weekLabel)",
+                    headerTitle: weekLabel,
                     resultTitle: model.weeklyTest?.resolvedWeekYearLabel() ?? "Timed test",
                     lastScore: previousTest?.score,
                     lastTotal: previousTest?.total,
