@@ -189,34 +189,113 @@ struct SkillPath: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 14) {
-            Text("Skill path").font(.system(size: 20, weight: .semibold)).foregroundColor(Palette.ink)
             ForEach(worlds) { world in
                 let look = unitLook(world.unitId)
                 VStack(alignment: .leading, spacing: 8) {
                     Text(world.title).font(.system(size: 16, weight: .semibold)).foregroundColor(look.color)
-                    LazyVGrid(columns: [GridItem(.adaptive(minimum: 34, maximum: 34), spacing: 8)], alignment: .leading, spacing: 8) {
-                        ForEach(world.lessons) { lesson in
-                            Button {
-                                onOpenLesson(lesson.id)
-                            } label: {
-                                Text("\(lesson.number)")
-                                    .font(.system(size: 14, weight: .semibold))
-                                    .foregroundColor(lesson.done ? .white : look.color)
-                                    .frame(width: 34, height: 34)
-                                    .background(lesson.done ? look.color : look.soft)
-                                    .clipShape(Circle())
-                            }
-                            .buttonStyle(.plain)
-                        }
-                    }
+                    SkillWorldTrail(lessons: world.lessons, look: look, onOpenLesson: onOpenLesson)
                 }
             }
         }
-        .padding(16)
         .frame(maxWidth: .infinity, alignment: .leading)
-        .background(Palette.card)
-        .overlay(RoundedRectangle(cornerRadius: 20).stroke(Palette.line, lineWidth: 1))
-        .clipShape(RoundedRectangle(cornerRadius: 20, style: .continuous))
+    }
+}
+
+private struct SkillWorldTrail: View {
+    var lessons: [SkillLesson]
+    var look: UnitLook
+    var onOpenLesson: (String) -> Void
+
+    private let node: CGFloat = 36
+    private let gapX: CGFloat = 18
+    private let gapY: CGFloat = 20
+    private let pad: CGFloat = 7
+    @State private var width: CGFloat = 320
+
+    var body: some View {
+        let readyId = lessons.first(where: { !$0.done })?.id
+        let cols = max(1, Int((width - pad * 2 + gapX) / (node + gapX)))
+        let rows = lessons.isEmpty ? 0 : (lessons.count + cols - 1) / cols
+        ZStack(alignment: .topLeading) {
+            Canvas { context, _ in
+                func center(_ index: Int) -> CGPoint {
+                    let col = index % cols
+                    let row = index / cols
+                    return CGPoint(
+                        x: pad + CGFloat(col) * (node + gapX) + node / 2,
+                        y: pad + CGFloat(row) * (node + gapY) + node / 2
+                    )
+                }
+                if lessons.count > 1 {
+                    for index in 0..<(lessons.count - 1) {
+                        let from = center(index)
+                        let to = center(index + 1)
+                        let lit = lessons[index].done
+                        var path = Path()
+                        path.move(to: from)
+                        if index / cols == (index + 1) / cols {
+                            path.addLine(to: to)
+                        } else {
+                            let midY = (from.y + to.y) / 2
+                            path.addLine(to: CGPoint(x: from.x, y: midY))
+                            path.addLine(to: CGPoint(x: to.x, y: midY))
+                            path.addLine(to: to)
+                        }
+                        context.stroke(
+                            path,
+                            with: .color(lit ? look.color : look.color.opacity(0.28)),
+                            style: StrokeStyle(lineWidth: 4, lineCap: .round, lineJoin: .round)
+                        )
+                    }
+                }
+                for (index, lesson) in lessons.enumerated() where lesson.id == readyId {
+                    let c = center(index)
+                    context.fill(
+                        Path(ellipseIn: CGRect(x: c.x - node / 2 - 6, y: c.y - node / 2 - 6, width: node + 12, height: node + 12)),
+                        with: .color(look.color.opacity(0.20))
+                    )
+                    context.stroke(
+                        Path(ellipseIn: CGRect(x: c.x - node / 2 - 3, y: c.y - node / 2 - 3, width: node + 6, height: node + 6)),
+                        with: .color(look.color.opacity(0.55)),
+                        lineWidth: 2
+                    )
+                }
+            }
+            ForEach(Array(lessons.enumerated()), id: \.element.id) { index, lesson in
+                let col = index % cols
+                let row = index / cols
+                let ready = lesson.id == readyId
+                Button {
+                    onOpenLesson(lesson.id)
+                } label: {
+                    Text("\(lesson.number)")
+                        .font(.system(size: 14, weight: .semibold))
+                        .foregroundColor(lesson.done ? .white : look.color)
+                        .frame(width: node, height: node)
+                        .background(lesson.done ? look.color : look.soft)
+                        .clipShape(Circle())
+                        .overlay(Circle().stroke(ready ? look.color : Color.clear, lineWidth: 2))
+                }
+                .buttonStyle(.plain)
+                .offset(
+                    x: pad + CGFloat(col) * (node + gapX),
+                    y: pad + CGFloat(row) * (node + gapY)
+                )
+            }
+        }
+        .frame(maxWidth: .infinity, alignment: .topLeading)
+        .frame(height: trailHeight(rows: rows), alignment: .topLeading)
+        .background(
+            GeometryReader { geo in
+                Color.clear
+                    .onAppear { width = geo.size.width }
+                    .onChange(of: geo.size.width) { width = $0 }
+            }
+        )
+    }
+
+    private func trailHeight(rows: Int) -> CGFloat {
+        rows == 0 ? 0 : pad * 2 + node * CGFloat(rows) + gapY * CGFloat(max(0, rows - 1))
     }
 }
 

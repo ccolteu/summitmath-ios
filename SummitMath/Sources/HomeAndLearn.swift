@@ -56,7 +56,7 @@ struct HomeScreen: View {
                     HStack(spacing: 12) {
                         StudentAvatar(avatarId: progress.avatarId)
                         VStack(alignment: .leading, spacing: 2) {
-                            Text("Summit - Math").font(.system(size: 30, weight: .bold)).foregroundColor(Palette.ink)
+                            Text("Summit Math").font(.system(size: 30, weight: .bold)).foregroundColor(Palette.ink)
                             Text(progress.studentName.isEmpty ? "Add your name" : "Hi, \(progress.studentName)")
                                 .foregroundColor(Palette.muted)
                         }

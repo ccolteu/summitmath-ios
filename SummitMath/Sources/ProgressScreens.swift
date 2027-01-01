@@ -200,42 +200,67 @@ struct ProfileScreen: View {
     var onOpenLesson: ((String) -> Void)? = nil
     @State private var name = ""
     @State private var avatarId = "star"
+    @State private var tab = 0
 
     var body: some View {
         let cleaned = name.trimmingCharacters(in: .whitespacesAndNewlines)
         let selectedUnlocked = avatarUnlocked(avatarId, course: model.course, progress: model.progress)
+        let showTabs = !firstRun && onOpenLesson != nil
         VStack(spacing: 0) {
-            ScreenBar(title: firstRun ? "Welcome" : "Your name", onBack: firstRun ? nil : onDone)
+            ScreenBar(title: firstRun ? "Welcome" : "Profile", onBack: firstRun ? nil : onDone)
+            if showTabs {
+                HStack(spacing: 0) {
+                    profileTabButton("Name", 0)
+                    profileTabButton("Skill tree", 1)
+                }
+                .background(Palette.cream)
+            }
             ScrollView {
                 VStack(alignment: .leading, spacing: 12) {
-                    Text(firstRun ? "What should we call you?" : "Change your name or avatar")
-                        .font(.system(size: 20, weight: .semibold))
-                        .foregroundColor(Palette.ink)
-                    TextField("First name", text: $name)
-                        .onChange(of: name) { name = String($0.prefix(20)) }
-                        .padding(12)
-                        .background(Palette.card)
-                        .overlay(RoundedRectangle(cornerRadius: 10).stroke(Palette.line, lineWidth: 1))
-                    Text("Pick an avatar").font(.system(size: 16, weight: .semibold)).padding(.top, 4)
-                    LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 12), count: 4), spacing: 12) {
-                        ForEach(studentAvatars) { option in
-                            let unlocked = avatarUnlocked(option.id, course: model.course, progress: model.progress)
-                            Button {
-                                if unlocked { avatarId = option.id }
-                            } label: {
-                                StudentAvatar(avatarId: option.id, size: 64, selected: avatarId == option.id, locked: !unlocked)
+                    if !showTabs || tab == 0 {
+                        Text(firstRun ? "What should we call you?" : "Change your name")
+                            .font(.system(size: 16, weight: .semibold))
+                            .foregroundColor(Palette.ink)
+                        TextField("", text: $name)
+                            .onChange(of: name) { name = String($0.prefix(20)) }
+                            .padding(12)
+                            .background(Palette.card)
+                            .overlay(RoundedRectangle(cornerRadius: 10).stroke(Palette.line, lineWidth: 1))
+                        Text("Pick an avatar")
+                            .font(.system(size: 16, weight: .semibold))
+                            .foregroundColor(Palette.ink)
+                        LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 12), count: 4), spacing: 12) {
+                            ForEach(studentAvatars) { option in
+                                let unlocked = avatarUnlocked(option.id, course: model.course, progress: model.progress)
+                                Button {
+                                    if unlocked { avatarId = option.id }
+                                } label: {
+                                    StudentAvatar(avatarId: option.id, size: 64, selected: avatarId == option.id, locked: !unlocked)
+                                }
+                                .buttonStyle(.plain)
+                                .disabled(!unlocked)
                             }
-                            .buttonStyle(.plain)
-                            .disabled(!unlocked)
                         }
-                    }
-                    ForEach(studentAvatars.filter { !avatarUnlocked($0.id, course: model.course, progress: model.progress) }) { option in
-                        HStack(spacing: 10) {
-                            StudentAvatar(avatarId: option.id, size: 52, locked: true, showLockBadge: false)
-                            Text(avatarUnlockHint(option.id) ?? "").foregroundColor(Palette.muted)
+                        ForEach(studentAvatars.filter { !avatarUnlocked($0.id, course: model.course, progress: model.progress) }) { option in
+                            HStack(spacing: 10) {
+                                StudentAvatar(avatarId: option.id, size: 52, locked: true, showLockBadge: false)
+                                Text(avatarUnlockHint(option.id) ?? "").foregroundColor(Palette.muted)
+                            }
                         }
-                    }
-                    if !firstRun, let loaded = model.course, let onOpenLesson {
+                        SummitButton(text: "Save", enabled: !cleaned.isEmpty && selectedUnlocked) {
+                            model.saveProfile(name: cleaned, avatarId: avatarId)
+                            onDone()
+                        }
+                        .padding(.top, 8)
+                        if firstRun {
+                            Button("Skip") {
+                                model.skipProfile()
+                                onDone()
+                            }
+                            .frame(maxWidth: .infinity)
+                            .foregroundColor(Palette.navy)
+                        }
+                    } else if let loaded = model.course, let onOpenLesson {
                         SkillPath(
                             worlds: loaded.units.map { unit in
                                 SkillWorld(
@@ -252,20 +277,6 @@ struct ProfileScreen: View {
                             },
                             onOpenLesson: onOpenLesson
                         )
-                        .padding(.top, 8)
-                    }
-                    SummitButton(text: "Save", enabled: !cleaned.isEmpty && selectedUnlocked) {
-                        model.saveProfile(name: cleaned, avatarId: avatarId)
-                        onDone()
-                    }
-                    .padding(.top, 8)
-                    if firstRun {
-                        Button("Skip") {
-                            model.skipProfile()
-                            onDone()
-                        }
-                        .frame(maxWidth: .infinity)
-                        .foregroundColor(Palette.navy)
                     }
                 }
                 .padding(20)
@@ -276,6 +287,22 @@ struct ProfileScreen: View {
             name = model.progress.studentName
             avatarId = model.progress.avatarId.isEmpty ? "star" : model.progress.avatarId
         }
+    }
+
+    private func profileTabButton(_ title: String, _ index: Int) -> some View {
+        Button {
+            tab = index
+        } label: {
+            VStack(spacing: 6) {
+                Text(title)
+                    .font(.system(size: 14, weight: .semibold))
+                    .foregroundColor(tab == index ? Palette.navy : Palette.muted)
+                Rectangle().fill(tab == index ? Palette.navy : Color.clear).frame(height: 2)
+            }
+            .frame(maxWidth: .infinity)
+            .padding(.top, 8)
+        }
+        .buttonStyle(.plain)
     }
 }
 
