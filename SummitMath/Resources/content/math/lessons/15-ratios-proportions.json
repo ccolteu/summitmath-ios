@@ -1,0 +1,329 @@
+{
+  "id": "ratios-proportions",
+  "number": 15,
+  "title": "Ratios, rates, and proportions",
+  "unitId": "ratios-percent",
+  "summary": "A ratio compares two amounts by division, and a rate compares amounts in different units. A proportion is an equation of two ratios, and the cross-product theorem tells when two ratios are equal.",
+  "estimatedMinutes": 30,
+  "objectives": [
+    "Write a ratio in simplest form and distinguish a part-to-part ratio from a part-to-whole fraction.",
+    "Use the cross-product theorem to test and solve proportions.",
+    "Find unit rates and use them in better-buy, recipe, map, and speed problems."
+  ],
+  "theory": [
+    {
+      "kind": "definition",
+      "title": "Ratio, rate, and unit rate",
+      "body": "A **ratio** compares two amounts by division. The ratio of $a$ to $b$ is written $a:b$ or as the fraction $\\frac{a}{b}$. The denominator is never $0$.\n\nA **rate** is a ratio of two amounts measured in different units, such as miles and hours. A **unit rate** is a rate with denominator $1$, such as $60$ miles per $1$ hour."
+    },
+    {
+      "kind": "definition",
+      "title": "Proportion and cross products",
+      "body": "A **proportion** is an equation of two ratios: $\\frac{a}{b} = \\frac{c}{d}$. The numbers $a$ and $d$ are one pair of opposites across the equation; $b$ and $c$ are the other pair. These are sometimes called the cross products."
+    },
+    {
+      "kind": "theorem",
+      "title": "Cross-product theorem",
+      "body": "$\\frac{a}{b} = \\frac{c}{d}$ if and only if $a \\times d = b \\times c$, with no denominator zero."
+    },
+    {
+      "kind": "proof",
+      "title": "Proof of the cross-product theorem",
+      "body": "Start from $\\frac{a}{b} = \\frac{c}{d}$. Multiply both sides by $b \\times d$. The left side becomes $a \\times d$. The right side becomes $c \\times b$. Multiplication of numbers is commutative, so $c \\times b = b \\times c$. The steps reverse, so the two statements stand or fall together."
+    },
+    {
+      "kind": "note",
+      "title": "Part-to-part and part-to-whole",
+      "body": "A ratio of wins to losses is not the same as the fraction of games that were wins. If the ratio of wins to losses is $5$ to $2$, then $5$ of every $7$ games were wins. The bottom of the ratio $5:2$ is losses, not games."
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-24",
+      "title": "Example 24. Write the ratio 8 to 12 in simplest form",
+      "prompt": "Write the ratio $8$ to $12$ in simplest form.",
+      "steps": [
+        "Write the ratio as a fraction: $\\frac{8}{12}$.",
+        "Prime factors. $8 = 2 \\times 2 \\times 2$. And $12 = 2 \\times 2 \\times 3$.",
+        "Cut one shared $2$ from the top and the bottom. Left: $\\frac{4}{6}$. Cut the other shared $2$. Left: $\\frac{2}{3}$.",
+        "The same ratio with a colon is $2:3$."
+      ],
+      "answer": "$\\frac{2}{3}$, or $2:3$"
+    },
+    {
+      "id": "ex-25",
+      "title": "Example 25. Ratio of girls to the whole class",
+      "prompt": "A class has $18$ girls and $12$ boys. What is the ratio of girls to the whole class?",
+      "steps": [
+        "The whole class is girls and boys together: $18 + 12 = 30$.",
+        "The ratio of girls to the class is $\\frac{18}{30}$.",
+        "$18 = 2 \\times 3 \\times 3$. And $30 = 2 \\times 3 \\times 5$. Cut the shared $2$. Left: $\\frac{9}{15}$. Cut the shared $3$. Left: $\\frac{3}{5}$."
+      ],
+      "answer": "$\\frac{3}{5}$"
+    },
+    {
+      "id": "ex-26",
+      "title": "Example 26. Fraction of games that were wins",
+      "prompt": "A team's ratio of wins to losses is $5$ to $2$, and every game was a win or a loss. What fraction of the games were wins?",
+      "steps": [
+        "For every $5$ wins there are $2$ losses. One such group of games is $5 + 2 = 7$ games.",
+        "The wins are $5$ of those $7$ games. The fraction is $\\frac{5}{7}$.",
+        "The ratio of wins to losses is $\\frac{5}{2}$. The bottom of that ratio is losses, not games. It is not the fraction of games won."
+      ],
+      "answer": "$\\frac{5}{7}$"
+    },
+    {
+      "id": "ex-27",
+      "title": "Example 27. Are the ratios 6/8 and 9/12 equal?",
+      "prompt": "Are the ratios $\\frac{6}{8}$ and $\\frac{9}{12}$ equal?",
+      "steps": [
+        "The theorem says the ratios are equal when the cross products are equal.",
+        "$6 \\times 12 = 72$. And $8 \\times 9 = 72$.",
+        "The cross products are equal, so the ratios are equal.",
+        "Check by simplifying. Cut a shared $2$ from $\\frac{6}{8}$. Left: $\\frac{3}{4}$. Cut a shared $3$ from $\\frac{9}{12}$. Left: $\\frac{3}{4}$."
+      ],
+      "answer": "yes. Both equal $\\frac{3}{4}$."
+    },
+    {
+      "id": "ex-28",
+      "title": "Example 28. Solve 4/7 = x/21",
+      "prompt": "Solve $\\frac{4}{7} = \\frac{x}{21}$.",
+      "steps": [
+        "Cross products: $4 \\times 21 = 7 \\times x$.",
+        "$4 \\times 20 = 80$, and $4 \\times 1 = 4$, so $4 \\times 21 = 84$. The equation is $7x = 84$.",
+        "$x = \\frac{84}{7}$. And $7 \\times 12 = 84$, so $x = 12$.",
+        "Check the cross products of $\\frac{4}{7}$ and $\\frac{12}{21}$. $4 \\times 21 = 84$, and $7 \\times 12 = 84$."
+      ],
+      "answer": "$12$"
+    },
+    {
+      "id": "ex-29",
+      "title": "Example 29. Price of one notebook",
+      "prompt": "Five notebooks cost $\\$8$. Find the price of one notebook.",
+      "steps": [
+        "The rate is $8$ dollars for $5$ notebooks. The unit rate has $1$ notebook on the bottom: $\\frac{8}{5}$ dollars per notebook.",
+        "$5 \\times 1 = 5$, and the remainder is $3$, so $\\frac{8}{5} = 1\\frac{3}{5}$.",
+        "$\\frac{3}{5}$ of a dollar: $\\frac{3}{5} = \\frac{6}{10} = 0.6$. The price is $1.6$ dollars, which is $\\$1.60$.",
+        "Check: $1.60 \\times 5 = 8.00$."
+      ],
+      "answer": "$\\$1.60$ per notebook"
+    },
+    {
+      "id": "ex-30",
+      "title": "Example 30. Better buy of apples",
+      "prompt": "Which is the better buy: $3$ pounds of apples for $\\$4.50$, or $5$ pounds for $\\$7$?",
+      "steps": [
+        "Find the price of $1$ pound in each offer. The smaller price per pound is the better buy.",
+        "First offer: $\\frac{4.50}{3}$. And $3 \\times 1.50 = 4.50$, so the rate is $\\$1.50$ per pound.",
+        "Second offer: $\\frac{7}{5}$. And $5 \\times 1.4 = 7$, so the rate is $\\$1.40$ per pound.",
+        "$1.40$ is smaller than $1.50$."
+      ],
+      "answer": "$5$ pounds for $\\$7$, at $\\$1.40$ per pound"
+    },
+    {
+      "id": "ex-31",
+      "title": "Example 31. Flour and milk in a recipe",
+      "prompt": "A recipe uses $2$ cups of flour for every $3$ cups of milk. How many cups of flour are used with $12$ cups of milk?",
+      "steps": [
+        "The ratio of flour to milk stays the same: $\\frac{2}{3} = \\frac{x}{12}$.",
+        "Cross products: $3 \\times x = 2 \\times 12$. And $2 \\times 12 = 24$, so $3x = 24$.",
+        "$x = \\frac{24}{3} = 8$.",
+        "Check: $\\frac{2}{3}$ and $\\frac{8}{12}$. Cross products $2 \\times 12 = 24$ and $3 \\times 8 = 24$."
+      ],
+      "answer": "$8$ cups of flour"
+    },
+    {
+      "id": "ex-32",
+      "title": "Example 32. Map scale",
+      "prompt": "On a map, $1$ inch stands for $20$ miles. Two cities are $3\\frac{1}{2}$ inches apart on the map. How many miles apart are the cities?",
+      "steps": [
+        "$3\\frac{1}{2} = \\frac{7}{2}$.",
+        "The proportion is $\\frac{1}{20} = \\frac{\\frac{7}{2}}{x}$. The top numbers are inches. The bottom numbers are miles.",
+        "Cross products: $1 \\times x = 20 \\times \\frac{7}{2}$. And $\\frac{20}{2} = 10$, so $10 \\times 7 = 70$. Thus $x = 70$.",
+        "Check by the unit rate. Each inch is $20$ miles, and $\\frac{7}{2} \\times 20 = 70$."
+      ],
+      "answer": "$70$ miles"
+    },
+    {
+      "id": "ex-33",
+      "title": "Example 33. Car traveling at a steady speed",
+      "prompt": "A car travels $150$ miles in $3$ hours at a steady speed. How far does it travel in $5$ hours?",
+      "steps": [
+        "Unit rate: $\\frac{150}{3} = 50$ miles per hour.",
+        "In $5$ hours: $50 \\times 5 = 250$ miles.",
+        "As a proportion: $\\frac{150}{3} = \\frac{x}{5}$. Cross products: $3x = 750$, so $x = 250$."
+      ],
+      "answer": "$250$ miles"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "Write the ratio $10$ to $15$ in simplest form.",
+      "choices": [
+        { "id": "a", "text": "$\\frac{2}{3}$" },
+        { "id": "b", "text": "$\\frac{10}{15}$" },
+        { "id": "c", "text": "$\\frac{5}{3}$" },
+        { "id": "d", "text": "$2:5$" }
+      ],
+      "answerId": "a",
+      "explanation": "Write the ratio as $\\frac{10}{15}$. Factor: $10 = 2 \\times 5$ and $15 = 3 \\times 5$. Cut the shared $5$. Left: $\\frac{2}{3}$, or $2:3$."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "A bag has $9$ red marbles and $6$ blue marbles. What is the ratio of red marbles to all marbles?",
+      "choices": [
+        { "id": "a", "text": "$\\frac{9}{6}$" },
+        { "id": "b", "text": "$\\frac{3}{2}$" },
+        { "id": "c", "text": "$\\frac{3}{5}$" },
+        { "id": "d", "text": "$\\frac{2}{5}$" }
+      ],
+      "answerId": "c",
+      "explanation": "All marbles: $9 + 6 = 15$. The ratio of red to all is $\\frac{9}{15}$. Cut the shared $3$: $\\frac{3}{5}$. The ratio $\\frac{9}{6}$ compares red to blue, not red to all."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "Are the ratios $\\frac{4}{10}$ and $\\frac{6}{15}$ equal?",
+      "choices": [
+        { "id": "a", "text": "No, because $4 \\times 15 = 60$ and $10 \\times 6 = 60$" },
+        { "id": "b", "text": "Yes, because the cross products $4 \\times 15$ and $10 \\times 6$ are both $60$" },
+        { "id": "c", "text": "No, because $4 + 15$ is not equal to $10 + 6$" },
+        { "id": "d", "text": "Yes, because both numerators are even" }
+      ],
+      "answerId": "b",
+      "explanation": "The cross-product theorem says $\\frac{a}{b} = \\frac{c}{d}$ if and only if $a \\times d = b \\times c$. Here $4 \\times 15 = 60$ and $10 \\times 6 = 60$. The cross products are equal, so the ratios are equal. Both simplify to $\\frac{2}{5}$."
+    },
+    {
+      "id": "q9",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "Write the ratio $8$ to $12$ in simplest form.",
+      "choices": [
+        { "id": "a", "text": "$\\frac{2}{3}$" },
+        { "id": "b", "text": "$\\frac{8}{12}$" },
+        { "id": "c", "text": "$\\frac{3}{2}$" },
+        { "id": "d", "text": "$4:6$" }
+      ],
+      "answerId": "a",
+      "explanation": "Write the ratio as $\\frac{8}{12}$. Factor: $8 = 2 \\times 2 \\times 2$ and $12 = 2 \\times 2 \\times 3$. Cut the shared $2 \\times 2 = 4$. Left: $\\frac{2}{3}$. The ratio $\\frac{8}{12}$ is not yet simplest, and $\\frac{3}{2}$ swaps the parts."
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "Solve $\\frac{5}{8} = \\frac{x}{24}$.",
+      "choices": [
+        { "id": "a", "text": "$x = 15$" },
+        { "id": "b", "text": "$x = 16$" },
+        { "id": "c", "text": "$x = 20$" },
+        { "id": "d", "text": "$x = 3$" }
+      ],
+      "answerId": "a",
+      "explanation": "Cross products: $5 \\times 24 = 8 \\times x$. $5 \\times 24 = 120$, so $8x = 120$. Then $x = \\frac{120}{8} = 15$. Check: $\\frac{5}{8}$ and $\\frac{15}{24}$ have cross products $5 \\times 24 = 120$ and $8 \\times 15 = 120$."
+    },
+    {
+      "id": "q5",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "A team wins $8$ games and loses $4$ games. Every game was a win or a loss. What fraction of the games were wins?",
+      "choices": [
+        { "id": "a", "text": "$\\frac{8}{4}$" },
+        { "id": "b", "text": "$\\frac{2}{1}$" },
+        { "id": "c", "text": "$\\frac{1}{3}$" },
+        { "id": "d", "text": "$\\frac{2}{3}$" }
+      ],
+      "answerId": "d",
+      "explanation": "The team played $8 + 4 = 12$ games. Wins are $8$ of $12$ games: $\\frac{8}{12} = \\frac{2}{3}$. The ratio of wins to losses is $\\frac{8}{4} = \\frac{2}{1}$, but that bottom is losses, not games."
+    },
+    {
+      "id": "q6",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "Which is the better buy: $4$ notebooks for $\\$6$, or $6$ notebooks for $\\$8.40$?",
+      "choices": [
+        { "id": "a", "text": "$4$ notebooks for $\\$6$, at $\\$1.50$ each" },
+        { "id": "b", "text": "$6$ notebooks for $\\$8.40$, at $\\$1.40$ each" },
+        { "id": "c", "text": "They cost the same per notebook" },
+        { "id": "d", "text": "$4$ notebooks for $\\$6$, because the total price is smaller" }
+      ],
+      "answerId": "b",
+      "explanation": "Find the unit price. First offer: $\\frac{6}{4} = 1.50$ dollars per notebook. Second offer: $\\frac{8.40}{6} = 1.40$ dollars per notebook. $1.40$ is smaller than $1.50$, so $6$ notebooks for $\\$8.40$ is the better buy. A smaller total price is not the same as a smaller unit price."
+    },
+    {
+      "id": "q10",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "Solve $\\frac{3}{5} = \\frac{x}{20}$.",
+      "choices": [
+        { "id": "a", "text": "$x = 12$" },
+        { "id": "b", "text": "$x = 15$" },
+        { "id": "c", "text": "$x = 4$" },
+        { "id": "d", "text": "$x = 23$" }
+      ],
+      "answerId": "a",
+      "explanation": "Cross products: $3 \\times 20 = 5 \\times x$, so $60 = 5x$. Then $x = \\frac{60}{5} = 12$. Check: $\\frac{3}{5}$ and $\\frac{12}{20}$ both simplify to $\\frac{3}{5}$. The choice $x = 15$ uses $20 - 5$ instead of cross products."
+    },
+    {
+      "id": "q7",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "On a map, $1$ inch stands for $15$ miles. Two towns are $2\\frac{1}{3}$ inches apart on the map. How many miles apart are the towns?",
+      "choices": [
+        { "id": "a", "text": "$17\\frac{1}{3}$ miles" },
+        { "id": "b", "text": "$30$ miles" },
+        { "id": "c", "text": "$35$ miles" },
+        { "id": "d", "text": "$45$ miles" }
+      ],
+      "answerId": "c",
+      "explanation": "$2\\frac{1}{3} = \\frac{7}{3}$. Each inch is $15$ miles, so the distance is $\\frac{7}{3} \\times 15 = 7 \\times 5 = 35$ miles. As a proportion: $\\frac{1}{15} = \\frac{\\frac{7}{3}}{x}$, so $x = 15 \\times \\frac{7}{3} = 35$."
+    },
+    {
+      "id": "q8",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "A bus travels $180$ miles in $4$ hours at a steady speed. How far does it travel in $7$ hours at the same speed?",
+      "choices": [
+        { "id": "a", "text": "$315$ miles" },
+        { "id": "b", "text": "$252$ miles" },
+        { "id": "c", "text": "$45$ miles" },
+        { "id": "d", "text": "$720$ miles" }
+      ],
+      "answerId": "a",
+      "explanation": "Unit rate: $\\frac{180}{4} = 45$ miles per hour. In $7$ hours: $45 \\times 7 = 315$ miles. As a proportion: $\\frac{180}{4} = \\frac{x}{7}$. Cross products: $4x = 1,260$, so $x = 315$."
+    },
+    {
+      "id": "q11",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "A recipe uses $3$ cups of flour for every $2$ cups of milk. How many cups of flour are needed for $8$ cups of milk?",
+      "choices": [
+        { "id": "a", "text": "$5\\frac{1}{3}$ cups" },
+        { "id": "b", "text": "$12$ cups" },
+        { "id": "c", "text": "$10$ cups" },
+        { "id": "d", "text": "$16$ cups" }
+      ],
+      "answerId": "b",
+      "explanation": "The ratio of flour to milk is $\\frac{3}{2}$. For $8$ cups of milk, $\\frac{3}{2} = \\frac{x}{8}$. Cross products: $3 \\times 8 = 2x$, so $24 = 2x$ and $x = 12$. Check: $8$ cups of milk is $4$ groups of $2$ cups, and $4 \\times 3 = 12$ cups of flour. The choice $5\\frac{1}{3}$ uses $\\frac{2}{3} \\times 8$ and swaps the ratio."
+    },
+    {
+      "id": "q12",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "A printer prints $45$ pages in $3$ minutes at a steady rate. How many pages does it print in $8$ minutes?",
+      "choices": [
+        { "id": "a", "text": "$15$ pages" },
+        { "id": "b", "text": "$56$ pages" },
+        { "id": "c", "text": "$120$ pages" },
+        { "id": "d", "text": "$360$ pages" }
+      ],
+      "answerId": "c",
+      "explanation": "Unit rate: $\\frac{45}{3} = 15$ pages per minute. In $8$ minutes: $15 \\times 8 = 120$ pages. As a proportion: $\\frac{45}{3} = \\frac{x}{8}$. Cross products: $3x = 360$, so $x = 120$. The choice $15$ is the unit rate, not the number of pages in $8$ minutes."
+    }
+  ]
+}

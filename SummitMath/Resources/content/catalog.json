@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "appName": "Summit Math",
+  "defaultCourseId": "math",
+  "courses": [
+    {
+      "id": "math",
+      "title": "Math",
+      "subtitle": "Middle-school math",
+      "status": "available",
+      "path": "math/course.json"
+    },
+    {
+      "id": "reading",
+      "title": "Reading",
+      "subtitle": "Coming later",
+      "status": "coming-soon"
+    },
+    {
+      "id": "english",
+      "title": "English",
+      "subtitle": "Coming later",
+      "status": "coming-soon"
+    },
+    {
+      "id": "science",
+      "title": "Science",
+      "subtitle": "Coming later",
+      "status": "coming-soon"
+    }
+  ]
+}

@@ -1,0 +1,542 @@
+{
+  "id": "circles",
+  "number": 32,
+  "title": "Circles",
+  "unitId": "geometry",
+  "summary": "A circle is the set of all points in a plane at a fixed distance from a center. The number $\\pi$ is the circumference divided by the diameter, and it is the same for every circle. This lesson covers radius, diameter, circumference, area, sectors, and arcs, with the reason for the area formula.",
+  "estimatedMinutes": 20,
+  "objectives": [
+    "Define circle, radius, chord, diameter, and circumference.",
+    "Explain that $\\pi$ is circumference divided by diameter, and that $\\pi$ is not a fraction of two integers.",
+    "Find circumference with $C = \\pi d = 2\\pi r$ and area with $A = \\pi r^2$.",
+    "Give the reason for the area formula by rearranging thin slices into a near-rectangle.",
+    "Find the area of a sector and the length of an arc as a fraction of the whole circle."
+  ],
+  "theory": [
+    {
+      "kind": "definition",
+      "title": "Circle vocabulary",
+      "body": "A **circle** is the set of all points in a plane at a fixed distance from a center. That distance is the **radius**.\n\nA **chord** joins two points on the circle. A **diameter** is a chord through the center. A diameter is twice the radius, and it is the longest chord. The radius meets the circle once. The diameter is two radii in a straight line.\n\nThe **circumference** is the distance around the circle. Circumference is to a circle what perimeter is to a polygon.",
+      "figure": {
+        "type": "geometry",
+        "caption": "The radius meets the circle once. The diameter is two radii in a straight line.",
+        "shapes": [
+          {
+            "kind": "circle",
+            "x": 0,
+            "y": 0,
+            "radius": 3,
+            "showCenter": true,
+            "showRadius": true,
+            "showDiameter": true,
+            "labels": [
+              "r",
+              "diameter"
+            ]
+          },
+          {
+            "kind": "segment",
+            "x1": -2.12,
+            "y1": 2.12,
+            "x2": 2.12,
+            "y2": 2.12,
+            "dashed": true,
+            "color": "muted",
+            "label": "chord"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "definition",
+      "title": "The number $\\pi$",
+      "body": "The number $\\pi$ is defined to be the circumference divided by the diameter. It is the same for every circle, and it is not a fraction of two integers. Proving that fact about $\\pi$ is beyond this course.\n\nIts decimal begins $3.14159\\ldots$. Using $3.14$ is an approximation, not the number itself, unless the problem asks for a decimal. When a problem does not ask for a decimal, leave the answer in terms of $\\pi$, such as $18\\pi$."
+    },
+    {
+      "kind": "property",
+      "title": "Circumference and area",
+      "body": "Because $\\pi$ is $\\frac{\\text{circumference}}{\\text{diameter}}$, the circumference is $C = \\pi d = 2\\pi r$. The diameter $d$ equals $2r$, so $\\pi d$ and $2\\pi r$ name the same length.\n\nThe area is $A = \\pi r^2$. Area uses the radius, not the diameter, unless you first replace the diameter by $2r$.",
+      "figure": {
+        "type": "geometry",
+        "caption": "Circumference uses the diameter or twice the radius. Area uses the radius.",
+        "shapes": [
+          {
+            "kind": "circle",
+            "x": 0,
+            "y": 0,
+            "radius": 3,
+            "showCenter": true,
+            "showRadius": true,
+            "showDiameter": true,
+            "labels": [
+              "r",
+              "d"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kind": "proof",
+      "title": "Reason for the area formula",
+      "body": "Cut the circle into many thin equal slices and stand the slices in a row, points outward and inward alternately. The row is nearly a rectangle.\n\nOne side of the rectangle is the radius $r$. The other side is half the circumference, which is $\\pi r$, because the curved edges along the top and the bottom together make one full circumference.\n\nThe area is then about $r \\times \\pi r = \\pi r^2$. The error disappears as the slices get thinner, so the area is exactly $\\pi r^2$."
+    },
+    {
+      "kind": "definition",
+      "title": "Sector and arc",
+      "body": "A sector is a slice of the circle whose point is the center. The sector is bounded by two radii and the arc between them.\n\nThe arc is the curved edge of the sector. A central angle is the angle at the center between the two radii.\n\nA full turn is $360^\\circ$. If the central angle is $m^\\circ$, the sector is the fraction $\\frac{m}{360}$ of the circle. The sector’s area is that fraction of the circle’s area. The arc length is that same fraction of the circumference.",
+      "figure": {
+        "type": "geometry",
+        "caption": "A sector is bounded by two radii and the arc between them.",
+        "shapes": [
+          {
+            "kind": "sector",
+            "x": 0,
+            "y": 0,
+            "radius": 3,
+            "startDeg": 20,
+            "sweepDeg": 60,
+            "measure": "60°",
+            "fill": true,
+            "color": "teal",
+            "label": "sector"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "note",
+      "title": "Working with a sector or an arc",
+      "body": "First find the fraction $\\frac{m}{360}$ and simplify it. Then multiply that fraction by the whole area or the whole circumference.\n\nKeep the answer in terms of $\\pi$ unless the problem asks for a decimal. Square the radius before multiplying by $\\pi$ when you find area. For circumference, multiply the radius by 2 first, or use the diameter."
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-88",
+      "title": "Example 88. Circumference from a radius",
+      "prompt": "A circle has radius 9. Find the circumference.",
+      "steps": [
+        "The circumference is $C = 2\\pi r$.",
+        "The radius $r$ is 9, so $C = 2\\pi \\times 9 = 18\\pi$."
+      ],
+      "answer": "$18\\pi$",
+      "figure": {
+        "type": "geometry",
+        "caption": "Radius $9$. Circumference is the distance around the circle.",
+        "shapes": [
+          {
+            "kind": "circle",
+            "x": 0,
+            "y": 0,
+            "radius": 3,
+            "showCenter": true,
+            "showRadius": true,
+            "labels": [
+              "9"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ex-89",
+      "title": "Example 89. Area from a radius",
+      "prompt": "A circle has radius 9. Find the area.",
+      "steps": [
+        "The area is $A = \\pi r^2$.",
+        "The radius $r$ is 9, so $r^2 = 9 \\times 9 = 81$.",
+        "$A = \\pi \\times 81 = 81\\pi$."
+      ],
+      "answer": "$81\\pi$",
+      "figure": {
+        "type": "geometry",
+        "caption": "Radius $9$. Area is the surface inside the circle.",
+        "shapes": [
+          {
+            "kind": "circle",
+            "x": 0,
+            "y": 0,
+            "radius": 3,
+            "showCenter": true,
+            "showRadius": true,
+            "labels": [
+              "9"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ex-90",
+      "title": "Example 90. Area of a 60° sector",
+      "prompt": "A circle has radius 9. Find the area of a 60° sector. A sector is a slice of the circle whose point is the center.",
+      "steps": [
+        "A full turn is $360^\\circ$. The slice is $60^\\circ$ of that turn, so its fraction of the circle is $\\frac{60}{360}$.",
+        "Simplify $\\frac{60}{360}$. Factor $60 = 2 \\times 2 \\times 3 \\times 5$ and $360 = 2 \\times 2 \\times 2 \\times 3 \\times 3 \\times 5$. Cut two 2s, one 3, and the 5. The top keeps 1. The bottom keeps $2 \\times 3 = 6$. So $\\frac{60}{360} = \\frac{1}{6}$.",
+        "The area of the whole circle is $81\\pi$. The sector has $\\frac{1}{6}$ of that area: $\\frac{1}{6} \\times 81\\pi = \\frac{81\\pi}{6}$.",
+        "$\\frac{81}{6} = \\frac{27}{2}$, because $81 = 27 \\times 3$ and $6 = 2 \\times 3$, and the shared 3 is cut. So the sector area is $\\frac{27\\pi}{2}$."
+      ],
+      "answer": "$\\frac{27\\pi}{2}$",
+      "figure": {
+        "type": "geometry",
+        "caption": "A $60^\\circ$ sector of a circle with radius $9$.",
+        "shapes": [
+          {
+            "kind": "sector",
+            "x": 0,
+            "y": 0,
+            "radius": 3,
+            "startDeg": 15,
+            "sweepDeg": 60,
+            "measure": "60°",
+            "fill": true,
+            "color": "coral",
+            "label": "r = 9"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ex-91",
+      "title": "Example 91. Length of a 60° arc",
+      "prompt": "A circle has radius 9. Find the length of a 60° arc. The arc is the curved edge of a 60° sector.",
+      "steps": [
+        "The arc is the same fraction of the circumference that the sector is of the area. That fraction is $\\frac{60}{360} = \\frac{1}{6}$.",
+        "The circumference is $18\\pi$.",
+        "The arc length is $\\frac{1}{6} \\times 18\\pi = \\frac{18\\pi}{6} = 3\\pi$."
+      ],
+      "answer": "$3\\pi$",
+      "figure": {
+        "type": "geometry",
+        "caption": "The $60^\\circ$ arc is the curved edge of the sector.",
+        "shapes": [
+          {
+            "kind": "arc",
+            "x": 0,
+            "y": 0,
+            "radius": 3,
+            "startDeg": 15,
+            "sweepDeg": 60,
+            "measure": "60°",
+            "color": "coral",
+            "label": "arc"
+          }
+        ]
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "A circle has radius 7. What is the diameter?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$3.5$"
+        },
+        {
+          "id": "b",
+          "text": "$7$"
+        },
+        {
+          "id": "c",
+          "text": "$14$"
+        },
+        {
+          "id": "d",
+          "text": "$49$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "A diameter is twice the radius, so the diameter is $2 \\times 7 = 14$. The choice $3.5$ halves the radius. The choice $7$ repeats the radius. The choice $49$ squares the radius, which belongs in an area computation."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "A circle has diameter 10. What is the circumference?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$10\\pi$"
+        },
+        {
+          "id": "b",
+          "text": "$20\\pi$"
+        },
+        {
+          "id": "c",
+          "text": "$25\\pi$"
+        },
+        {
+          "id": "d",
+          "text": "$5\\pi$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "Circumference is $C = \\pi d$. The diameter is 10, so $C = 10\\pi$. The choice $20\\pi$ uses $2\\pi d$ and doubles twice. The choice $25\\pi$ is the area of a circle with radius 5. The choice $5\\pi$ uses the radius in $\\pi d$."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "A circle has radius 4. What is the area?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$8\\pi$"
+        },
+        {
+          "id": "b",
+          "text": "$4\\pi$"
+        },
+        {
+          "id": "c",
+          "text": "$16$"
+        },
+        {
+          "id": "d",
+          "text": "$16\\pi$"
+        }
+      ],
+      "answerId": "d",
+      "explanation": "Area is $A = \\pi r^2$. Here $r = 4$, so $r^2 = 16$ and $A = 16\\pi$. The choice $8\\pi$ is the circumference, $2\\pi r = 8\\pi$. The choice $4\\pi$ multiplies $\\pi$ by the radius without squaring. The choice $16$ forgets $\\pi$."
+    },
+    {
+      "id": "q9",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "A circle has diameter $18$. What is the radius?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$9$"
+        },
+        {
+          "id": "b",
+          "text": "$18$"
+        },
+        {
+          "id": "c",
+          "text": "$36$"
+        },
+        {
+          "id": "d",
+          "text": "$6$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "The diameter is twice the radius, so the radius is half the diameter: $\\frac{18}{2} = 9$. Doubling $18$ would give $36$, which is twice the diameter, not the radius."
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "A circle has radius 6. What is the area of a $90^\\circ$ sector?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$36\\pi$"
+        },
+        {
+          "id": "b",
+          "text": "$9\\pi$"
+        },
+        {
+          "id": "c",
+          "text": "$3\\pi$"
+        },
+        {
+          "id": "d",
+          "text": "$12\\pi$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "The whole area is $\\pi r^2 = \\pi \\times 36 = 36\\pi$. A $90^\\circ$ sector is $\\frac{90}{360} = \\frac{1}{4}$ of the circle, so the sector area is $\\frac{1}{4} \\times 36\\pi = 9\\pi$. The choice $36\\pi$ is the whole circle. The choice $3\\pi$ is the arc length, $\\frac{1}{4} \\times 12\\pi = 3\\pi$. The choice $12\\pi$ is the circumference."
+    },
+    {
+      "id": "q5",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "A circular track has radius 21 meters. A runner completes $\\frac{1}{3}$ of one lap. How far does the runner go? Leave the answer in terms of $\\pi$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$14\\pi$ meters"
+        },
+        {
+          "id": "b",
+          "text": "$42\\pi$ meters"
+        },
+        {
+          "id": "c",
+          "text": "$7\\pi$ meters"
+        },
+        {
+          "id": "d",
+          "text": "$147\\pi$ meters"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "One lap is the circumference: $C = 2\\pi r = 2\\pi \\times 21 = 42\\pi$ meters. One-third of a lap is $\\frac{1}{3} \\times 42\\pi = 14\\pi$ meters. The choice $42\\pi$ meters is the full lap. The choice $7\\pi$ meters uses the radius without doubling. The choice $147\\pi$ meters is one-third of the area $\\pi r^2 = 441\\pi$."
+    },
+    {
+      "id": "q6",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "A circle has radius 9. What is the length of a $40^\\circ$ arc?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$9\\pi$"
+        },
+        {
+          "id": "b",
+          "text": "$4\\pi$"
+        },
+        {
+          "id": "c",
+          "text": "$2\\pi$"
+        },
+        {
+          "id": "d",
+          "text": "$18\\pi$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "The circumference is $2\\pi \\times 9 = 18\\pi$. The arc is $\\frac{40}{360} = \\frac{1}{9}$ of the circumference, so the arc length is $\\frac{1}{9} \\times 18\\pi = 2\\pi$. The choice $9\\pi$ uses the radius as if it were the arc. The choice $4\\pi$ doubles that mistaken value. The choice $18\\pi$ is the full circumference."
+    },
+    {
+      "id": "q10",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "A circle has radius $5$. What is the area of a $180^\\circ$ sector?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$25\\pi$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{25}{2}\\pi$"
+        },
+        {
+          "id": "c",
+          "text": "$10\\pi$"
+        },
+        {
+          "id": "d",
+          "text": "$5\\pi$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "A $180^\\circ$ sector is half the circle. The whole area is $\\pi r^2 = 25\\pi$. Half of that is $\\frac{25}{2}\\pi$. The choice $25\\pi$ is the whole circle, not the semicircle sector."
+    },
+    {
+      "id": "q7",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "A circle has circumference $30\\pi$. What is the area?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$15\\pi$"
+        },
+        {
+          "id": "b",
+          "text": "$225\\pi$"
+        },
+        {
+          "id": "c",
+          "text": "$900\\pi$"
+        },
+        {
+          "id": "d",
+          "text": "$30\\pi$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Circumference $C = 2\\pi r = 30\\pi$, so $2r = 30$ and $r = 15$. Area $= \\pi r^2 = \\pi \\times 225 = 225\\pi$. The choice $15\\pi$ stops at the radius times $\\pi$. The choice $900\\pi$ squares the diameter 30 instead of the radius. The choice $30\\pi$ repeats the circumference number as an area."
+    },
+    {
+      "id": "q8",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "A circle has radius 12. A $120^\\circ$ sector is cut out. What is the area of the remaining part of the circle?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$48\\pi$"
+        },
+        {
+          "id": "b",
+          "text": "$144\\pi$"
+        },
+        {
+          "id": "c",
+          "text": "$96\\pi$"
+        },
+        {
+          "id": "d",
+          "text": "$8\\pi$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "The whole area is $\\pi \\times 12^2 = 144\\pi$. The sector is $\\frac{120}{360} = \\frac{1}{3}$ of the circle, so the sector area is $\\frac{1}{3} \\times 144\\pi = 48\\pi$. The remaining part is $144\\pi - 48\\pi = 96\\pi$. The choice $48\\pi$ is the sector that was cut out. The choice $144\\pi$ is the whole circle. The choice $8\\pi$ is the $120^\\circ$ arc length, $\\frac{1}{3} \\times 24\\pi = 8\\pi$."
+    },
+    {
+      "id": "q11",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "A circle has area $49\\pi$. What is the circumference?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$7\\pi$"
+        },
+        {
+          "id": "b",
+          "text": "$14\\pi$"
+        },
+        {
+          "id": "c",
+          "text": "$49\\pi$"
+        },
+        {
+          "id": "d",
+          "text": "$98\\pi$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Area is $\\pi r^2 = 49\\pi$, so $r^2 = 49$ and $r = 7$. Circumference is $2\\pi r = 2\\pi \\times 7 = 14\\pi$. The choice $7\\pi$ is only half the circumference, or $\\pi r$."
+    },
+    {
+      "id": "q12",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "A circle has radius $10$. A $72^\\circ$ sector is cut out. What is the area of the remaining part of the circle?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$20\\pi$"
+        },
+        {
+          "id": "b",
+          "text": "$80\\pi$"
+        },
+        {
+          "id": "c",
+          "text": "$100\\pi$"
+        },
+        {
+          "id": "d",
+          "text": "$28\\pi$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "The whole area is $\\pi \\times 10^2 = 100\\pi$. The sector is $\\frac{72}{360} = \\frac{1}{5}$ of the circle, so its area is $20\\pi$. The remaining area is $100\\pi - 20\\pi = 80\\pi$. The choice $20\\pi$ is the sector that was cut out, not the remaining part."
+    }
+  ]
+}

@@ -1,0 +1,973 @@
+{
+  "id": "polygons",
+  "number": 30,
+  "title": "Polygons and Quadrilaterals",
+  "unitId": "geometry",
+  "summary": "A polygon is a closed figure made of line segments. This lesson names the main quadrilaterals and lists the facts that follow from their sides, angles, and diagonals. You will also find the interior angle sum of any polygon and use exterior angles, which always add to 360°.",
+  "estimatedMinutes": 20,
+  "objectives": [
+    "Define polygon, regular polygon, and quadrilateral, and name parallelogram, rectangle, rhombus, square, trapezoid, and kite.",
+    "Use the side, angle, and diagonal properties of each quadrilateral.",
+    "Find the interior angle sum of a polygon with n sides using (n − 2) × 180°.",
+    "Use the fact that exterior angles add to 360°, including for regular polygons.",
+    "Find the number of sides of a regular polygon from one interior or exterior angle."
+  ],
+  "theory": [
+    {
+      "kind": "definition",
+      "title": "Polygon",
+      "body": "A **polygon** is a closed figure made of line segments that meet only at their endpoints and do not cross. The segments are the sides. The points where sides meet are the vertices.\n\nA closed figure is one you can walk around and return to the start without lifting your pencil. If the segments cross, or if the figure is not closed, it is not a polygon.",
+      "figure": {
+        "type": "geometry",
+        "caption": "A pentagon is a closed figure made of five line segments.",
+        "shapes": [
+          {
+            "kind": "polygon",
+            "fill": true,
+            "color": "navy",
+            "vertices": [
+              {
+                "x": 2.4,
+                "y": 4.2,
+                "label": "A"
+              },
+              {
+                "x": 0.6,
+                "y": 2.4,
+                "label": "B"
+              },
+              {
+                "x": 1.4,
+                "y": 0.6,
+                "label": "C"
+              },
+              {
+                "x": 3.6,
+                "y": 0.6,
+                "label": "D"
+              },
+              {
+                "x": 4.4,
+                "y": 2.4,
+                "label": "E"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kind": "definition",
+      "title": "Regular polygon",
+      "body": "A **regular** polygon has all sides equal and all interior angles equal. A square is a regular polygon with 4 sides. An equilateral triangle is a regular polygon with 3 sides. A stop-sign shape is a regular octagon: 8 equal sides and 8 equal interior angles.",
+      "figure": {
+        "type": "geometry",
+        "caption": "A regular octagon has 8 equal sides and 8 equal interior angles.",
+        "shapes": [
+          {
+            "kind": "polygon",
+            "fill": true,
+            "color": "teal",
+            "vertices": [
+              {
+                "x": 2.0,
+                "y": 4.2
+              },
+              {
+                "x": 3.4,
+                "y": 3.6
+              },
+              {
+                "x": 4.0,
+                "y": 2.2
+              },
+              {
+                "x": 3.4,
+                "y": 0.8
+              },
+              {
+                "x": 2.0,
+                "y": 0.2
+              },
+              {
+                "x": 0.6,
+                "y": 0.8
+              },
+              {
+                "x": 0.0,
+                "y": 2.2
+              },
+              {
+                "x": 0.6,
+                "y": 3.6
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kind": "definition",
+      "title": "Quadrilateral",
+      "body": "A **quadrilateral** is a four-sided polygon. The special quadrilaterals in this lesson are the parallelogram, rectangle, rhombus, square, trapezoid, and kite. Each one is a quadrilateral, but each one has extra rules about sides, angles, or diagonals.",
+      "figure": {
+        "type": "geometry",
+        "caption": "A quadrilateral has four sides and four vertices.",
+        "shapes": [
+          {
+            "kind": "polygon",
+            "fill": true,
+            "color": "navy",
+            "vertices": [
+              {
+                "x": 0.6,
+                "y": 0.8,
+                "label": "A"
+              },
+              {
+                "x": 4.6,
+                "y": 0.6,
+                "label": "B"
+              },
+              {
+                "x": 4.0,
+                "y": 3.4,
+                "label": "C"
+              },
+              {
+                "x": 1.2,
+                "y": 3.8,
+                "label": "D"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kind": "definition",
+      "title": "Parallelogram",
+      "body": "A **parallelogram** has both pairs of opposite sides parallel. Then four facts follow. Opposite sides are equal. Opposite angles are equal. Consecutive angles add to 180°. The diagonals bisect each other, which means each diagonal cuts the other into two equal pieces.\n\nConsecutive angles are angles that share a side. In a parallelogram those two angles are supplementary: they add to 180°.",
+      "figure": {
+        "type": "geometry",
+        "caption": "Opposite sides of a parallelogram are parallel and equal. The diagonals bisect each other.",
+        "shapes": [
+          {
+            "kind": "polygon",
+            "fill": true,
+            "color": "navy",
+            "vertices": [
+              {
+                "x": 0.6,
+                "y": 0.8,
+                "label": "A"
+              },
+              {
+                "x": 4.4,
+                "y": 0.8,
+                "label": "B"
+              },
+              {
+                "x": 5.4,
+                "y": 3.2,
+                "label": "C"
+              },
+              {
+                "x": 1.6,
+                "y": 3.2,
+                "label": "D"
+              }
+            ]
+          },
+          {
+            "kind": "segment",
+            "x1": 0.6,
+            "y1": 0.8,
+            "x2": 5.4,
+            "y2": 3.2,
+            "dashed": true,
+            "color": "coral"
+          },
+          {
+            "kind": "segment",
+            "x1": 4.4,
+            "y1": 0.8,
+            "x2": 1.6,
+            "y2": 3.2,
+            "dashed": true,
+            "color": "coral"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "definition",
+      "title": "Rectangle",
+      "body": "A **rectangle** is a parallelogram with a right angle. Because it is a parallelogram, the other three angles are right angles too, so all four angles are right. The diagonals of a rectangle are equal.\n\nA rectangle keeps every parallelogram property: opposite sides equal, opposite angles equal, consecutive angles adding to 180°, and diagonals that bisect each other.",
+      "figure": {
+        "type": "geometry",
+        "caption": "A rectangle has four right angles and equal diagonals.",
+        "shapes": [
+          {
+            "kind": "polygon",
+            "fill": true,
+            "color": "navy",
+            "rightAngle": true,
+            "vertices": [
+              {
+                "x": 0.6,
+                "y": 0.8,
+                "label": "A"
+              },
+              {
+                "x": 4.8,
+                "y": 0.8,
+                "label": "B"
+              },
+              {
+                "x": 4.8,
+                "y": 3.2,
+                "label": "C"
+              },
+              {
+                "x": 0.6,
+                "y": 3.2,
+                "label": "D"
+              }
+            ]
+          },
+          {
+            "kind": "segment",
+            "x1": 0.6,
+            "y1": 0.8,
+            "x2": 4.8,
+            "y2": 3.2,
+            "dashed": true,
+            "color": "coral"
+          },
+          {
+            "kind": "segment",
+            "x1": 4.8,
+            "y1": 0.8,
+            "x2": 0.6,
+            "y2": 3.2,
+            "dashed": true,
+            "color": "coral"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "definition",
+      "title": "Rhombus",
+      "body": "A **rhombus** is a parallelogram with all sides equal. Its diagonals are perpendicular, so they meet at a right angle. Each diagonal of a rhombus bisects the vertex angles it joins, which means it cuts those angles into two equal angles.\n\nA rhombus keeps every parallelogram property. Its sides are all equal, but its angles do not have to be right angles.",
+      "figure": {
+        "type": "geometry",
+        "caption": "A rhombus has four equal sides. Its diagonals are perpendicular.",
+        "shapes": [
+          {
+            "kind": "polygon",
+            "fill": true,
+            "color": "teal",
+            "vertices": [
+              {
+                "x": 2.6,
+                "y": 0.4,
+                "label": "A"
+              },
+              {
+                "x": 4.8,
+                "y": 2.2,
+                "label": "B"
+              },
+              {
+                "x": 2.6,
+                "y": 4.0,
+                "label": "C"
+              },
+              {
+                "x": 0.4,
+                "y": 2.2,
+                "label": "D"
+              }
+            ]
+          },
+          {
+            "kind": "segment",
+            "x1": 2.6,
+            "y1": 0.4,
+            "x2": 2.6,
+            "y2": 4.0,
+            "dashed": true,
+            "color": "coral"
+          },
+          {
+            "kind": "segment",
+            "x1": 0.4,
+            "y1": 2.2,
+            "x2": 4.8,
+            "y2": 2.2,
+            "dashed": true,
+            "color": "coral"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "definition",
+      "title": "Square",
+      "body": "A **square** is a rectangle and a rhombus. All four sides are equal, all four angles are right angles, the diagonals are equal, the diagonals are perpendicular, and the diagonals bisect each other and the vertex angles.\n\nEvery square is a rectangle. Every square is a rhombus. A rectangle that is not a square does not have all sides equal. A rhombus that is not a square does not have all right angles.",
+      "figure": {
+        "type": "geometry",
+        "caption": "A square is a rectangle and a rhombus.",
+        "shapes": [
+          {
+            "kind": "polygon",
+            "fill": true,
+            "color": "navy",
+            "rightAngle": true,
+            "vertices": [
+              {
+                "x": 0.8,
+                "y": 0.6,
+                "label": "A"
+              },
+              {
+                "x": 3.8,
+                "y": 0.6,
+                "label": "B"
+              },
+              {
+                "x": 3.8,
+                "y": 3.6,
+                "label": "C"
+              },
+              {
+                "x": 0.8,
+                "y": 3.6,
+                "label": "D"
+              }
+            ]
+          },
+          {
+            "kind": "segment",
+            "x1": 0.8,
+            "y1": 0.6,
+            "x2": 3.8,
+            "y2": 3.6,
+            "dashed": true,
+            "color": "coral"
+          },
+          {
+            "kind": "segment",
+            "x1": 3.8,
+            "y1": 0.6,
+            "x2": 0.8,
+            "y2": 3.6,
+            "dashed": true,
+            "color": "coral"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "definition",
+      "title": "Trapezoid",
+      "body": "A **trapezoid** has exactly one pair of parallel sides. Those parallel sides are called the bases. The other two sides are the non-parallel sides, sometimes called the legs.\n\nAn isosceles trapezoid has equal non-parallel sides. Then the base angles are equal, and the diagonals are equal. Base angles are the two angles that share one base.",
+      "figure": {
+        "type": "geometry",
+        "caption": "A trapezoid has exactly one pair of parallel sides, called the bases.",
+        "shapes": [
+          {
+            "kind": "polygon",
+            "fill": true,
+            "color": "navy",
+            "vertices": [
+              {
+                "x": 0.6,
+                "y": 0.8,
+                "label": "A"
+              },
+              {
+                "x": 5.2,
+                "y": 0.8,
+                "label": "B"
+              },
+              {
+                "x": 4.0,
+                "y": 3.2,
+                "label": "C"
+              },
+              {
+                "x": 1.8,
+                "y": 3.2,
+                "label": "D"
+              }
+            ],
+            "sideLabels": [
+              "base",
+              "",
+              "base",
+              ""
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kind": "definition",
+      "title": "Kite",
+      "body": "A **kite** has two pairs of adjacent equal sides. Adjacent sides share a vertex. In a kite, the two sides that meet at one vertex are equal, and the two sides that meet at the opposite vertex are equal.\n\nThe diagonals of a kite are perpendicular. One diagonal bisects the other. A rhombus is a special kite, because a rhombus also has two pairs of adjacent equal sides: in fact, all four sides are equal.",
+      "figure": {
+        "type": "geometry",
+        "caption": "A kite has two pairs of adjacent equal sides. Its diagonals are perpendicular.",
+        "shapes": [
+          {
+            "kind": "polygon",
+            "fill": true,
+            "color": "teal",
+            "vertices": [
+              {
+                "x": 2.6,
+                "y": 4.2,
+                "label": "A"
+              },
+              {
+                "x": 4.4,
+                "y": 2.4,
+                "label": "B"
+              },
+              {
+                "x": 2.6,
+                "y": 0.4,
+                "label": "C"
+              },
+              {
+                "x": 0.8,
+                "y": 2.4,
+                "label": "D"
+              }
+            ]
+          },
+          {
+            "kind": "segment",
+            "x1": 2.6,
+            "y1": 4.2,
+            "x2": 2.6,
+            "y2": 0.4,
+            "dashed": true,
+            "color": "coral"
+          },
+          {
+            "kind": "segment",
+            "x1": 0.8,
+            "y1": 2.4,
+            "x2": 4.4,
+            "y2": 2.4,
+            "dashed": true,
+            "color": "coral"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "theorem",
+      "title": "Interior angle sum and exterior angles",
+      "body": "The sum of the interior angles of a polygon with n sides is $(n - 2) \\times 180^\\circ$.\n\nThe exterior angles, one at each vertex, always add to $360^\\circ$, no matter how many sides there are. An exterior angle is formed by extending one side of the polygon. The interior angle and the exterior angle at the same vertex form a linear pair, so they add to $180^\\circ$.",
+      "figure": {
+        "type": "geometry",
+        "caption": "An interior angle and its exterior angle form a linear pair, so they add to $180^\\circ$.",
+        "shapes": [
+          {
+            "kind": "polygon",
+            "color": "navy",
+            "vertices": [
+              {
+                "x": 0.8,
+                "y": 0.8,
+                "label": "A"
+              },
+              {
+                "x": 4.2,
+                "y": 0.8,
+                "label": "B"
+              },
+              {
+                "x": 4.8,
+                "y": 3.0,
+                "label": "C"
+              },
+              {
+                "x": 2.4,
+                "y": 4.0,
+                "label": "D"
+              },
+              {
+                "x": 0.4,
+                "y": 2.6,
+                "label": "E"
+              }
+            ]
+          },
+          {
+            "kind": "ray",
+            "x1": 4.2,
+            "y1": 0.8,
+            "x2": 6.4,
+            "y2": 0.8,
+            "color": "coral"
+          },
+          {
+            "kind": "label",
+            "x": 5.4,
+            "y": 1.6,
+            "label": "exterior",
+            "color": "coral"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "proof",
+      "title": "Proof of the interior angle sum",
+      "body": "From one vertex of a convex polygon, draw every diagonal that starts there. A convex polygon has no interior angle greater than $180^\\circ$, and every diagonal stays inside the polygon.\n\nThose diagonals cut the polygon into $n - 2$ triangles. A quadrilateral gives 2 triangles. A pentagon gives 3 triangles. A hexagon gives 4 triangles.\n\nEach triangle contributes $180^\\circ$, because the three interior angles of a triangle add to $180^\\circ$. The interior angles of the triangles together make the interior angles of the polygon. So the sum is $(n - 2) \\times 180^\\circ$.",
+      "figure": {
+        "type": "geometry",
+        "caption": "Diagonals from one vertex cut a pentagon into 3 triangles.",
+        "shapes": [
+          {
+            "kind": "polygon",
+            "fill": true,
+            "color": "navy",
+            "vertices": [
+              {
+                "x": 2.6,
+                "y": 4.2,
+                "label": "A"
+              },
+              {
+                "x": 0.4,
+                "y": 2.4,
+                "label": "B"
+              },
+              {
+                "x": 1.2,
+                "y": 0.5,
+                "label": "C"
+              },
+              {
+                "x": 4.0,
+                "y": 0.5,
+                "label": "D"
+              },
+              {
+                "x": 4.8,
+                "y": 2.4,
+                "label": "E"
+              }
+            ]
+          },
+          {
+            "kind": "segment",
+            "x1": 2.6,
+            "y1": 4.2,
+            "x2": 1.2,
+            "y2": 0.5,
+            "dashed": true,
+            "color": "coral"
+          },
+          {
+            "kind": "segment",
+            "x1": 2.6,
+            "y1": 4.2,
+            "x2": 4.0,
+            "y2": 0.5,
+            "dashed": true,
+            "color": "coral"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "property",
+      "title": "Regular polygon angles",
+      "body": "A regular polygon has all interior angles equal, so each interior angle equals the interior sum divided by n. That measure is $\\frac{(n - 2) \\times 180^\\circ}{n}$.\n\nEach exterior angle of a regular polygon is $\\frac{360^\\circ}{n}$, because the exterior angles share $360^\\circ$ equally. You can also find one exterior angle by subtracting one interior angle from $180^\\circ$."
+    },
+    {
+      "kind": "note",
+      "title": "How to use these facts",
+      "body": "If you know n, you can find the interior sum, and if the polygon is regular you can find one interior angle and one exterior angle. If you know one interior angle of a regular polygon, find the matching exterior angle first: $180^\\circ$ minus that interior angle. Then divide $360^\\circ$ by that exterior angle to get n.\n\nCheck your work with the interior-sum formula. For n sides, $\\frac{(n - 2) \\times 180^\\circ}{n}$ must return the given interior angle."
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-86",
+      "title": "Example 86. Sides of a regular polygon from one interior angle",
+      "prompt": "Each interior angle of a regular polygon measures 156°. How many sides does it have?",
+      "steps": [
+        "One exterior angle is $180^\\circ - 156^\\circ = 24^\\circ$, because an interior angle and its exterior angle are a linear pair.",
+        "The exterior angles add to $360^\\circ$, and they are equal, so the number of sides is $\\frac{360}{24} = 15$.",
+        "Check: $\\frac{(15 - 2) \\times 180}{15} = 13 \\times 12 = 156$."
+      ],
+      "answer": "15 sides",
+      "figure": {
+        "type": "geometry",
+        "caption": "An interior angle of $156^\\circ$ and its exterior angle make a straight line.",
+        "shapes": [
+          {
+            "kind": "polygon",
+            "color": "navy",
+            "vertices": [
+              {
+                "x": 1.0,
+                "y": 0.8
+              },
+              {
+                "x": 4.0,
+                "y": 0.8,
+                "label": "156°"
+              },
+              {
+                "x": 4.6,
+                "y": 3.2
+              },
+              {
+                "x": 0.6,
+                "y": 3.0
+              }
+            ]
+          },
+          {
+            "kind": "ray",
+            "x1": 4.0,
+            "y1": 0.8,
+            "x2": 6.2,
+            "y2": 0.8,
+            "color": "coral"
+          },
+          {
+            "kind": "label",
+            "x": 5.2,
+            "y": 1.7,
+            "label": "exterior",
+            "color": "coral"
+          }
+        ]
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "Which statement is true of every parallelogram?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "All four sides are equal."
+        },
+        {
+          "id": "b",
+          "text": "All four angles are right angles."
+        },
+        {
+          "id": "c",
+          "text": "The diagonals are equal."
+        },
+        {
+          "id": "d",
+          "text": "Opposite sides are equal."
+        }
+      ],
+      "answerId": "d",
+      "explanation": "A parallelogram has both pairs of opposite sides parallel. Then opposite sides are equal, opposite angles are equal, consecutive angles add to $180^\\circ$, and the diagonals bisect each other. All four sides equal would make it a rhombus. All four right angles would make it a rectangle. Equal diagonals belong to a rectangle, not to every parallelogram. So the true statement is that opposite sides are equal."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "What is the sum of the interior angles of a hexagon?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$540^\\circ$"
+        },
+        {
+          "id": "b",
+          "text": "$720^\\circ$"
+        },
+        {
+          "id": "c",
+          "text": "$900^\\circ$"
+        },
+        {
+          "id": "d",
+          "text": "$1080^\\circ$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "A hexagon has $n = 6$ sides. The interior sum is $(n - 2) \\times 180^\\circ = (6 - 2) \\times 180^\\circ = 4 \\times 180^\\circ = 720^\\circ$. The choice $540^\\circ$ is the sum for a pentagon. The choice $900^\\circ$ uses $n - 1$ instead of $n - 2$. The choice $1080^\\circ$ is the sum for an octagon."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "A regular polygon has 9 sides. What is the measure of one exterior angle?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$40^\\circ$"
+        },
+        {
+          "id": "b",
+          "text": "$140^\\circ$"
+        },
+        {
+          "id": "c",
+          "text": "$20^\\circ$"
+        },
+        {
+          "id": "d",
+          "text": "$45^\\circ$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "The exterior angles of any polygon add to $360^\\circ$. A regular 9-gon has equal exterior angles, so each one is $\\frac{360^\\circ}{9} = 40^\\circ$. The choice $140^\\circ$ is one interior angle, because $180^\\circ - 40^\\circ = 140^\\circ$. The choice $20^\\circ$ halves the exterior angle. The choice $45^\\circ$ would be the exterior angle of a regular octagon."
+    },
+    {
+      "id": "q9",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "What is the sum of the interior angles of a pentagon?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$360^\\circ$"
+        },
+        {
+          "id": "b",
+          "text": "$540^\\circ$"
+        },
+        {
+          "id": "c",
+          "text": "$720^\\circ$"
+        },
+        {
+          "id": "d",
+          "text": "$900^\\circ$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "The interior angle sum of a polygon with $n$ sides is $(n - 2) \\times 180^\\circ$. A pentagon has $5$ sides, so $(5 - 2) \\times 180^\\circ = 3 \\times 180^\\circ = 540^\\circ$. The sum $360^\\circ$ is the exterior angle sum, not the interior sum."
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "In parallelogram $ABCD$, angle $A$ measures $68^\\circ$. What is the measure of angle $B$, the consecutive angle?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$68^\\circ$"
+        },
+        {
+          "id": "b",
+          "text": "$22^\\circ$"
+        },
+        {
+          "id": "c",
+          "text": "$112^\\circ$"
+        },
+        {
+          "id": "d",
+          "text": "$292^\\circ$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "In a parallelogram, consecutive angles add to $180^\\circ$. So angle $B = 180^\\circ - 68^\\circ = 112^\\circ$. The choice $68^\\circ$ treats consecutive angles as equal, but equal angles are the opposite angles. The choice $22^\\circ$ subtracts from $90^\\circ$. The choice $292^\\circ$ adds to $360^\\circ$ instead of $180^\\circ$."
+    },
+    {
+      "id": "q5",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "A school courtyard is a regular octagon. Each interior angle of a regular octagon is which measure?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$108^\\circ$"
+        },
+        {
+          "id": "b",
+          "text": "$120^\\circ$"
+        },
+        {
+          "id": "c",
+          "text": "$45^\\circ$"
+        },
+        {
+          "id": "d",
+          "text": "$135^\\circ$"
+        }
+      ],
+      "answerId": "d",
+      "explanation": "An octagon has $n = 8$ sides. The interior sum is $(8 - 2) \\times 180^\\circ = 6 \\times 180^\\circ = 1080^\\circ$. Each interior angle of a regular octagon is $\\frac{1080^\\circ}{8} = 135^\\circ$. You can also find the exterior angle $\\frac{360^\\circ}{8} = 45^\\circ$, then $180^\\circ - 45^\\circ = 135^\\circ$. The choice $108^\\circ$ is one interior angle of a regular pentagon. The choice $120^\\circ$ is one interior angle of a regular hexagon. The choice $45^\\circ$ is the exterior angle, not the interior angle."
+    },
+    {
+      "id": "q6",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "Which figure must have perpendicular diagonals?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "every rectangle"
+        },
+        {
+          "id": "b",
+          "text": "every rhombus"
+        },
+        {
+          "id": "c",
+          "text": "every parallelogram"
+        },
+        {
+          "id": "d",
+          "text": "every trapezoid"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "A rhombus is a parallelogram with all sides equal. Its diagonals are perpendicular. A rectangle has equal diagonals, but those diagonals are perpendicular only when the rectangle is a square. A parallelogram that is not a rhombus does not have to have perpendicular diagonals. A trapezoid has exactly one pair of parallel sides, and its diagonals are not required to be perpendicular."
+    },
+    {
+      "id": "q10",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "In parallelogram $ABCD$, angle $A$ measures $115^\\circ$. What is the measure of angle $C$, the opposite angle?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$65^\\circ$"
+        },
+        {
+          "id": "b",
+          "text": "$75^\\circ$"
+        },
+        {
+          "id": "c",
+          "text": "$115^\\circ$"
+        },
+        {
+          "id": "d",
+          "text": "$245^\\circ$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "Opposite angles of a parallelogram are equal, so angle $C$ measures $115^\\circ$. Consecutive angles are supplementary: $180^\\circ - 115^\\circ = 65^\\circ$, but angle $C$ is opposite angle $A$, not consecutive."
+    },
+    {
+      "id": "q7",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "Each interior angle of a regular polygon measures $140^\\circ$. How many sides does the polygon have?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "An interior angle and its exterior angle form a linear pair, so one exterior angle is $180^\\circ - 140^\\circ = 40^\\circ$. The exterior angles add to $360^\\circ$ and they are equal, so the number of sides is $\\frac{360}{40} = 9$. Check with the interior formula: $\\frac{(9 - 2) \\times 180^\\circ}{9} = \\frac{7 \\times 180^\\circ}{9} = 140^\\circ$. An 8-sided regular polygon has interior angles of $135^\\circ$. A 10-sided regular polygon has interior angles of $144^\\circ$. A 7-sided regular polygon has interior angles of about $128.6^\\circ$."
+    },
+    {
+      "id": "q8",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "A convex polygon has interior angle sum $1620^\\circ$. How many triangles are formed when you draw every diagonal from one vertex?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "The interior sum is $(n - 2) \\times 180^\\circ = 1620^\\circ$. Divide: $n - 2 = \\frac{1620}{180} = 9$, so $n = 11$. From one vertex, the diagonals cut the polygon into $n - 2$ triangles, which is 9 triangles. The question asks for the number of triangles, which is $n - 2 = 9$, not the number of sides. The choice 11 is the number of sides. The choice 8 forgets that a triangle already counts as one piece after the last diagonal. The choice 7 uses $n - 4$."
+    },
+    {
+      "id": "q11",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "Each exterior angle of a regular polygon measures $24^\\circ$. How many sides does the polygon have?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$12$"
+        },
+        {
+          "id": "b",
+          "text": "$15$"
+        },
+        {
+          "id": "c",
+          "text": "$18$"
+        },
+        {
+          "id": "d",
+          "text": "$24$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "The exterior angles of a polygon add to $360^\\circ$. A regular polygon has equal exterior angles, so the number of sides is $\\frac{360}{24} = 15$. The choice $12$ uses $\\frac{360}{30}$ or confuses this with a different angle. $24$ is the angle measure, not the number of sides."
+    },
+    {
+      "id": "q12",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "A convex polygon has $11$ sides. How many triangles are formed when you draw every diagonal from one vertex?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$8$"
+        },
+        {
+          "id": "b",
+          "text": "$9$"
+        },
+        {
+          "id": "c",
+          "text": "$10$"
+        },
+        {
+          "id": "d",
+          "text": "$11$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "From one vertex of an $n$-gon you can draw diagonals to $n - 3$ other vertices, and those diagonals cut the polygon into $n - 2$ triangles. For $n = 11$, the number of triangles is $11 - 2 = 9$. The interior angle sum is $9 \\times 180^\\circ$, which matches those $9$ triangles."
+    }
+  ]
+}

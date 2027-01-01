@@ -1,0 +1,362 @@
+{
+  "id": "units-conversions",
+  "number": 16,
+  "title": "Units of measure and conversions",
+  "unitId": "ratios-percent",
+  "summary": "A measurement is a number written together with its unit. You will use customary and metric facts for length, weight or mass, capacity, time, and money, and you will convert with factors equal to 1, including square and cubic units.",
+  "estimatedMinutes": 35,
+  "objectives": [
+    "Name the customary and metric unit facts for length, weight or mass, capacity, time, and money.",
+    "Convert a measurement by multiplying by a conversion factor equal to 1, including two-step conversions.",
+    "Convert square units and cubic units, and add measurements only after they use the same unit."
+  ],
+  "theory": [
+    {
+      "kind": "definition",
+      "title": "Unit of measure and measurement",
+      "body": "A **unit of measure** is a fixed amount used to measure a physical quantity. A **measurement** is a number written together with its unit. The number counts how many of those units there are. In the physical world, a bare number does not name an amount. The number $5$ alone does not say whether the amount is $5$ inches, $5$ pounds, or $5$ hours. The measurement $5$ inches names a length."
+    },
+    {
+      "kind": "definition",
+      "title": "Customary length",
+      "body": "The customary length units are the inch (in), the foot (ft), the yard (yd), and the mile (mi). $12$ inches $= 1$ foot. $3$ feet $= 1$ yard. $5,280$ feet $= 1$ mile."
+    },
+    {
+      "kind": "definition",
+      "title": "Metric length",
+      "body": "The metric length units are the millimeter (mm), the centimeter (cm), the meter (m), and the kilometer (km). The prefix milli means one thousandth, centi means one hundredth, and kilo means one thousand. So $1$ meter $= 1,000$ millimeters, $1$ meter $= 100$ centimeters, and $1$ kilometer $= 1,000$ meters. Also, $10$ millimeters $= 1$ centimeter."
+    },
+    {
+      "kind": "definition",
+      "title": "Customary weight and metric mass",
+      "body": "The customary weight units are the ounce (oz), the pound (lb), and the ton. $16$ ounces $= 1$ pound. $2,000$ pounds $= 1$ ton.\n\nThe metric mass units are the gram (g) and the kilogram (kg). $1,000$ grams $= 1$ kilogram. A problem that says \"weight\" and uses grams is using these units."
+    },
+    {
+      "kind": "definition",
+      "title": "Customary and metric capacity",
+      "body": "Customary capacity is the space a liquid fills. The units are the fluid ounce (fl oz), the cup (c), the pint (pt), the quart (qt), and the gallon (gal). $8$ fluid ounces $= 1$ cup. $2$ cups $= 1$ pint. $2$ pints $= 1$ quart. $4$ quarts $= 1$ gallon.\n\nMetric capacity: $1,000$ milliliters (mL) $= 1$ liter (L)."
+    },
+    {
+      "kind": "definition",
+      "title": "Time and money",
+      "body": "Time: $60$ seconds $= 1$ minute. $60$ minutes $= 1$ hour. $24$ hours $= 1$ day.\n\nMoney: $100$ cents $= 1$ dollar."
+    },
+    {
+      "kind": "property",
+      "title": "Conversion factor",
+      "body": "A **conversion factor** is a fraction equal to $1$. The top and the bottom name the same amount in two units. Because $12$ inches $= 1$ foot, both $\\frac{12\\text{ inches}}{1\\text{ foot}}$ and $\\frac{1\\text{ foot}}{12\\text{ inches}}$ equal $1$. Multiplying by $1$ does not change the amount. It changes the unit.\n\nWrite the measurement you have. Multiply by the conversion factor whose bottom unit is the unit you have. That unit stands on the top of the measurement and on the bottom of the factor, so cut that pair, the way a shared factor is cut from a fraction. The unit that remains is the unit on the top of the factor. If one factor does not finish the job, multiply by the next conversion factor in the same way."
+    },
+    {
+      "kind": "property",
+      "title": "Area and volume conversions",
+      "body": "Area uses **square units**. A square foot is a square with each side $1$ foot long. Because $1$ foot $= 12$ inches, that square is $12$ inches on each side, and $12 \\times 12 = 144$. So $1$ square foot $= 144$ square inches.\n\nVolume uses **cubic units**. A cubic yard is a cube with each edge $1$ yard long. Because $1$ yard $= 3$ feet, each edge is $3$ feet, and $3 \\times 3 \\times 3 = 27$. So $1$ cubic yard $= 27$ cubic feet. The length factor is used once for length, twice for area, and three times for volume."
+    },
+    {
+      "kind": "property",
+      "title": "Adding measurements",
+      "body": "Measurements add only when they are written in the same unit. This holds for lengths, weights, capacities, times, and amounts of money. The sum $2 + 8$ does not name a length when one measurement is in feet and the other is in inches. Convert one measurement so that both use the same unit, then add."
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-34",
+      "title": "Example 34. Convert 7 feet to inches",
+      "prompt": "Convert $7$ feet to inches.",
+      "steps": [
+        "The measurement is $7$ feet. The unit wanted is inches. The fact $12$ inches $= 1$ foot gives the factor $\\frac{12\\text{ inches}}{1\\text{ foot}}$, which equals $1$.",
+        "Multiply: $7\\text{ feet} \\times \\frac{12\\text{ inches}}{1\\text{ foot}}$.",
+        "The unit foot stands on the top and on the bottom. Cut that pair. Left: $7 \\times 12$ inches $= 84$ inches.",
+        "Check: $7 \\times 12 = 84$."
+      ],
+      "answer": "$84$ inches"
+    },
+    {
+      "id": "ex-35",
+      "title": "Example 35. Total length of two boards",
+      "prompt": "One board is $2$ feet long. A second board is $8$ inches long. Find the total length.",
+      "steps": [
+        "The lengths are not in the same unit. Feet and inches cannot be added as they stand. The sum $2 + 8$ does not name a length.",
+        "Change $2$ feet into inches, using the fact $12$ inches $= 1$ foot. Multiply: $2\\text{ feet} \\times \\frac{12\\text{ inches}}{1\\text{ foot}}$.",
+        "The unit foot stands on the top and on the bottom. Cut that pair. Left: $2 \\times 12$ inches $= 24$ inches.",
+        "Both lengths are now in inches. Add: $24$ inches $+ 8$ inches $= 32$ inches.",
+        "Check: $24$ inches is the $2$ feet already converted, and $24 + 8 = 32$."
+      ],
+      "answer": "$32$ inches"
+    },
+    {
+      "id": "ex-36",
+      "title": "Example 36. Convert 3,500 meters to kilometers",
+      "prompt": "Convert $3,500$ meters to kilometers.",
+      "steps": [
+        "The fact $1$ kilometer $= 1,000$ meters gives the factor $\\frac{1\\text{ kilometer}}{1,000\\text{ meters}}$. The bottom is meters, which is the unit you have.",
+        "Multiply: $3,500\\text{ meters} \\times \\frac{1\\text{ kilometer}}{1,000\\text{ meters}}$.",
+        "Cut the unit meters from the top and the bottom. Left: $\\frac{3,500}{1,000}$ kilometers.",
+        "$\\frac{3,500}{1,000} = \\frac{35}{10} = \\frac{7}{2} = 3\\frac{1}{2}$."
+      ],
+      "answer": "$3\\frac{1}{2}$ kilometers"
+    },
+    {
+      "id": "ex-37",
+      "title": "Example 37. Convert 5 yards to inches",
+      "prompt": "Convert $5$ yards to inches.",
+      "steps": [
+        "There is no single fact in the list that connects yards directly to inches. Go by way of feet. First use $3$ feet $= 1$ yard. Then use $12$ inches $= 1$ foot.",
+        "$5\\text{ yards} \\times \\frac{3\\text{ feet}}{1\\text{ yard}} = 15$. The yards are cut, and the unit left is feet.",
+        "$15\\text{ feet} \\times \\frac{12\\text{ inches}}{1\\text{ foot}} = 180$. The feet are cut, and the unit left is inches.",
+        "Check the number: $5 \\times 3 \\times 12 = 15 \\times 12 = 180$."
+      ],
+      "answer": "$180$ inches"
+    },
+    {
+      "id": "ex-38",
+      "title": "Example 38. Convert 3 quarts to cups",
+      "prompt": "Convert $3$ quarts to cups.",
+      "steps": [
+        "The list connects quarts to pints, and pints to cups. First use $2$ pints $= 1$ quart. Then use $2$ cups $= 1$ pint.",
+        "$3\\text{ quarts} \\times \\frac{2\\text{ pints}}{1\\text{ quart}} = 6$. The quarts are cut, and the unit left is pints.",
+        "$6\\text{ pints} \\times \\frac{2\\text{ cups}}{1\\text{ pint}} = 12$. The pints are cut, and the unit left is cups.",
+        "Check: $3 \\times 2 \\times 2 = 12$."
+      ],
+      "answer": "$12$ cups"
+    },
+    {
+      "id": "ex-39",
+      "title": "Example 39. Convert 3 pounds to ounces",
+      "prompt": "Convert $3$ pounds to ounces.",
+      "steps": [
+        "The fact $16$ ounces $= 1$ pound gives the factor $\\frac{16\\text{ ounces}}{1\\text{ pound}}$.",
+        "$3\\text{ pounds} \\times \\frac{16\\text{ ounces}}{1\\text{ pound}} = 48$. The pounds are cut, and the unit left is ounces.",
+        "Check: $3 \\times 16 = 48$."
+      ],
+      "answer": "$48$ ounces"
+    },
+    {
+      "id": "ex-40",
+      "title": "Example 40. Convert 135 minutes to hours and minutes",
+      "prompt": "Convert $135$ minutes to hours and minutes.",
+      "steps": [
+        "The fact $60$ minutes $= 1$ hour gives the factor $\\frac{1\\text{ hour}}{60\\text{ minutes}}$.",
+        "$135\\text{ minutes} \\times \\frac{1\\text{ hour}}{60\\text{ minutes}} = \\frac{135}{60}$ hours. Cut the minutes.",
+        "$\\frac{135}{60} = \\frac{27}{12} = \\frac{9}{4}$. And $\\frac{9}{4} = 2\\frac{1}{4}$, because $4 \\times 2 = 8$ and the remainder is $1$.",
+        "The whole $2$ is $2$ hours. The fraction $\\frac{1}{4}$ is a fraction of an hour. $\\frac{1}{4}$ of $60$ minutes is $15$ minutes."
+      ],
+      "answer": "$2$ hours and $15$ minutes"
+    },
+    {
+      "id": "ex-41",
+      "title": "Example 41. Convert 350 cents to dollars",
+      "prompt": "Convert $350$ cents to dollars.",
+      "steps": [
+        "The fact $100$ cents $= 1$ dollar gives the factor $\\frac{1\\text{ dollar}}{100\\text{ cents}}$.",
+        "$350\\text{ cents} \\times \\frac{1\\text{ dollar}}{100\\text{ cents}} = \\frac{350}{100}$ dollars.",
+        "$\\frac{350}{100} = \\frac{35}{10} = \\frac{7}{2} = 3\\frac{1}{2}$."
+      ],
+      "answer": "$3\\frac{1}{2}$ dollars"
+    },
+    {
+      "id": "ex-42",
+      "title": "Example 42. Convert 3 square feet to square inches",
+      "prompt": "Convert $3$ square feet to square inches.",
+      "steps": [
+        "Area uses the length factor twice. $1$ foot $= 12$ inches, so a square that is $1$ foot on each side is $12$ inches by $12$ inches. $12 \\times 12 = 144$. So $1$ square foot $= 144$ square inches.",
+        "The factor is $\\frac{144\\text{ square inches}}{1\\text{ square foot}}$, and it equals $1$.",
+        "$3\\text{ square feet} \\times \\frac{144\\text{ square inches}}{1\\text{ square foot}} = 432$. The unit left is square inches.",
+        "Check: $3 \\times 144 = 3 \\times 100 + 3 \\times 40 + 3 \\times 4 = 300 + 120 + 12 = 432$."
+      ],
+      "answer": "$432$ square inches"
+    },
+    {
+      "id": "ex-43",
+      "title": "Example 43. Convert 2 cubic yards to cubic feet",
+      "prompt": "Convert $2$ cubic yards to cubic feet.",
+      "steps": [
+        "Volume uses the length factor three times. $1$ yard $= 3$ feet, so a cube that is $1$ yard on each edge is $3$ feet by $3$ feet by $3$ feet. $3 \\times 3 \\times 3 = 27$. So $1$ cubic yard $= 27$ cubic feet.",
+        "$2\\text{ cubic yards} \\times \\frac{27\\text{ cubic feet}}{1\\text{ cubic yard}} = 54$. The unit left is cubic feet.",
+        "Check: $2 \\times 27 = 54$."
+      ],
+      "answer": "$54$ cubic feet"
+    },
+    {
+      "id": "ex-44",
+      "title": "Example 44. Convert 10 inches to centimeters",
+      "prompt": "A problem states that $1$ inch $= 2.54$ centimeters. Convert $10$ inches to centimeters.",
+      "steps": [
+        "$2.54 = \\frac{254}{100}$, so $1$ inch $= \\frac{254}{100}$ centimeters. The same fact says $100$ inches $= 254$ centimeters. The factor $\\frac{254\\text{ centimeters}}{100\\text{ inches}}$ equals $1$.",
+        "$10\\text{ inches} \\times \\frac{254\\text{ centimeters}}{100\\text{ inches}} = \\frac{2,540}{100}$. The inches are cut, and the unit left is centimeters.",
+        "$\\frac{2,540}{100} = \\frac{254}{10} = 25.4$.",
+        "Check: $10 \\times 2.54 = 25.4$."
+      ],
+      "answer": "$25.4$ centimeters"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "How many inches are in $4$ feet?",
+      "choices": [
+        { "id": "a", "text": "$16$ inches" },
+        { "id": "b", "text": "$48$ inches" },
+        { "id": "c", "text": "$12$ inches" },
+        { "id": "d", "text": "$36$ inches" }
+      ],
+      "answerId": "b",
+      "explanation": "The fact is $12$ inches $= 1$ foot. Multiply: $4\\text{ feet} \\times \\frac{12\\text{ inches}}{1\\text{ foot}} = 48$ inches. Using $3$ feet $= 1$ yard would convert to yards, not inches. Using $16$ would mix in the ounce-pound fact."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "How many grams are in $2$ kilograms?",
+      "choices": [
+        { "id": "a", "text": "$200$ grams" },
+        { "id": "b", "text": "$20$ grams" },
+        { "id": "c", "text": "$2,000$ grams" },
+        { "id": "d", "text": "$1,000$ grams" }
+      ],
+      "answerId": "c",
+      "explanation": "The fact is $1,000$ grams $= 1$ kilogram. Then $2\\text{ kilograms} \\times \\frac{1,000\\text{ grams}}{1\\text{ kilogram}} = 2,000$ grams."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "How many minutes are in $3$ hours?",
+      "choices": [
+        { "id": "a", "text": "$180$ minutes" },
+        { "id": "b", "text": "$120$ minutes" },
+        { "id": "c", "text": "$90$ minutes" },
+        { "id": "d", "text": "$60$ minutes" }
+      ],
+      "answerId": "a",
+      "explanation": "The fact is $60$ minutes $= 1$ hour. Then $3\\text{ hours} \\times \\frac{60\\text{ minutes}}{1\\text{ hour}} = 180$ minutes."
+    },
+    {
+      "id": "q9",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "How many centimeters are in $3$ meters?",
+      "choices": [
+        { "id": "a", "text": "$30$ centimeters" },
+        { "id": "b", "text": "$300$ centimeters" },
+        { "id": "c", "text": "$3{,}000$ centimeters" },
+        { "id": "d", "text": "$0.03$ centimeters" }
+      ],
+      "answerId": "b",
+      "explanation": "The fact is $100$ centimeters $= 1$ meter. Then $3\\text{ meters} \\times \\frac{100\\text{ centimeters}}{1\\text{ meter}} = 300$ centimeters. Multiplying by $10$ would convert meters to decimeters, not centimeters."
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "Convert $4$ yards to inches.",
+      "choices": [
+        { "id": "a", "text": "$12$ inches" },
+        { "id": "b", "text": "$48$ inches" },
+        { "id": "c", "text": "$36$ inches" },
+        { "id": "d", "text": "$144$ inches" }
+      ],
+      "answerId": "d",
+      "explanation": "Go by way of feet. First $4\\text{ yards} \\times \\frac{3\\text{ feet}}{1\\text{ yard}} = 12$ feet. Then $12\\text{ feet} \\times \\frac{12\\text{ inches}}{1\\text{ foot}} = 144$ inches. Check: $4 \\times 3 \\times 12 = 144$. Stopping at $12$ feet, or multiplying by $12$ only once, misses the second conversion."
+    },
+    {
+      "id": "q5",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "A ribbon is $3$ feet long. A second ribbon is $10$ inches long. What is the total length?",
+      "choices": [
+        { "id": "a", "text": "$13$ inches" },
+        { "id": "b", "text": "$46$ inches" },
+        { "id": "c", "text": "$36$ inches" },
+        { "id": "d", "text": "$40$ inches" }
+      ],
+      "answerId": "b",
+      "explanation": "Measurements add only in the same unit. Convert $3$ feet to inches: $3 \\times 12 = 36$ inches. Then $36 + 10 = 46$ inches. Adding $3 + 10$ does not name a length."
+    },
+    {
+      "id": "q6",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "Convert $2$ gallons to quarts.",
+      "choices": [
+        { "id": "a", "text": "$4$ quarts" },
+        { "id": "b", "text": "$6$ quarts" },
+        { "id": "c", "text": "$8$ quarts" },
+        { "id": "d", "text": "$16$ quarts" }
+      ],
+      "answerId": "c",
+      "explanation": "The fact is $4$ quarts $= 1$ gallon. Then $2\\text{ gallons} \\times \\frac{4\\text{ quarts}}{1\\text{ gallon}} = 8$ quarts. Using $2$ pints $= 1$ quart would be the wrong fact for gallons to quarts."
+    },
+    {
+      "id": "q8",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "A movie lasts $150$ minutes. How long is the movie in hours and minutes?",
+      "choices": [
+        { "id": "a", "text": "$2$ hours and $30$ minutes" },
+        { "id": "b", "text": "$1$ hour and $50$ minutes" },
+        { "id": "c", "text": "$2$ hours and $50$ minutes" },
+        { "id": "d", "text": "$3$ hours and $10$ minutes" }
+      ],
+      "answerId": "a",
+      "explanation": "$150$ minutes $\\times \\frac{1\\text{ hour}}{60\\text{ minutes}} = \\frac{150}{60} = \\frac{5}{2} = 2\\frac{1}{2}$ hours. The whole $2$ is $2$ hours. Half of $60$ minutes is $30$ minutes. So the movie lasts $2$ hours and $30$ minutes."
+    },
+    {
+      "id": "q7",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "A poster covers $2$ square feet. How many square inches does it cover?",
+      "choices": [
+        { "id": "a", "text": "$24$ square inches" },
+        { "id": "b", "text": "$144$ square inches" },
+        { "id": "c", "text": "$288$ square inches" },
+        { "id": "d", "text": "$1,728$ square inches" }
+      ],
+      "answerId": "c",
+      "explanation": "Area uses the length factor twice. $1$ square foot $= 144$ square inches, because $12 \\times 12 = 144$. Then $2 \\times 144 = 288$ square inches. Multiplying by $12$ only once would treat area like length. $1,728$ would be $12 \\times 144$, which converts $1$ cubic foot, not $2$ square feet."
+    },
+    {
+      "id": "q10",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "A tank holds $3$ gallons. How many pints does it hold?",
+      "choices": [
+        { "id": "a", "text": "$6$ pints" },
+        { "id": "b", "text": "$12$ pints" },
+        { "id": "c", "text": "$24$ pints" },
+        { "id": "d", "text": "$48$ pints" }
+      ],
+      "answerId": "c",
+      "explanation": "Go by way of quarts. $1$ gallon $= 4$ quarts, so $3$ gallons $= 12$ quarts. $1$ quart $= 2$ pints, so $12$ quarts $= 24$ pints. The choice $12$ pints stops after converting gallons to quarts and then treats quarts as pints."
+    },
+    {
+      "id": "q11",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "A rug covers $3$ square yards. How many square feet does it cover?",
+      "choices": [
+        { "id": "a", "text": "$9$ square feet" },
+        { "id": "b", "text": "$18$ square feet" },
+        { "id": "c", "text": "$27$ square feet" },
+        { "id": "d", "text": "$36$ square feet" }
+      ],
+      "answerId": "c",
+      "explanation": "Area uses the length factor twice. $1$ yard $= 3$ feet, so $1$ square yard $= 3 \\times 3 = 9$ square feet. Then $3 \\times 9 = 27$ square feet. Multiplying by $3$ only once would treat area like length and give $9$ square feet."
+    },
+    {
+      "id": "q12",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "A board is $2$ yards $1$ foot long. A second board is $18$ inches long. What is the total length in inches?",
+      "choices": [
+        { "id": "a", "text": "$21$ inches" },
+        { "id": "b", "text": "$84$ inches" },
+        { "id": "c", "text": "$102$ inches" },
+        { "id": "d", "text": "$96$ inches" }
+      ],
+      "answerId": "c",
+      "explanation": "Convert to inches. $1$ yard $= 36$ inches, so $2$ yards $= 72$ inches. $1$ foot $= 12$ inches, so the first board is $72 + 12 = 84$ inches. Add the second board: $84 + 18 = 102$ inches. Adding $2 + 1 + 18 = 21$ mixes units. $84$ inches is only the first board."
+    }
+  ]
+}

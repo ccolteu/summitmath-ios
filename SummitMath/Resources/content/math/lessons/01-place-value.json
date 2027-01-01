@@ -1,0 +1,226 @@
+{
+  "id": "place-value",
+  "number": 1,
+  "title": "Digits, Place Value, and the Equals Sign",
+  "unitId": "number-sense",
+  "summary": "A digit is one of the ten symbols 0 through 9, and its place in a numeral tells its value. Each place is worth ten times the place on its right. The equals sign says two amounts are the same, and a statement with an equals sign is an equation.",
+  "estimatedMinutes": 12,
+  "objectives": [
+    "Name the digits and tell a digit, a whole number, and a numeral apart.",
+    "Find the place and the value of each digit in a whole number.",
+    "Use the fact that each place is worth ten times the place on its right.",
+    "Decide whether a statement with an equals sign is a true or false equation."
+  ],
+  "theory": [
+    {
+      "kind": "definition",
+      "title": "Digit, whole number, and numeral",
+      "body": "A **digit** is one of the ten symbols $0$, $1$, $2$, $3$, $4$, $5$, $6$, $7$, $8$, and $9$.\n\nA **whole number** is a number you can write with digits and no fraction and no sign in front: $0$, $1$, $2$, $3$, and so on.\n\nA **numeral** is the way a number is written. The number seven can be written as the numeral $7$."
+    },
+    {
+      "kind": "definition",
+      "title": "Place value",
+      "body": "The **place** of a digit is its position in the numeral. The place tells the value of that digit.\n\nFrom the right, the first place is ones, then tens, then hundreds, then thousands, then ten thousands, and so on. Each place is worth ten times the place on its right.\n\nSo a digit $d$ in the ones place has value $d \\times 1$. In the tens place it has value $d \\times 10$. In the hundreds place it has value $d \\times 100$. In the thousands place it has value $d \\times 1{,}000$. The pattern continues: ten thousands, hundred thousands, millions, and so on."
+    },
+    {
+      "kind": "definition",
+      "title": "The equals sign and an equation",
+      "body": "The sign $=$ is read “equals.” It means the amount on the left is the same amount as the amount on the right.\n\n$4 + 1 = 5$ is a true statement. $4 + 1 = 6$ is a false statement.\n\nA statement with an equals sign is called an **equation**. An equation can be true or false. The equals sign is a claim that the two sides name the same amount."
+    },
+    {
+      "kind": "note",
+      "title": "A zero still holds a place",
+      "body": "A $0$ in a numeral still occupies a place. In $3{,}408$, the $0$ is in the tens place. Its value is $0 \\times 10 = 0$, but without that $0$ the numeral would be $348$, which is a different number. The $0$ keeps the $3$ in the thousands place and the $4$ in the hundreds place."
+    },
+    {
+      "kind": "text",
+      "title": "How to find each digit’s value",
+      "body": "To find the value of each digit, name the place, then multiply the digit by the value of that place. Then add the place values. The sum should equal the original number. That check shows you named the places correctly."
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "title": "What is the value of each digit in 3,408?",
+      "prompt": "What is the value of each digit in $3{,}408$?",
+      "steps": [
+        "The $3$ is in the thousands place: $3 \\times 1{,}000 = 3{,}000$.",
+        "The $4$ is in the hundreds place: $4 \\times 100 = 400$.",
+        "The $0$ is in the tens place: $0 \\times 10 = 0$.",
+        "The $8$ is in the ones place: $8 \\times 1 = 8$.",
+        "Check: $3{,}000 + 400 + 0 + 8 = 3{,}408$."
+      ],
+      "answer": "$3{,}000 + 400 + 8$"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "Which of the following is a digit?",
+      "choices": [
+        { "id": "a", "text": "$12$" },
+        { "id": "b", "text": "$7$" },
+        { "id": "c", "text": "$10$" },
+        { "id": "d", "text": "$100$" }
+      ],
+      "answerId": "b",
+      "explanation": "A digit is one of the ten symbols $0$, $1$, $2$, $3$, $4$, $5$, $6$, $7$, $8$, and $9$. The numeral $7$ uses one of those symbols, so $7$ is a digit. The numerals $12$, $10$, and $100$ each use two or more digits, so they are whole numbers written with more than one digit."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "In the numeral $5{,}062$, what is the value of the digit $5$?",
+      "choices": [
+        { "id": "a", "text": "$5$" },
+        { "id": "b", "text": "$50$" },
+        { "id": "c", "text": "$500$" },
+        { "id": "d", "text": "$5{,}000$" }
+      ],
+      "answerId": "d",
+      "explanation": "From the right, $5{,}062$ has ones $2$, tens $6$, hundreds $0$, and thousands $5$. The $5$ is in the thousands place, so its value is $5 \\times 1{,}000 = 5{,}000$. Choice $a$ treats $5$ as a ones digit. Choice $b$ treats it as a tens digit. Choice $c$ treats it as a hundreds digit."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "Which statement is a true equation?",
+      "choices": [
+        { "id": "a", "text": "$6 + 2 = 9$" },
+        { "id": "b", "text": "$9 - 4 = 6$" },
+        { "id": "c", "text": "$3 \\times 4 = 12$" },
+        { "id": "d", "text": "$8 + 1 = 10$" }
+      ],
+      "answerId": "c",
+      "explanation": "An equation is true when the amount on the left equals the amount on the right. $3 \\times 4 = 12$ is true because both sides name $12$. The other statements are false: $6 + 2 = 8$, $9 - 4 = 5$, and $8 + 1 = 9$."
+    },
+    {
+      "id": "q9",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "Which of the following is a whole number?",
+      "choices": [
+        { "id": "a", "text": "$\\frac{1}{2}$" },
+        { "id": "b", "text": "$0$" },
+        { "id": "c", "text": "$-3$" },
+        { "id": "d", "text": "$2.5$" }
+      ],
+      "answerId": "b",
+      "explanation": "A whole number is a number you can write with digits and no fraction and no sign in front: $0$, $1$, $2$, $3$, and so on. So $0$ is a whole number. $\\frac{1}{2}$ is a fraction, $-3$ has a sign in front, and $2.5$ has a decimal point."
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "A school has $2{,}070$ students. What is the value of the digit $7$ in $2{,}070$?",
+      "choices": [
+        { "id": "a", "text": "$7$" },
+        { "id": "b", "text": "$70$" },
+        { "id": "c", "text": "$700$" },
+        { "id": "d", "text": "$7{,}000$" }
+      ],
+      "answerId": "b",
+      "explanation": "From the right, $2{,}070$ has ones $0$, tens $7$, hundreds $0$, and thousands $2$. The $7$ is in the tens place, so its value is $7 \\times 10 = 70$. Choice $a$ treats $7$ as a ones digit. Choice $c$ treats it as a hundreds digit. Choice $d$ treats it as a thousands digit."
+    },
+    {
+      "id": "q5",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "Which number has a $4$ in the hundreds place and a $0$ in the tens place?",
+      "choices": [
+        { "id": "a", "text": "$4{,}052$" },
+        { "id": "b", "text": "$5{,}402$" },
+        { "id": "c", "text": "$5{,}420$" },
+        { "id": "d", "text": "$5{,}240$" }
+      ],
+      "answerId": "b",
+      "explanation": "In $5{,}402$, from the right: ones $2$, tens $0$, hundreds $4$, thousands $5$. So the $4$ is in the hundreds place and the $0$ is in the tens place. In $4{,}052$ the $4$ is in the thousands place. In $5{,}420$ the $4$ is in the hundreds place, but the tens digit is $2$, not $0$. In $5{,}240$ the $4$ is in the tens place."
+    },
+    {
+      "id": "q6",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "A library has $8{,}305$ books. Which sum shows the value of each nonzero digit in $8{,}305$?",
+      "choices": [
+        { "id": "a", "text": "$8 + 3 + 0 + 5$" },
+        { "id": "b", "text": "$800 + 30 + 5$" },
+        { "id": "c", "text": "$8{,}000 + 300 + 5$" },
+        { "id": "d", "text": "$8{,}000 + 30 + 5$" }
+      ],
+      "answerId": "c",
+      "explanation": "In $8{,}305$, the $8$ is in the thousands place, so its value is $8{,}000$. The $3$ is in the hundreds place, so its value is $300$. The $0$ is in the tens place, so its value is $0$. The $5$ is in the ones place, so its value is $5$. The nonzero values add as $8{,}000 + 300 + 5$. Check: $8{,}000 + 300 + 0 + 5 = 8{,}305$. Choice $a$ adds the digits with no place values. Choice $b$ treats $8$ as hundreds and $3$ as tens. Choice $d$ treats the $3$ as tens instead of hundreds."
+    },
+    {
+      "id": "q10",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "In the numeral $46{,}208$, what is the value of the digit $6$?",
+      "choices": [
+        { "id": "a", "text": "$6$" },
+        { "id": "b", "text": "$60$" },
+        { "id": "c", "text": "$600$" },
+        { "id": "d", "text": "$6{,}000$" }
+      ],
+      "answerId": "d",
+      "explanation": "In $46{,}208$, the digit $6$ is in the thousands place. The thousands place is worth $1{,}000$, so the value of the $6$ is $6 \\times 1{,}000 = 6{,}000$. The choice $600$ treats the $6$ as if it were in the hundreds place."
+    },
+    {
+      "id": "q7",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "A whole number is written with four digits. The thousands digit is $6$, the hundreds digit is $0$, the tens digit is $9$, and the ones digit is $1$. What is the value of the digit in the thousands place, and what is the number?",
+      "choices": [
+        { "id": "a", "text": "The thousands digit has value $6$, and the number is $6{,}091$." },
+        { "id": "b", "text": "The thousands digit has value $6{,}000$, and the number is $6{,}091$." },
+        { "id": "c", "text": "The thousands digit has value $6{,}000$, and the number is $6{,}901$." },
+        { "id": "d", "text": "The thousands digit has value $60$, and the number is $6{,}091$." }
+      ],
+      "answerId": "b",
+      "explanation": "The number is $6{,}091$. The thousands digit is $6$, and each place is worth ten times the place on its right, so the thousands place is worth $1{,}000$. The value of that digit is $6 \\times 1{,}000 = 6{,}000$. Check the place values: $6{,}000 + 0 + 90 + 1 = 6{,}091$. Choice $a$ names the digit instead of its value. Choice $c$ swaps the hundreds and tens digits. Choice $d$ uses the tens-place value for the thousands digit."
+    },
+    {
+      "id": "q8",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "Maya says $4 + 7 = 12$ because she added $4 + 8$ by mistake. Which statement correctly uses the equals sign?",
+      "choices": [
+        { "id": "a", "text": "$4 + 7 = 12$ is true, because Maya wrote an equals sign." },
+        { "id": "b", "text": "$4 + 7 = 11$ is true, and $4 + 7 = 12$ is false." },
+        { "id": "c", "text": "Both $4 + 7 = 11$ and $4 + 7 = 12$ are true, because both use digits." },
+        { "id": "d", "text": "$4 + 7 = 11$ is false, because $11$ is an odd number." }
+      ],
+      "answerId": "b",
+      "explanation": "The equals sign means the amount on the left is the same amount as the amount on the right. $4 + 7 = 11$ is true because both sides name $11$. $4 + 7 = 12$ is false because $11$ and $12$ are different amounts. Writing an equals sign does not make a statement true. Whether a number is odd does not decide whether an equation is true."
+    },
+    {
+      "id": "q11",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "In the numeral $50{,}005$, how many times as great is the value of the first $5$ as the value of the last $5$?",
+      "choices": [
+        { "id": "a", "text": "$10$ times as great" },
+        { "id": "b", "text": "$100$ times as great" },
+        { "id": "c", "text": "$1{,}000$ times as great" },
+        { "id": "d", "text": "$10{,}000$ times as great" }
+      ],
+      "answerId": "d",
+      "explanation": "The first $5$ is in the ten-thousands place, so its value is $50{,}000$. The last $5$ is in the ones place, so its value is $5$. Each place is worth ten times the place on its right, and there are four steps from ones to ten thousands: $10 \\times 10 \\times 10 \\times 10 = 10{,}000$. So $50{,}000$ is $10{,}000$ times as great as $5$. The choice $1{,}000$ counts only three steps."
+    },
+    {
+      "id": "q12",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "Which statement is a false equation?",
+      "choices": [
+        { "id": "a", "text": "$9 - 4 = 5$" },
+        { "id": "b", "text": "$3 \\times 5 = 15$" },
+        { "id": "c", "text": "$8 + 6 = 15$" },
+        { "id": "d", "text": "$12 \\div 3 = 4$" }
+      ],
+      "answerId": "c",
+      "explanation": "An equation is a statement with an equals sign. It is false when the two sides name different amounts. $8 + 6 = 14$, not $15$, so $8 + 6 = 15$ is a false equation. The other three statements are true: $9 - 4 = 5$, $3 \\times 5 = 15$, and $12 \\div 3 = 4$."
+    }
+  ]
+}

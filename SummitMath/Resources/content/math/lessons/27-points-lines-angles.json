@@ -1,0 +1,655 @@
+{
+  "id": "points-lines-angles",
+  "number": 27,
+  "title": "Points, lines, and angles",
+  "unitId": "geometry",
+  "summary": "Geometry begins with points, lines, segments, rays, and planes. You will classify angles, use complementary and supplementary pairs, and prove that vertical angles are equal.",
+  "estimatedMinutes": 22,
+  "objectives": [
+    "Distinguish points, lines, line segments, rays, and planes.",
+    "Classify angles as acute, right, obtuse, or straight, and identify complementary, supplementary, adjacent, and vertical angles.",
+    "Use the vertical angles theorem, including its proof from linear pairs, to find missing angle measures."
+  ],
+  "theory": [
+    {
+      "kind": "definition",
+      "title": "Point, line, segment, ray, and plane",
+      "body": "A **point** marks a location. It has no size. A **line** is straight and goes on without end in both directions. A **line segment** is the piece of a line between two endpoints, including the endpoints. A **ray** has one endpoint and goes on without end in one direction. A **plane** is a flat surface that goes on without end.\n\nA figure drawn on paper is a model of these ideas, not the thing itself: a drawn point has some size, because ink has size.",
+      "figure": {
+        "type": "geometry",
+        "caption": "A point, a line, a segment, and a ray.",
+        "shapes": [
+          {
+            "kind": "point",
+            "x": 1.0,
+            "y": 3.4,
+            "label": "P"
+          },
+          {
+            "kind": "label",
+            "x": 1.0,
+            "y": 2.4,
+            "label": "point"
+          },
+          {
+            "kind": "line",
+            "x1": 3.2,
+            "y1": 3.4,
+            "x2": 6.4,
+            "y2": 3.4,
+            "color": "navy"
+          },
+          {
+            "kind": "label",
+            "x": 4.8,
+            "y": 2.4,
+            "label": "line"
+          },
+          {
+            "kind": "segment",
+            "x1": 1.2,
+            "y1": 1.0,
+            "x2": 3.6,
+            "y2": 1.0,
+            "label": "AB",
+            "color": "teal"
+          },
+          {
+            "kind": "label",
+            "x": 2.4,
+            "y": 0.1,
+            "label": "segment"
+          },
+          {
+            "kind": "ray",
+            "x1": 5.0,
+            "y1": 1.0,
+            "x2": 7.2,
+            "y2": 1.0,
+            "label": "CD",
+            "color": "coral"
+          },
+          {
+            "kind": "label",
+            "x": 6.2,
+            "y": 0.1,
+            "label": "ray"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "definition",
+      "title": "Angles and perpendicular lines",
+      "body": "An **angle** is formed by two rays that share an endpoint. That shared endpoint is the **vertex**. The size of an angle is measured in **degrees**. A full turn is $360^\\circ$. A **right angle** measures $90^\\circ$. It is marked with a small square, not with a curved mark. An **acute angle** measures more than $0^\\circ$ and less than $90^\\circ$. An **obtuse angle** measures more than $90^\\circ$ and less than $180^\\circ$. A **straight angle** measures $180^\\circ$. It is a straight line. **Perpendicular** lines meet at a right angle. The symbol $\\perp$ means perpendicular.",
+      "figure": {
+        "type": "geometry",
+        "caption": "Acute, right, obtuse, and straight angles. A right angle is marked with a square.",
+        "shapes": [
+          {
+            "kind": "angle",
+            "x": 1.2,
+            "y": 3.4,
+            "x1": 3.0,
+            "y1": 3.4,
+            "x2": 2.4,
+            "y2": 4.8,
+            "measure": "40°",
+            "color": "navy"
+          },
+          {
+            "kind": "label",
+            "x": 1.8,
+            "y": 2.6,
+            "label": "acute"
+          },
+          {
+            "kind": "angle",
+            "x": 5.4,
+            "y": 3.4,
+            "x1": 7.2,
+            "y1": 3.4,
+            "x2": 5.4,
+            "y2": 5.2,
+            "rightAngle": true,
+            "measure": "90°",
+            "color": "teal"
+          },
+          {
+            "kind": "label",
+            "x": 6.2,
+            "y": 2.6,
+            "label": "right"
+          },
+          {
+            "kind": "angle",
+            "x": 1.6,
+            "y": 0.8,
+            "x1": 3.4,
+            "y1": 0.8,
+            "x2": 0.6,
+            "y2": 2.0,
+            "measure": "130°",
+            "color": "coral"
+          },
+          {
+            "kind": "label",
+            "x": 1.8,
+            "y": 0.0,
+            "label": "obtuse"
+          },
+          {
+            "kind": "angle",
+            "x": 5.8,
+            "y": 0.8,
+            "x1": 7.6,
+            "y1": 0.8,
+            "x2": 4.0,
+            "y2": 0.8,
+            "measure": "180°",
+            "color": "navy"
+          },
+          {
+            "kind": "label",
+            "x": 5.8,
+            "y": 0.0,
+            "label": "straight"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "definition",
+      "title": "Complementary, supplementary, adjacent, linear pair, and vertical angles",
+      "body": "Two angles are **complementary** when their measures add to $90^\\circ$. They do not have to touch. Two angles are **supplementary** when their measures add to $180^\\circ$. **Adjacent** angles share a vertex and a ray, and their interiors do not overlap. A **linear pair** is two adjacent angles whose non-shared rays form a straight line. A linear pair is supplementary. **Vertical angles** are the opposite angles made when two lines cross.",
+      "figure": {
+        "type": "geometry",
+        "caption": "Adjacent angles share a vertex and a ray. A linear pair sits on a straight line.",
+        "shapes": [
+          {
+            "kind": "ray",
+            "x1": 2.0,
+            "y1": 1.2,
+            "x2": 4.4,
+            "y2": 1.2,
+            "color": "navy"
+          },
+          {
+            "kind": "ray",
+            "x1": 2.0,
+            "y1": 1.2,
+            "x2": 3.4,
+            "y2": 3.2,
+            "color": "navy"
+          },
+          {
+            "kind": "ray",
+            "x1": 2.0,
+            "y1": 1.2,
+            "x2": 0.6,
+            "y2": 2.6,
+            "color": "teal"
+          },
+          {
+            "kind": "label",
+            "x": 3.3,
+            "y": 2.0,
+            "label": "1",
+            "color": "coral"
+          },
+          {
+            "kind": "label",
+            "x": 1.3,
+            "y": 2.2,
+            "label": "2",
+            "color": "coral"
+          },
+          {
+            "kind": "label",
+            "x": 2.0,
+            "y": 0.4,
+            "label": "adjacent"
+          },
+          {
+            "kind": "line",
+            "x1": 6.2,
+            "y1": 1.6,
+            "x2": 10.4,
+            "y2": 1.6,
+            "color": "navy"
+          },
+          {
+            "kind": "ray",
+            "x1": 8.3,
+            "y1": 1.6,
+            "x2": 8.3,
+            "y2": 3.4,
+            "color": "teal"
+          },
+          {
+            "kind": "label",
+            "x": 7.3,
+            "y": 2.3,
+            "label": "3"
+          },
+          {
+            "kind": "label",
+            "x": 9.3,
+            "y": 2.3,
+            "label": "4"
+          },
+          {
+            "kind": "label",
+            "x": 8.3,
+            "y": 0.5,
+            "label": "linear pair"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "theorem",
+      "title": "Vertical angles are equal",
+      "body": "Vertical angles are equal.",
+      "figure": {
+        "type": "geometry",
+        "caption": "Opposite angles at a crossing are vertical angles.",
+        "shapes": [
+          {
+            "kind": "crossing-lines",
+            "labels": [
+              "1",
+              "2",
+              "3",
+              "4"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kind": "proof",
+      "title": "Proof that vertical angles are equal",
+      "body": "Two lines cross and make four angles in order around the point. Call them $1$, $2$, $3$, and $4$, so that $1$ is opposite $3$, and $2$ is opposite $4$. Angles $1$ and $2$ are a linear pair, so they add to $180^\\circ$. Angles $2$ and $3$ are a linear pair, so they add to $180^\\circ$. Therefore angle $1$ and angle $3$ are both equal to $180^\\circ$ minus angle $2$, so they are equal. The same argument shows angle $2$ equals angle $4$.",
+      "figure": {
+        "type": "geometry",
+        "caption": "Angles 1 and 3 are opposite, and angles 2 and 4 are opposite.",
+        "shapes": [
+          {
+            "kind": "crossing-lines",
+            "labels": [
+              "1",
+              "2",
+              "3",
+              "4"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kind": "note",
+      "title": "Reading the crossing-lines diagram",
+      "body": "When two lines cross, the two angles marked $1$ are vertical, and the two angles marked $2$ are vertical. Adjacent angles, such as $1$ and $2$, form a linear pair and add to $180^\\circ$.",
+      "figure": {
+        "type": "geometry",
+        "caption": "The two angles marked 1 are vertical. The two marked 2 are vertical. Adjacent angles add to $180^\\circ$.",
+        "shapes": [
+          {
+            "kind": "crossing-lines",
+            "labels": [
+              "1",
+              "2",
+              "1",
+              "2"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-83",
+      "title": "Example 83. Two lines cross; one angle is $35^\\circ$",
+      "prompt": "Two lines cross. One angle measures $35^\\circ$. Find the other three.",
+      "steps": [
+        "The vertical angle opposite the $35^\\circ$ angle is also $35^\\circ$.",
+        "Each angle next to the $35^\\circ$ angle makes a linear pair with it: $180 - 35 = 145$.",
+        "The two $145^\\circ$ angles are vertical to each other, which checks."
+      ],
+      "answer": "$35^\\circ$, $145^\\circ$, $35^\\circ$, $145^\\circ$",
+      "figure": {
+        "type": "geometry",
+        "caption": "One angle is $35^\\circ$. The other three measures are found from vertical and linear pairs.",
+        "shapes": [
+          {
+            "kind": "crossing-lines",
+            "labels": [
+              "35°",
+              "?",
+              "?",
+              "?"
+            ],
+            "given": "35°",
+            "givenIndex": 1
+          }
+        ]
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "Which figure has one endpoint and goes on without end in one direction?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "A line"
+        },
+        {
+          "id": "b",
+          "text": "A line segment"
+        },
+        {
+          "id": "c",
+          "text": "A ray"
+        },
+        {
+          "id": "d",
+          "text": "A plane"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "A ray has one endpoint and goes on without end in one direction. A line goes on without end in both directions. A line segment has two endpoints. A plane is a flat surface that goes on without end."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "An angle that measures $48^\\circ$ is which type?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Right"
+        },
+        {
+          "id": "b",
+          "text": "Obtuse"
+        },
+        {
+          "id": "c",
+          "text": "Straight"
+        },
+        {
+          "id": "d",
+          "text": "Acute"
+        }
+      ],
+      "answerId": "d",
+      "explanation": "An acute angle measures more than $0^\\circ$ and less than $90^\\circ$. Since $48^\\circ$ is between $0^\\circ$ and $90^\\circ$, the angle is acute. A right angle measures $90^\\circ$. An obtuse angle is greater than $90^\\circ$ and less than $180^\\circ$."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "Two angles are complementary. One measures $27^\\circ$. What is the measure of the other?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$63^\\circ$"
+        },
+        {
+          "id": "b",
+          "text": "$153^\\circ$"
+        },
+        {
+          "id": "c",
+          "text": "$27^\\circ$"
+        },
+        {
+          "id": "d",
+          "text": "$90^\\circ$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "Complementary angles add to $90^\\circ$, so the other angle is $90 - 27 = 63^\\circ$. The measure $153^\\circ$ would be the supplement: $180 - 27 = 153$."
+    },
+    {
+      "id": "q9",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "An angle that measures $90^\\circ$ is which type?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Acute"
+        },
+        {
+          "id": "b",
+          "text": "Right"
+        },
+        {
+          "id": "c",
+          "text": "Obtuse"
+        },
+        {
+          "id": "d",
+          "text": "Straight"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "A right angle measures $90^\\circ$. An acute angle is less than $90^\\circ$. An obtuse angle is greater than $90^\\circ$ and less than $180^\\circ$. A straight angle measures $180^\\circ$."
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "Two lines cross. One angle measures $112^\\circ$. What is the measure of an adjacent angle?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$112^\\circ$"
+        },
+        {
+          "id": "b",
+          "text": "$68^\\circ$"
+        },
+        {
+          "id": "c",
+          "text": "$78^\\circ$"
+        },
+        {
+          "id": "d",
+          "text": "$22^\\circ$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Adjacent angles at a crossing form a linear pair, so they are supplementary: $180 - 112 = 68^\\circ$. The vertical angle opposite $112^\\circ$ is also $112^\\circ$, but an adjacent angle is not the vertical angle. The measure $78^\\circ$ comes from $180 - 112$ computed as $190 - 112$ or from subtracting from $90$ incorrectly as $90 - 12$."
+    },
+    {
+      "id": "q5",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "Which statement about complementary angles is true?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "They must share a vertex and a ray."
+        },
+        {
+          "id": "b",
+          "text": "They always form a linear pair."
+        },
+        {
+          "id": "c",
+          "text": "They add to $90^\\circ$ and do not have to touch."
+        },
+        {
+          "id": "d",
+          "text": "They add to $180^\\circ$."
+        }
+      ],
+      "answerId": "c",
+      "explanation": "Two angles are complementary when their measures add to $90^\\circ$. They do not have to touch. Adjacent angles share a vertex and a ray, but complementary angles are defined by the sum of their measures, not by touching. Angles that add to $180^\\circ$ are supplementary."
+    },
+    {
+      "id": "q6",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "A ramp meets the sidewalk and forms a $90^\\circ$ angle with a vertical post. The ramp and the post are which of the following?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Parallel"
+        },
+        {
+          "id": "b",
+          "text": "A linear pair of rays that form a straight angle"
+        },
+        {
+          "id": "c",
+          "text": "Vertical angles"
+        },
+        {
+          "id": "d",
+          "text": "Perpendicular"
+        }
+      ],
+      "answerId": "d",
+      "explanation": "Perpendicular lines meet at a right angle, and a right angle measures $90^\\circ$. The symbol $\\perp$ means perpendicular. Vertical angles are opposite angles made when two lines cross. A linear pair adds to $180^\\circ$, not $90^\\circ$."
+    },
+    {
+      "id": "q10",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "Two angles are supplementary. One measures $64^\\circ$. What is the measure of the other?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$26^\\circ$"
+        },
+        {
+          "id": "b",
+          "text": "$116^\\circ$"
+        },
+        {
+          "id": "c",
+          "text": "$64^\\circ$"
+        },
+        {
+          "id": "d",
+          "text": "$154^\\circ$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Supplementary angles add to $180^\\circ$. The other angle measures $180^\\circ - 64^\\circ = 116^\\circ$. Complementary angles add to $90^\\circ$, which would give $26^\\circ$, but the question says supplementary."
+    },
+    {
+      "id": "q7",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "Two lines cross. One angle measures $(3x + 10)^\\circ$ and its vertical angle measures $(5x - 20)^\\circ$. What is $x$?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$5$"
+        },
+        {
+          "id": "b",
+          "text": "$15$"
+        },
+        {
+          "id": "c",
+          "text": "$10$"
+        },
+        {
+          "id": "d",
+          "text": "$25$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Vertical angles are equal, so $3x + 10 = 5x - 20$. Subtract $3x$: $10 = 2x - 20$. Add $20$: $30 = 2x$. Divide by $2$: $x = 15$. Check: $3(15) + 10 = 55$ and $5(15) - 20 = 55$. If the angles were treated as supplementary, you would solve $3x + 10 + 5x - 20 = 180$, which gives $x = 23.75$, not one of the choices that match vertical angles."
+    },
+    {
+      "id": "q8",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "In the proof that vertical angles are equal, why does angle $1$ equal angle $3$?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Because angles $1$ and $3$ are adjacent, so they add to $180^\\circ$."
+        },
+        {
+          "id": "b",
+          "text": "Because both angles are right angles."
+        },
+        {
+          "id": "c",
+          "text": "Because angles $1$ and $2$ add to $180^\\circ$ and angles $2$ and $3$ add to $180^\\circ$, so angle $1$ and angle $3$ are both $180^\\circ$ minus angle $2$."
+        },
+        {
+          "id": "d",
+          "text": "Because complementary angles are equal."
+        }
+      ],
+      "answerId": "c",
+      "explanation": "Call the four angles around the crossing $1$, $2$, $3$, and $4$, with $1$ opposite $3$. Angles $1$ and $2$ are a linear pair, so they add to $180^\\circ$. Angles $2$ and $3$ are a linear pair, so they add to $180^\\circ$. Therefore angle $1$ and angle $3$ are both equal to $180^\\circ$ minus angle $2$, so they are equal. Angles $1$ and $3$ are vertical, not adjacent. Vertical angles are not always right angles."
+    },
+    {
+      "id": "q11",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "Two lines cross. One angle measures $(4x + 8)^\\circ$ and an adjacent angle measures $(2x + 22)^\\circ$. What is $x$?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$5$"
+        },
+        {
+          "id": "b",
+          "text": "$15$"
+        },
+        {
+          "id": "c",
+          "text": "$25$"
+        },
+        {
+          "id": "d",
+          "text": "$30$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "Adjacent angles formed by two crossing lines are a linear pair, so they add to $180^\\circ$. Then $(4x + 8) + (2x + 22) = 180$. Combine: $6x + 30 = 180$. Subtract $30$: $6x = 150$. Divide by $6$: $x = 25$. Check: $4 \\times 25 + 8 = 108$ and $2 \\times 25 + 22 = 72$, and $108 + 72 = 180$. Setting the angles equal would be the vertical-angle fact, not the adjacent-angle fact."
+    },
+    {
+      "id": "q12",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "In the proof that vertical angles are equal, two lines cross and form angles $1$, $2$, $3$, and $4$ in order around the point. Why does angle $2$ equal angle $4$?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Because angles $2$ and $4$ are adjacent, so they add to $90^\\circ$."
+        },
+        {
+          "id": "b",
+          "text": "Because angles $1$ and $2$ add to $180^\\circ$ and angles $1$ and $4$ add to $180^\\circ$, so angle $2$ and angle $4$ are both $180^\\circ$ minus angle $1$."
+        },
+        {
+          "id": "c",
+          "text": "Because all four angles are right angles."
+        },
+        {
+          "id": "d",
+          "text": "Because complementary angles are equal."
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Adjacent angles on a straight line add to $180^\\circ$. Angle $2$ and angle $4$ are each supplementary to angle $1$, so they are equal to each other. Vertical angles are not adjacent, and they need not be right angles."
+    }
+  ]
+}

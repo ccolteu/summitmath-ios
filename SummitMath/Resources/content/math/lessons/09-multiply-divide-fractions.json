@@ -1,0 +1,250 @@
+{
+  "id": "multiply-divide-fractions",
+  "number": 9,
+  "title": "Multiplying and Dividing Fractions",
+  "unitId": "fractions-decimals",
+  "summary": "To multiply fractions, multiply the numerators and multiply the denominators. The reciprocal of a nonzero fraction turns the bar over, and a number times its reciprocal is 1. Dividing by a fraction is multiplying by its reciprocal, which follows from the meaning of division.",
+  "estimatedMinutes": 18,
+  "objectives": [
+    "Multiply two fractions and simplify the product to lowest terms.",
+    "Explain why taking a fraction of a fraction multiplies numerators and denominators.",
+    "Find the reciprocal of a nonzero number, and state that zero has no reciprocal.",
+    "Divide by a fraction by multiplying by the reciprocal, and check by multiplying the quotient by the divisor."
+  ],
+  "theory": [
+    {
+      "kind": "property",
+      "title": "Multiplying fractions",
+      "body": "$$\\frac{a}{b} \\times \\frac{c}{d} = \\frac{a \\times c}{b \\times d}$$\n\nwith no denominator zero."
+    },
+    {
+      "kind": "proof",
+      "title": "Reason for multiplying fractions",
+      "body": "Taking $\\frac{c}{d}$ of a whole gives $c$ pieces of size $\\frac{1}{d}$. Taking $\\frac{c}{d}$ of the fraction $\\frac{a}{b}$ is the same job done on each of $a$ pieces of size $\\frac{1}{b}$. Each $\\frac{1}{b}$ cut into $d$ equal pieces has size $\\frac{1}{bd}$. You have $a \\times c$ of those pieces."
+    },
+    {
+      "kind": "definition",
+      "title": "Reciprocal",
+      "body": "The **reciprocal** of a nonzero number $\\frac{a}{b}$ is $\\frac{b}{a}$. The product of a number and its reciprocal is $1$. The reciprocal of $5$ is $\\frac{1}{5}$, because $5 \\times \\frac{1}{5} = 1$. The reciprocal of $1$ is $1$. Zero has no reciprocal, because nothing times $0$ equals $1$."
+    },
+    {
+      "kind": "theorem",
+      "title": "Dividing by a fraction",
+      "body": "Dividing by a fraction is multiplying by its reciprocal. The division is written with a bar:\n\n$$\\frac{\\frac{a}{b}}{\\frac{c}{d}} = \\frac{a}{b} \\times \\frac{d}{c}$$"
+    },
+    {
+      "kind": "proof",
+      "title": "Proof of the division theorem",
+      "body": "Let $q$ be the quotient $\\frac{\\frac{a}{b}}{\\frac{c}{d}}$. By the meaning of division, $q \\times \\frac{c}{d} = \\frac{a}{b}$. Multiply both sides by the reciprocal $\\frac{d}{c}$. The left side becomes $q \\times \\frac{c}{d} \\times \\frac{d}{c} = q \\times 1 = q$. The right side becomes $\\frac{a}{b} \\times \\frac{d}{c}$. Therefore\n\n$$q = \\frac{a}{b} \\times \\frac{d}{c}$$"
+    },
+    {
+      "kind": "note",
+      "title": "Cancel before you multiply",
+      "body": "Shared primes can be cut before you multiply, so the numbers stay small. After you multiply, simplify the product to lowest terms. To check a product, multiply the answer by the reciprocal of one factor; you should get the other factor back. To check a quotient, multiply the quotient by the divisor; you should get the original dividend back."
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-12",
+      "title": "Compute 2/3 × 9/4",
+      "prompt": "Compute $\\frac{2}{3} \\times \\frac{9}{4}$.",
+      "steps": [
+        "The property says to multiply the numerators and multiply the denominators. The top of the product is $2 \\times 9 = 18$. The bottom is $3 \\times 4 = 12$. So $\\frac{2}{3} \\times \\frac{9}{4} = \\frac{18}{12}$.",
+        "$\\frac{18}{12}$ is not yet in lowest terms. Factor each number. $18 = 2 \\times 3 \\times 3$. And $12 = 2 \\times 2 \\times 3$.",
+        "Write the fraction as its factors: $\\frac{18}{12} = \\frac{2 \\times 3 \\times 3}{2 \\times 2 \\times 3}$.",
+        "A $2$ stands on the top and on the bottom. Cut that pair. The pair is $\\frac{2}{2}$, and $\\frac{2}{2} = 1$, so the amount does not change.",
+        "A $3$ stands on the top and on the bottom. Cut that pair. The pair is $\\frac{3}{3} = 1$.",
+        "One $3$ is left on the top. One $2$ is left on the bottom. The extra $2$ on the bottom has no partner on the top, so it stays. Therefore $\\frac{18}{12} = \\frac{3}{2}$.",
+        "The same cuts can be made before you multiply, so the numbers stay small. Factor $9$ as $3 \\times 3$ and $4$ as $2 \\times 2$. The product is $\\frac{2 \\times 3 \\times 3}{3 \\times 2 \\times 2}$. Cut one $2$ and one $3$. The top keeps $3$. The bottom keeps $2$. Again $\\frac{3}{2}$.",
+        "Check by undoing the second factor. The reciprocal of $\\frac{9}{4}$ is $\\frac{4}{9}$, because $\\frac{9}{4} \\times \\frac{4}{9} = \\frac{36}{36} = 1$. Multiply the answer by that reciprocal: $\\frac{3}{2} \\times \\frac{4}{9} = \\frac{12}{18}$. Factor $12 = 2 \\times 2 \\times 3$ and $18 = 2 \\times 3 \\times 3$. Cut one $2$ and one $3$. Left $\\frac{2}{3}$, which is the first factor. The product checks."
+      ],
+      "answer": "$\\frac{3}{2}$"
+    },
+    {
+      "id": "ex-13",
+      "title": "Compute (2/3) ÷ (4/5)",
+      "prompt": "Compute $\\frac{\\frac{2}{3}}{\\frac{4}{5}}$.",
+      "steps": [
+        "The long bar is the division. It asks for $\\frac{2}{3}$ divided by $\\frac{4}{5}$. The number under the bar is the divisor.",
+        "The reciprocal of the divisor $\\frac{4}{5}$ is $\\frac{5}{4}$, the same two numbers with the bar turned over. Check the flip: $\\frac{4}{5} \\times \\frac{5}{4} = \\frac{20}{20} = 1$. A number times its reciprocal is $1$, so $\\frac{5}{4}$ is the reciprocal.",
+        "The theorem says that dividing by a fraction is multiplying by that reciprocal. So $\\frac{\\frac{2}{3}}{\\frac{4}{5}} = \\frac{2}{3} \\times \\frac{5}{4}$.",
+        "This is now a multiplication, as in Example 12. The top is $2 \\times 5 = 10$. The bottom is $3 \\times 4 = 12$. So $\\frac{2}{3} \\times \\frac{5}{4} = \\frac{10}{12}$.",
+        "Factor $10 = 2 \\times 5$ and $12 = 2 \\times 2 \\times 3$. Write $\\frac{10}{12} = \\frac{2 \\times 5}{2 \\times 2 \\times 3}$.",
+        "The only prime on both the top and the bottom is $2$. Cut that pair. The top keeps $5$. The bottom keeps $2 \\times 3 = 6$. So $\\frac{10}{12} = \\frac{5}{6}$.",
+        "Check. The quotient times the divisor must give back the original top of the division, which is $\\frac{2}{3}$. Compute $\\frac{5}{6} \\times \\frac{4}{5} = \\frac{20}{30}$.",
+        "Factor $20 = 2 \\times 2 \\times 5$ and $30 = 2 \\times 3 \\times 5$. Cut one $2$ and the $5$. The top keeps $2$. The bottom keeps $3$. Left $\\frac{2}{3}$. The check matches."
+      ],
+      "answer": "$\\frac{5}{6}$"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "Compute $\\frac{1}{2} \\times \\frac{3}{5}$.",
+      "choices": [
+        { "id": "a", "text": "$\\frac{4}{7}$" },
+        { "id": "b", "text": "$\\frac{3}{10}$" },
+        { "id": "c", "text": "$\\frac{1}{10}$" },
+        { "id": "d", "text": "$\\frac{5}{6}$" }
+      ],
+      "answerId": "b",
+      "explanation": "Multiply the numerators and multiply the denominators: $\\frac{1}{2} \\times \\frac{3}{5} = \\frac{1 \\times 3}{2 \\times 5} = \\frac{3}{10}$. Choice $a$ adds the numerators and adds the denominators. Choice $c$ multiplies only the denominators and keeps the numerator $1$. Choice $d$ divides by multiplying by the reciprocal of the second fraction, which is the division rule, not the multiplication rule."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "What is the reciprocal of $\\frac{7}{3}$?",
+      "choices": [
+        { "id": "a", "text": "$\\frac{7}{3}$" },
+        { "id": "b", "text": "$\\frac{3}{7}$" },
+        { "id": "c", "text": "$\\frac{1}{7}$" },
+        { "id": "d", "text": "$7$" }
+      ],
+      "answerId": "b",
+      "explanation": "The reciprocal of a nonzero number $\\frac{a}{b}$ is $\\frac{b}{a}$. So the reciprocal of $\\frac{7}{3}$ is $\\frac{3}{7}$. Check: $\\frac{7}{3} \\times \\frac{3}{7} = \\frac{21}{21} = 1$. Choice $a$ leaves the fraction unchanged. Choice $c$ takes the reciprocal of the numerator only. Choice $d$ takes the reciprocal of a related whole number."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "Why does $0$ have no reciprocal?",
+      "choices": [
+        { "id": "a", "text": "Because the reciprocal of $0$ is $1$." },
+        { "id": "b", "text": "Because nothing times $0$ equals $1$." },
+        { "id": "c", "text": "Because $0$ is already its own reciprocal." },
+        { "id": "d", "text": "Because the reciprocal of $0$ is $0$." }
+      ],
+      "answerId": "b",
+      "explanation": "The product of a number and its reciprocal is $1$. Zero has no reciprocal, because nothing times $0$ equals $1$. The zero product property says any number times $0$ is $0$, never $1$. Choices $a$, $c$, and $d$ name a product that would not equal $1$."
+    },
+    {
+      "id": "q9",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "Compute $\\frac{2}{3} \\times \\frac{3}{4}$. Write the product in simplest form.",
+      "choices": [
+        { "id": "a", "text": "$\\frac{5}{7}$" },
+        { "id": "b", "text": "$\\frac{1}{2}$" },
+        { "id": "c", "text": "$\\frac{5}{12}$" },
+        { "id": "d", "text": "$\\frac{8}{9}$" }
+      ],
+      "answerId": "b",
+      "explanation": "Multiply the numerators and multiply the denominators: $\\frac{2}{3} \\times \\frac{3}{4} = \\frac{6}{12}$. Simplify $\\frac{6}{12} = \\frac{1}{2}$. Adding numerators and denominators would give $\\frac{5}{7}$, which is not the product. The choice $\\frac{5}{12}$ adds the first numerator to the second denominator."
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "Compute $\\frac{3}{8} \\times \\frac{4}{9}$. Write the product in simplest form.",
+      "choices": [
+        { "id": "a", "text": "$\\frac{3}{8}$" },
+        { "id": "b", "text": "$\\frac{1}{6}$" },
+        { "id": "c", "text": "$\\frac{7}{17}$" },
+        { "id": "d", "text": "$\\frac{27}{32}$" }
+      ],
+      "answerId": "b",
+      "explanation": "Multiply: $\\frac{3}{8} \\times \\frac{4}{9} = \\frac{12}{72}$. Factor $12 = 2 \\times 2 \\times 3$ and $72 = 2 \\times 2 \\times 2 \\times 3 \\times 3$. Cut two $2$s and one $3$. The top keeps $1$. The bottom keeps $2 \\times 3 = 6$. So the product is $\\frac{1}{6}$. You can also cancel first: cut a $3$ from $3$ and $9$, and cut a $4$ from $4$ and $8$, leaving $\\frac{1}{2} \\times \\frac{1}{3} = \\frac{1}{6}$. Choice $a$ repeats the first factor. Choice $c$ adds. Choice $d$ divides $\\frac{3}{8}$ by $\\frac{4}{9}$."
+    },
+    {
+      "id": "q5",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "Compute $\\frac{3}{4} \\div \\frac{9}{8}$.",
+      "choices": [
+        { "id": "a", "text": "$\\frac{27}{32}$" },
+        { "id": "b", "text": "$\\frac{2}{3}$" },
+        { "id": "c", "text": "$\\frac{3}{2}$" },
+        { "id": "d", "text": "$\\frac{6}{13}$" }
+      ],
+      "answerId": "b",
+      "explanation": "Dividing by a fraction is multiplying by its reciprocal. The reciprocal of $\\frac{9}{8}$ is $\\frac{8}{9}$, so $\\frac{3}{4} \\div \\frac{9}{8} = \\frac{3}{4} \\times \\frac{8}{9} = \\frac{24}{36}$. Simplify: cut a $12$, or cut two $2$s and a $3$, to get $\\frac{2}{3}$. Check: $\\frac{2}{3} \\times \\frac{9}{8} = \\frac{18}{24} = \\frac{3}{4}$. Choice $a$ multiplies without taking the reciprocal. Choice $c$ takes the reciprocal of the first fraction. Choice $d$ adds."
+    },
+    {
+      "id": "q6",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "A recipe uses $\\frac{2}{3}$ cup of flour for one batch. How much flour is needed for $\\frac{3}{4}$ of a batch?",
+      "choices": [
+        { "id": "a", "text": "$\\frac{5}{7}$ cup" },
+        { "id": "b", "text": "$\\frac{8}{9}$ cup" },
+        { "id": "c", "text": "$\\frac{1}{2}$ cup" },
+        { "id": "d", "text": "$\\frac{3}{4}$ cup" }
+      ],
+      "answerId": "c",
+      "explanation": "Taking $\\frac{3}{4}$ of a batch means multiply: $\\frac{2}{3} \\times \\frac{3}{4} = \\frac{6}{12} = \\frac{1}{2}$. Cancel first: the $3$ on the top and the $3$ on the bottom cut, leaving $\\frac{2}{1} \\times \\frac{1}{4} = \\frac{2}{4} = \\frac{1}{2}$. Choice $a$ adds. Choice $b$ divides $\\frac{2}{3}$ by $\\frac{3}{4}$. Choice $d$ repeats the fraction of a batch instead of the flour amount."
+    },
+    {
+      "id": "q10",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "Compute $\\frac{5}{6} \\div \\frac{2}{3}$.",
+      "choices": [
+        { "id": "a", "text": "$\\frac{10}{18}$" },
+        { "id": "b", "text": "$\\frac{5}{4}$" },
+        { "id": "c", "text": "$\\frac{4}{5}$" },
+        { "id": "d", "text": "$\\frac{7}{9}$" }
+      ],
+      "answerId": "b",
+      "explanation": "Dividing by a fraction is multiplying by its reciprocal. The reciprocal of $\\frac{2}{3}$ is $\\frac{3}{2}$, so $\\frac{5}{6} \\div \\frac{2}{3} = \\frac{5}{6} \\times \\frac{3}{2} = \\frac{15}{12} = \\frac{5}{4}$. Multiplying by $\\frac{2}{3}$ instead of the reciprocal would give $\\frac{10}{18}$. The choice $\\frac{4}{5}$ swaps the quotient."
+    },
+    {
+      "id": "q7",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "A tank holds $\\frac{5}{6}$ gallon of water. Each bottle holds $\\frac{1}{4}$ gallon. What is the exact number of bottles that can be filled, including any partial bottle?",
+      "choices": [
+        { "id": "a", "text": "$\\frac{5}{24}$" },
+        { "id": "b", "text": "$\\frac{10}{3}$" },
+        { "id": "c", "text": "$\\frac{3}{10}$" },
+        { "id": "d", "text": "$\\frac{7}{12}$" }
+      ],
+      "answerId": "b",
+      "explanation": "Ask how many times $\\frac{1}{4}$ fits into $\\frac{5}{6}$: compute $\\frac{5}{6} \\div \\frac{1}{4}$. The reciprocal of $\\frac{1}{4}$ is $4$, so $\\frac{5}{6} \\times 4 = \\frac{20}{6} = \\frac{10}{3}$. That is $3$ full bottles with $\\frac{1}{3}$ of a bottle left in the sense of the improper fraction, or $3\\frac{1}{3}$ bottles. The question asks how many bottles can be filled, and the exact quotient is $\\frac{10}{3}$. Check: $\\frac{10}{3} \\times \\frac{1}{4} = \\frac{10}{12} = \\frac{5}{6}$. Choice $a$ multiplies. Choice $c$ takes the reciprocal of the quotient. Choice $d$ adds."
+    },
+    {
+      "id": "q8",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "Which proof step correctly shows why $\\frac{\\frac{a}{b}}{\\frac{c}{d}} = \\frac{a}{b} \\times \\frac{d}{c}$?",
+      "choices": [
+        { "id": "a", "text": "Let $q$ be the quotient. Then $q \\times \\frac{c}{d} = \\frac{a}{b}$. Multiply both sides by $\\frac{d}{c}$. The left side becomes $q$, so $q = \\frac{a}{b} \\times \\frac{d}{c}$." },
+        { "id": "b", "text": "Add the two fractions, because division is repeated subtraction." },
+        { "id": "c", "text": "Multiply the numerators and keep the first denominator, because only one bar can remain." },
+        { "id": "d", "text": "Turn both fractions over, because every division flips every bar." }
+      ],
+      "answerId": "a",
+      "explanation": "The proof lets $q$ be the quotient. By the meaning of division, $q \\times \\frac{c}{d} = \\frac{a}{b}$. Multiply both sides by the reciprocal $\\frac{d}{c}$. The left side becomes $q \\times 1 = q$. The right side becomes $\\frac{a}{b} \\times \\frac{d}{c}$. Therefore $q = \\frac{a}{b} \\times \\frac{d}{c}$. Choice $b$ confuses division with addition. Choice $c$ invents a rule that does not match multiplying by the reciprocal. Choice $d$ flips the dividend as well as the divisor; only the divisor is replaced by its reciprocal."
+    },
+    {
+      "id": "q11",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "A ribbon is $\\frac{7}{8}$ yard long. It is cut into pieces that are each $\\frac{1}{8}$ yard long. How many pieces are there?",
+      "choices": [
+        { "id": "a", "text": "$\\frac{7}{64}$" },
+        { "id": "b", "text": "$7$" },
+        { "id": "c", "text": "$\\frac{1}{7}$" },
+        { "id": "d", "text": "$\\frac{8}{7}$" }
+      ],
+      "answerId": "b",
+      "explanation": "Ask how many $\\frac{1}{8}$ fit into $\\frac{7}{8}$: $\\frac{7}{8} \\div \\frac{1}{8} = \\frac{7}{8} \\times \\frac{8}{1} = 7$. There are $7$ pieces. Multiplying $\\frac{7}{8} \\times \\frac{1}{8} = \\frac{7}{64}$ finds a product of lengths, not a count of pieces."
+    },
+    {
+      "id": "q12",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "Which check shows that $\\frac{2}{5} \\div \\frac{4}{15} = \\frac{3}{2}$ is correct?",
+      "choices": [
+        { "id": "a", "text": "$\\frac{3}{2} \\times \\frac{4}{15} = \\frac{2}{5}$" },
+        { "id": "b", "text": "$\\frac{3}{2} + \\frac{4}{15} = \\frac{2}{5}$" },
+        { "id": "c", "text": "$\\frac{2}{5} \\times \\frac{4}{15} = \\frac{3}{2}$" },
+        { "id": "d", "text": "$\\frac{3}{2} \\div \\frac{4}{15} = \\frac{2}{5}$" }
+      ],
+      "answerId": "a",
+      "explanation": "Check division by multiplying the quotient by the divisor. If $\\frac{2}{5} \\div \\frac{4}{15} = \\frac{3}{2}$, then $\\frac{3}{2} \\times \\frac{4}{15}$ should equal $\\frac{2}{5}$. Compute: $\\frac{3}{2} \\times \\frac{4}{15} = \\frac{12}{30} = \\frac{2}{5}$. Multiplying the original two fractions does not undo the division."
+    }
+  ]
+}

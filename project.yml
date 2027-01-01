@@ -1,0 +1,46 @@
+name: SummitMath
+options:
+  bundleIdPrefix: com.cc
+  deploymentTarget:
+    iOS: "16.0"
+  xcodeVersion: "15.0"
+  generateEmptyDirectories: true
+
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    TARGETED_DEVICE_FAMILY: "1,2"
+    INFOPLIST_FILE: SummitMath/Info.plist
+    PRODUCT_BUNDLE_IDENTIFIER: com.cc.summitmath
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    CODE_SIGN_STYLE: Automatic
+    DEVELOPMENT_TEAM: UBJ7T66843
+
+targets:
+  SummitMath:
+    type: application
+    platform: iOS
+    sources:
+      - path: SummitMath/Sources
+        type: group
+      - path: SummitMath/Resources/content
+        type: folder
+        buildPhase: resources
+      - path: SummitMath/Resources/katex
+        type: folder
+        buildPhase: resources
+      - path: SummitMath/Assets.xcassets
+    settings:
+      base:
+        PRODUCT_NAME: SummitMath
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        GENERATE_INFOPLIST_FILE: false
+    info:
+      path: SummitMath/Info.plist
+      properties:
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        "UISupportedInterfaceOrientations~ipad":
+          - UIInterfaceOrientationPortrait

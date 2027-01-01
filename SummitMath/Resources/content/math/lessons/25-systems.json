@@ -1,0 +1,239 @@
+{
+  "id": "systems",
+  "number": 25,
+  "title": "Two equations at once",
+  "unitId": "algebra",
+  "summary": "A system of two equations asks for values that make both equations true at the same time. On a graph, a solution is an intersection point. Parallel lines with different intercepts give no solution, and the same line written twice gives infinitely many solutions.",
+  "estimatedMinutes": 18,
+  "objectives": [
+    "Define a system of two equations and a solution as an ordered pair.",
+    "Solve a system by setting the right-hand sides equal when both equations are solved for $y$.",
+    "Recognize when a system has no solution or infinitely many solutions."
+  ],
+  "theory": [
+    {
+      "kind": "definition",
+      "title": "System of two equations",
+      "body": "A **system** of two equations is a pair that must be true at the same time. A solution is an ordered pair that makes both equations true. On the graph, it is an intersection point of the two lines.\n\nParallel lines with different intercepts never meet, so that system has no solution. The same line written twice has infinitely many solutions.",
+      "figure": {
+        "type": "coordinate",
+        "caption": "The solution is the point where both lines meet.",
+        "xMin": -1,
+        "xMax": 6,
+        "yMin": -1,
+        "yMax": 7,
+        "lines": [
+          { "m": 1, "b": 1, "color": "navy", "label": "y = x + 1" },
+          { "m": -1, "b": 5, "color": "teal", "label": "y = -x + 5" }
+        ],
+        "points": [{ "x": 2, "y": 3, "label": "(2, 3)" }]
+      }
+    },
+    {
+      "kind": "note",
+      "title": "One intersection, none, or infinitely many",
+      "body": "Two different non-parallel lines meet at exactly one point, so that system has exactly one solution. If the lines never meet, there is no ordered pair that works for both equations. If the two equations describe the same line, every point on that line is a solution."
+    },
+    {
+      "kind": "text",
+      "title": "Checking a solution",
+      "body": "After you find a candidate pair $(x, y)$, substitute it into both original equations. The pair is a solution only if both equations come out true. Checking in just one equation is not enough."
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-80",
+      "title": "Example 80. Solve $y = x + 1$ and $y = -x + 5$",
+      "prompt": "Solve the system $y = x + 1$ and $y = -x + 5$.",
+      "steps": [
+        "Both right-hand sides equal $y$, so they equal each other: $x + 1 = -x + 5$.",
+        "Add $x$: $2x + 1 = 5$. Subtract $1$: $2x = 4$. Divide by $2$: $x = 2$.",
+        "Then $y = 2 + 1 = 3$. Check in the second equation: $-2 + 5 = 3$."
+      ],
+      "answer": "The pair $(2, 3)$.",
+      "figure": {
+        "type": "coordinate",
+        "caption": "The lines meet at $(2, 3)$.",
+        "xMin": -1,
+        "xMax": 6,
+        "yMin": -1,
+        "yMax": 7,
+        "lines": [
+          { "m": 1, "b": 1, "color": "navy" },
+          { "m": -1, "b": 5, "color": "teal" }
+        ],
+        "points": [{ "x": 2, "y": 3, "label": "(2, 3)" }]
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "A solution of a system of two equations is which of the following?",
+      "choices": [
+        { "id": "a", "text": "Any number that makes the first equation true" },
+        { "id": "b", "text": "An ordered pair that makes both equations true" },
+        { "id": "c", "text": "The $y$-intercept of the first line" },
+        { "id": "d", "text": "The slope of either line" }
+      ],
+      "answerId": "b",
+      "explanation": "A system is a pair of equations that must be true at the same time. A solution is an ordered pair that makes both equations true. A number that works in only one equation is not a solution of the system."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "On a graph, the solution of a system of two lines is which of the following?",
+      "choices": [
+        { "id": "a", "text": "An intersection point of the two lines" },
+        { "id": "b", "text": "The origin, always" },
+        { "id": "c", "text": "The steeper of the two lines" },
+        { "id": "d", "text": "Any point on the first line" }
+      ],
+      "answerId": "a",
+      "explanation": "A solution makes both equations true, so on the graph it is a point that lies on both lines. That is an intersection point. A point on only one line does not solve the system."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "The system $y = 2x + 1$ and $y = 2x - 4$ has how many solutions?",
+      "choices": [
+        { "id": "a", "text": "Exactly one" },
+        { "id": "b", "text": "Exactly two" },
+        { "id": "c", "text": "Infinitely many" },
+        { "id": "d", "text": "None" }
+      ],
+      "answerId": "d",
+      "explanation": "Both lines have slope $2$, so they are parallel. Their $y$-intercepts are $1$ and $-4$, which are different, so the lines never meet. Parallel lines with different intercepts give a system with no solution."
+    },
+    {
+      "id": "q9",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "Which ordered pair is a solution of both $y = x + 1$ and $y = 4$?",
+      "choices": [
+        { "id": "a", "text": "$(4, 4)$" },
+        { "id": "b", "text": "$(3, 4)$" },
+        { "id": "c", "text": "$(4, 3)$" },
+        { "id": "d", "text": "$(1, 4)$" }
+      ],
+      "answerId": "b",
+      "explanation": "A solution of a system makes both equations true. If $y = 4$ and $y = x + 1$, then $4 = x + 1$, so $x = 3$. The pair is $(3, 4)$. Check: $4 = 3 + 1$. The pair $(4, 4)$ makes $y = 4$ true, but $4 = 4 + 1$ is false."
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "Solve the system $y = 2x$ and $y = x + 3$.",
+      "choices": [
+        { "id": "a", "text": "$(3, 3)$" },
+        { "id": "b", "text": "$(3, 6)$" },
+        { "id": "c", "text": "$(6, 3)$" },
+        { "id": "d", "text": "$(0, 3)$" }
+      ],
+      "answerId": "b",
+      "explanation": "Set the right-hand sides equal: $2x = x + 3$. Subtract $x$: $x = 3$. Then $y = 2(3) = 6$. Check the second equation: $3 + 3 = 6$. The pair is $(3, 6)$. The pair $(3, 3)$ uses $y = x$ instead of $y = 2x$. The pair $(0, 3)$ solves only the second equation."
+    },
+    {
+      "id": "q5",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "Which system has infinitely many solutions?",
+      "choices": [
+        { "id": "a", "text": "$y = x + 2$ and $y = x + 5$" },
+        { "id": "b", "text": "$y = 3x - 1$ and $y = -3x - 1$" },
+        { "id": "c", "text": "$y = 4x + 7$ and $2y = 8x + 14$" },
+        { "id": "d", "text": "$y = x$ and $y = -x$" }
+      ],
+      "answerId": "c",
+      "explanation": "Divide the second equation $2y = 8x + 14$ by $2$: $y = 4x + 7$. That is the same line as the first equation, written twice, so every point on the line is a solution. The system $y = x + 2$ and $y = x + 5$ has parallel lines with different intercepts, so it has no solution. The other two systems have different slopes, so they meet once."
+    },
+    {
+      "id": "q6",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "Tickets cost $8$ dollars for a student and $12$ dollars for an adult. A group buys $10$ tickets for $96$ dollars. If $s$ is the number of student tickets and $a$ is the number of adult tickets, which system matches the story?",
+      "choices": [
+        { "id": "a", "text": "$s + a = 10$ and $8s + 12a = 96$" },
+        { "id": "b", "text": "$s + a = 96$ and $8s + 12a = 10$" },
+        { "id": "c", "text": "$s + a = 10$ and $8s + 12a = 10$" },
+        { "id": "d", "text": "$8s + 12a = 10$ and $s - a = 96$" }
+      ],
+      "answerId": "a",
+      "explanation": "The group buys $10$ tickets, so $s + a = 10$. The total cost is $96$ dollars, so $8s + 12a = 96$. The other choices swap the counts and the costs, or use $10$ as the total cost."
+    },
+    {
+      "id": "q10",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "Solve the system $y = x + 2$ and $y = 3x - 4$.",
+      "choices": [
+        { "id": "a", "text": "$(3, 5)$" },
+        { "id": "b", "text": "$(3, 1)$" },
+        { "id": "c", "text": "$(1, 3)$" },
+        { "id": "d", "text": "$(2, 4)$" }
+      ],
+      "answerId": "a",
+      "explanation": "Set the right-hand sides equal: $x + 2 = 3x - 4$. Subtract $x$: $2 = 2x - 4$. Add $4$: $6 = 2x$. Divide by $2$: $x = 3$. Then $y = 3 + 2 = 5$. Check the second equation: $3 \\times 3 - 4 = 5$. The pair is $(3, 5)$."
+    },
+    {
+      "id": "q7",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "Solve the system $y = 3x - 4$ and $y = -x + 8$.",
+      "choices": [
+        { "id": "a", "text": "$(3, 5)$" },
+        { "id": "b", "text": "$(2, 2)$" },
+        { "id": "c", "text": "$(4, 8)$" },
+        { "id": "d", "text": "$(3, 4)$" }
+      ],
+      "answerId": "a",
+      "explanation": "Set the right-hand sides equal: $3x - 4 = -x + 8$. Add $x$: $4x - 4 = 8$. Add $4$: $4x = 12$. Divide by $4$: $x = 3$. Then $y = 3(3) - 4 = 5$. Check the second equation: $-3 + 8 = 5$. The pair is $(3, 5)$. The pair $(3, 4)$ forgets to subtract $4$ when finding $y$."
+    },
+    {
+      "id": "q8",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "Two lines are given. Line $r$ has equation $y = -2x + 6$. Line $s$ has equation $y = -2x + 1$. A student says the system has solution $(0, 6)$. Which statement is correct?",
+      "choices": [
+        { "id": "a", "text": "The student is right, because $(0, 6)$ lies on line $r$." },
+        { "id": "b", "text": "The student is wrong. The lines are parallel with different intercepts, so the system has no solution." },
+        { "id": "c", "text": "The student is wrong. The lines are the same line, so there are infinitely many solutions." },
+        { "id": "d", "text": "The student is wrong. The solution is $(0, 1)$." }
+      ],
+      "answerId": "b",
+      "explanation": "Both lines have slope $-2$, so they are parallel. The $y$-intercepts are $6$ and $1$, which are different, so the lines never meet and the system has no solution. The point $(0, 6)$ lies on line $r$ but not on line $s$, because $-2(0) + 1 = 1$, not $6$. The point $(0, 1)$ lies on line $s$ but not on line $r$. A point on only one line is not a solution of the system."
+    },
+    {
+      "id": "q11",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "Solve the system $y = 2x + 1$ and $y = -x + 7$.",
+      "choices": [
+        { "id": "a", "text": "$(2, 5)$" },
+        { "id": "b", "text": "$(3, 4)$" },
+        { "id": "c", "text": "$(1, 3)$" },
+        { "id": "d", "text": "$(2, 4)$" }
+      ],
+      "answerId": "a",
+      "explanation": "Set the right-hand sides equal: $2x + 1 = -x + 7$. Add $x$: $3x + 1 = 7$. Subtract $1$: $3x = 6$. Divide by $3$: $x = 2$. Then $y = 2 \\times 2 + 1 = 5$. Check: $-2 + 7 = 5$. The pair is $(2, 5)$."
+    },
+    {
+      "id": "q12",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "The system $y = 4x - 1$ and $2y = 8x - 2$ has how many solutions?",
+      "choices": [
+        { "id": "a", "text": "Exactly one" },
+        { "id": "b", "text": "Exactly two" },
+        { "id": "c", "text": "None" },
+        { "id": "d", "text": "Infinitely many" }
+      ],
+      "answerId": "d",
+      "explanation": "Divide the second equation by $2$: $y = 4x - 1$. That is the same line as the first equation, written twice. Every point on the line is a solution, so there are infinitely many solutions. Parallel lines with different intercepts would have no solution, but these two equations describe one line."
+    }
+  ]
+}

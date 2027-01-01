@@ -1,0 +1,312 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		BC272DBC13A14D8B87B59E56 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F275449C86F4B4A845E88F2 /* AppModel.swift */; };
+		506E5E5A91F6416F9CAFB86F /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9571D1DD8F504AA39FC064F3 /* Components.swift */; };
+		EBF09088ABBD4293BA4782CB /* ContentStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 276CC7048234465B80796F5C /* ContentStore.swift */; };
+		B644123110BE460FAC8D7404 /* FigureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DB1BAB78C6340C2BBD8734B /* FigureView.swift */; };
+		7945C72BDE4C49D8BBC66BCF /* GeometryFigure.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A788ABA89AD4E12AE9C664D /* GeometryFigure.swift */; };
+		081EE23CBE87428E90178DCE /* HomeAndLearn.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE877F844C9C4F8E8FA77080 /* HomeAndLearn.swift */; };
+		1CE59E15DF9842BAB7EFF80F /* LessonScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DBF2D12CFFB4DF391D5F227 /* LessonScreen.swift */; };
+		678130713889437DB8F36B59 /* MathText.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D07909137874D7381B491E8 /* MathText.swift */; };
+		C00663FA9A5040CEAE67A9E8 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = B992BD68DAA2440D82860352 /* Models.swift */; };
+		68BA89EC3F3748D78D1874A7 /* PracticeTestProgress.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91B4BB6E6C474FF3B5851060 /* PracticeTestProgress.swift */; };
+		B84A741B90DB4D8CA13E19D3 /* Progress.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F7F08495EAE4F69AC15A2E6 /* Progress.swift */; };
+		8360F373C1CA4C6682DEF0F9 /* ProgressScreens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AD97460CEE44735BB175995 /* ProgressScreens.swift */; };
+		19404727407C45DAB753859B /* SummitMathApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30FFCEF7FA0849029BA2C1F3 /* SummitMathApp.swift */; };
+		EB50A5EAE4E14F69A45E611F /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F0A241978F84280B158B037 /* Theme.swift */; };
+		6F12D42E93894F4F96DCC6C5 /* content in Resources */ = {isa = PBXBuildFile; fileRef = 8CFDBF0C83DA45679F6073A1 /* content */; };
+		D5F97F3CBC1E4C148591F5F8 /* katex in Resources */ = {isa = PBXBuildFile; fileRef = 2E1CB1447C284EC5AF9A6050 /* katex */; };
+		56866C33BBC3425DA4EBB6DE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CB40F6CD8330441DB76CD4B0 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		8F275449C86F4B4A845E88F2 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		9571D1DD8F504AA39FC064F3 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		276CC7048234465B80796F5C /* ContentStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentStore.swift; sourceTree = "<group>"; };
+		2DB1BAB78C6340C2BBD8734B /* FigureView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FigureView.swift; sourceTree = "<group>"; };
+		3A788ABA89AD4E12AE9C664D /* GeometryFigure.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeometryFigure.swift; sourceTree = "<group>"; };
+		FE877F844C9C4F8E8FA77080 /* HomeAndLearn.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeAndLearn.swift; sourceTree = "<group>"; };
+		5DBF2D12CFFB4DF391D5F227 /* LessonScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LessonScreen.swift; sourceTree = "<group>"; };
+		4D07909137874D7381B491E8 /* MathText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MathText.swift; sourceTree = "<group>"; };
+		B992BD68DAA2440D82860352 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		91B4BB6E6C474FF3B5851060 /* PracticeTestProgress.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeTestProgress.swift; sourceTree = "<group>"; };
+		9F7F08495EAE4F69AC15A2E6 /* Progress.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Progress.swift; sourceTree = "<group>"; };
+		0AD97460CEE44735BB175995 /* ProgressScreens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressScreens.swift; sourceTree = "<group>"; };
+		30FFCEF7FA0849029BA2C1F3 /* SummitMathApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SummitMathApp.swift; sourceTree = "<group>"; };
+		0F0A241978F84280B158B037 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		8CFDBF0C83DA45679F6073A1 /* content */ = {isa = PBXFileReference; lastKnownFileType = folder; path = content; sourceTree = "<group>"; };
+		2E1CB1447C284EC5AF9A6050 /* katex */ = {isa = PBXFileReference; lastKnownFileType = folder; path = katex; sourceTree = "<group>"; };
+		CB40F6CD8330441DB76CD4B0 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D2C9DA7B28DA49E387B08938 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		24F09F2B562241D6B67AA6B0 /* SummitMath.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SummitMath.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		05105783C75A43EBB38A7339 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		79CAC6B96A644F819E274545 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				8F275449C86F4B4A845E88F2 /* AppModel.swift */,
+				9571D1DD8F504AA39FC064F3 /* Components.swift */,
+				276CC7048234465B80796F5C /* ContentStore.swift */,
+				2DB1BAB78C6340C2BBD8734B /* FigureView.swift */,
+				3A788ABA89AD4E12AE9C664D /* GeometryFigure.swift */,
+				FE877F844C9C4F8E8FA77080 /* HomeAndLearn.swift */,
+				5DBF2D12CFFB4DF391D5F227 /* LessonScreen.swift */,
+				4D07909137874D7381B491E8 /* MathText.swift */,
+				B992BD68DAA2440D82860352 /* Models.swift */,
+				91B4BB6E6C474FF3B5851060 /* PracticeTestProgress.swift */,
+				9F7F08495EAE4F69AC15A2E6 /* Progress.swift */,
+				0AD97460CEE44735BB175995 /* ProgressScreens.swift */,
+				30FFCEF7FA0849029BA2C1F3 /* SummitMathApp.swift */,
+				0F0A241978F84280B158B037 /* Theme.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		DF56E3DEB5A440F3986BBC2B /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				8CFDBF0C83DA45679F6073A1 /* content */,
+				2E1CB1447C284EC5AF9A6050 /* katex */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		D0C66C7B72E94D81BA27AB7E /* SummitMath */ = {
+			isa = PBXGroup;
+			children = (
+				79CAC6B96A644F819E274545 /* Sources */,
+				DF56E3DEB5A440F3986BBC2B /* Resources */,
+				CB40F6CD8330441DB76CD4B0 /* Assets.xcassets */,
+				D2C9DA7B28DA49E387B08938 /* Info.plist */,
+			);
+			path = SummitMath;
+			sourceTree = "<group>";
+		};
+		94DC5DF2E9B54BA4BC85C4D4 = {
+			isa = PBXGroup;
+			children = (
+				D0C66C7B72E94D81BA27AB7E /* SummitMath */,
+				715A8590107A4F0096DFB992 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		715A8590107A4F0096DFB992 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				24F09F2B562241D6B67AA6B0 /* SummitMath.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B9AF3B8F857D47B29466DBC3 /* SummitMath */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B78F8563D3AA4223B67CFBA0 /* Build configuration list for PBXNativeTarget "SummitMath" */;
+			buildPhases = (
+				BF51890FCEDA4E1CAB5B78CC /* Sources */,
+				05105783C75A43EBB38A7339 /* Frameworks */,
+				AEBCA8EF3E1047C0ADBED810 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SummitMath;
+			productName = SummitMath;
+			productReference = 24F09F2B562241D6B67AA6B0 /* SummitMath.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F4D79700BA794186B457F81B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = 9C4D3C16DE074246838C7432 /* Build configuration list for PBXProject "SummitMath" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 94DC5DF2E9B54BA4BC85C4D4;
+			productRefGroup = 715A8590107A4F0096DFB992 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B9AF3B8F857D47B29466DBC3 /* SummitMath */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AEBCA8EF3E1047C0ADBED810 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6F12D42E93894F4F96DCC6C5 /* content in Resources */,
+				D5F97F3CBC1E4C148591F5F8 /* katex in Resources */,
+				56866C33BBC3425DA4EBB6DE /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BF51890FCEDA4E1CAB5B78CC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BC272DBC13A14D8B87B59E56 /* AppModel.swift in Sources */,
+				506E5E5A91F6416F9CAFB86F /* Components.swift in Sources */,
+				EBF09088ABBD4293BA4782CB /* ContentStore.swift in Sources */,
+				B644123110BE460FAC8D7404 /* FigureView.swift in Sources */,
+				7945C72BDE4C49D8BBC66BCF /* GeometryFigure.swift in Sources */,
+				081EE23CBE87428E90178DCE /* HomeAndLearn.swift in Sources */,
+				1CE59E15DF9842BAB7EFF80F /* LessonScreen.swift in Sources */,
+				678130713889437DB8F36B59 /* MathText.swift in Sources */,
+				C00663FA9A5040CEAE67A9E8 /* Models.swift in Sources */,
+				68BA89EC3F3748D78D1874A7 /* PracticeTestProgress.swift in Sources */,
+				B84A741B90DB4D8CA13E19D3 /* Progress.swift in Sources */,
+				8360F373C1CA4C6682DEF0F9 /* ProgressScreens.swift in Sources */,
+				19404727407C45DAB753859B /* SummitMathApp.swift in Sources */,
+				EB50A5EAE4E14F69A45E611F /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		5C6DBACE24064BA8B8879909 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = UBJ7T66843;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SummitMath/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.cc.summitmath;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		BFDF4D79EBB54F8A972B59B4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = UBJ7T66843;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SummitMath/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.cc.summitmath;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AB9F97343802470082D287D6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		CA4FC7F4BC174165955166D3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		9C4D3C16DE074246838C7432 /* Build configuration list for PBXProject "SummitMath" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AB9F97343802470082D287D6 /* Debug */,
+				CA4FC7F4BC174165955166D3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B78F8563D3AA4223B67CFBA0 /* Build configuration list for PBXNativeTarget "SummitMath" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BFDF4D79EBB54F8A972B59B4 /* Debug */,
+				5C6DBACE24064BA8B8879909 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F4D79700BA794186B457F81B /* Project object */;
+}

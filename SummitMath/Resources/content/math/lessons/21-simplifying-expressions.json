@@ -1,0 +1,214 @@
+{
+  "id": "simplifying-expressions",
+  "number": 21,
+  "title": "Simplifying expressions",
+  "unitId": "algebra",
+  "summary": "An expression is simpler when like terms are combined and parentheses are removed. You will use the distributive property forward to expand and backward to combine like terms, including a minus sign in front of parentheses.",
+  "estimatedMinutes": 16,
+  "objectives": [
+    "Combine like terms by adding their coefficients.",
+    "Use the distributive property to remove parentheses, including a leading minus sign.",
+    "Simplify a multi-step expression and check the result by substituting a number."
+  ],
+  "theory": [
+    {
+      "kind": "property",
+      "title": "Combining like terms",
+      "body": "Like terms may be combined by adding their coefficients. $3x + 5x = 8x$, because of the distributive property read backward: $3x + 5x = (3 + 5)x$. Unlike terms cannot be combined into one term. $3x + 5$ is already simple."
+    },
+    {
+      "kind": "property",
+      "title": "Distributive property",
+      "body": "The distributive property removes parentheses: $a(b + c) = ab + ac$. A minus sign in front of parentheses distributes to every term inside, because $-(b + c) = (-1)(b + c) = -b - c$."
+    },
+    {
+      "kind": "note",
+      "title": "A minus sign changes every term",
+      "body": "When you see $-(x - 5)$, think of multiplying each term inside by $-1$. The term $x$ becomes $-x$, and the term $-5$ becomes $+5$. Changing only the first term is a common mistake."
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-72",
+      "title": "Example 72. Simplify $3(2x - 4) - (x - 5)$",
+      "prompt": "Simplify $3(2x - 4) - (x - 5)$.",
+      "steps": [
+        "$3(2x - 4) = 6x - 12$.",
+        "$-(x - 5) = -x + 5$. The minus sign changes both terms.",
+        "$6x - 12 - x + 5 = (6x - x) + (-12 + 5) = 5x - 7$.",
+        "Check at $x = 2$. Original: $3(4 - 4) - (2 - 5) = 0 - (-3) = 3$. Simplified: $10 - 7 = 3$."
+      ],
+      "answer": "$5x - 7$"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "Simplify $4x + 9x$.",
+      "choices": [
+        { "id": "a", "text": "$13x$" },
+        { "id": "b", "text": "$13x^2$" },
+        { "id": "c", "text": "$36x$" },
+        { "id": "d", "text": "$4x + 9x$" }
+      ],
+      "answerId": "a",
+      "explanation": "The terms $4x$ and $9x$ are like terms. Add the coefficients: $4 + 9 = 13$, so $4x + 9x = 13x$. The exponents stay $1$; they are not added. Multiplying $4 \\times 9$ would give $36x$, which is not combining like terms."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "Which expression is already simple?",
+      "choices": [
+        { "id": "a", "text": "$2x + 5x$" },
+        { "id": "b", "text": "$7y - 3y$" },
+        { "id": "c", "text": "$3x + 5$" },
+        { "id": "d", "text": "$4a + a$" }
+      ],
+      "answerId": "c",
+      "explanation": "Unlike terms cannot be combined into one term. $3x + 5$ has a variable term and a constant term, so it is already simple. Each of the other choices has like terms that can still be combined."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "Use the distributive property to rewrite $5(x + 3)$.",
+      "choices": [
+        { "id": "a", "text": "$5x + 3$" },
+        { "id": "b", "text": "$5x + 15$" },
+        { "id": "c", "text": "$x + 15$" },
+        { "id": "d", "text": "$5x + 8$" }
+      ],
+      "answerId": "b",
+      "explanation": "The distributive property says $a(b + c) = ab + ac$. So $5(x + 3) = 5 \\times x + 5 \\times 3 = 5x + 15$. Multiplying only the first term gives $5x + 3$. Adding $5 + 3$ gives $5x + 8$."
+    },
+    {
+      "id": "q9",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "Simplify $7y - 2y$.",
+      "choices": [
+        { "id": "a", "text": "$5y$" },
+        { "id": "b", "text": "$5y^2$" },
+        { "id": "c", "text": "$9y$" },
+        { "id": "d", "text": "$5$" }
+      ],
+      "answerId": "a",
+      "explanation": "The terms $7y$ and $2y$ are like terms. Subtract the coefficients: $7 - 2 = 5$, and keep $y$. So $7y - 2y = 5y$. The variable does not become $y^2$ when you combine like terms."
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "Simplify $-(2x - 7)$.",
+      "choices": [
+        { "id": "a", "text": "$-2x - 7$" },
+        { "id": "b", "text": "$2x - 7$" },
+        { "id": "c", "text": "$-2x + 7$" },
+        { "id": "d", "text": "$2x + 7$" }
+      ],
+      "answerId": "c",
+      "explanation": "A minus sign in front of parentheses distributes to every term: $-(2x - 7) = (-1)(2x - 7) = -2x + 7$. The choice $-2x - 7$ changes only the first term. The choice $2x - 7$ ignores the minus sign."
+    },
+    {
+      "id": "q5",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "Simplify $6x + 4 - 2x + 9$.",
+      "choices": [
+        { "id": "a", "text": "$4x + 13$" },
+        { "id": "b", "text": "$8x + 13$" },
+        { "id": "c", "text": "$4x + 5$" },
+        { "id": "d", "text": "$17x$" }
+      ],
+      "answerId": "a",
+      "explanation": "Combine like terms: $6x - 2x = 4x$, and $4 + 9 = 13$. The simplified expression is $4x + 13$. Adding $6x + 2x$ gives $8x + 13$. Subtracting $9 - 4$ gives $4x + 5$. Combining unlike terms into $17x$ is not allowed."
+    },
+    {
+      "id": "q6",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "A rectangle has length $x + 4$ and width $3$. Its perimeter is $2(x + 4) + 2(3)$. Which simplified expression gives the perimeter?",
+      "choices": [
+        { "id": "a", "text": "$2x + 4$" },
+        { "id": "b", "text": "$2x + 10$" },
+        { "id": "c", "text": "$5x + 7$" },
+        { "id": "d", "text": "$2x + 14$" }
+      ],
+      "answerId": "d",
+      "explanation": "Distribute: $2(x + 4) = 2x + 8$, and $2(3) = 6$. Then $2x + 8 + 6 = 2x + 14$. The choice $2x + 10$ forgets to distribute $2$ onto the $4$ and then adds $6$. The choice $2x + 4$ distributes incorrectly as $2x + 4$."
+    },
+    {
+      "id": "q10",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "Simplify $3(2x - 4) + 5$.",
+      "choices": [
+        { "id": "a", "text": "$6x - 7$" },
+        { "id": "b", "text": "$6x - 12$" },
+        { "id": "c", "text": "$6x + 1$" },
+        { "id": "d", "text": "$5x - 7$" }
+      ],
+      "answerId": "a",
+      "explanation": "Distribute: $3(2x - 4) = 6x - 12$. Then add $5$: $6x - 12 + 5 = 6x - 7$. The choice $6x - 12$ forgets to add $5$. Distributing $3$ only to $2x$ would give $6x - 4$."
+    },
+    {
+      "id": "q7",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "Simplify $4(3x - 1) - 2(x + 5)$.",
+      "choices": [
+        { "id": "a", "text": "$10x - 14$" },
+        { "id": "b", "text": "$10x + 6$" },
+        { "id": "c", "text": "$12x - 6$" },
+        { "id": "d", "text": "$10x - 6$" }
+      ],
+      "answerId": "a",
+      "explanation": "Distribute: $4(3x - 1) = 12x - 4$, and $-2(x + 5) = -2x - 10$. Combine: $12x - 2x = 10x$, and $-4 - 10 = -14$. The simplified expression is $10x - 14$. The choice $10x + 6$ treats $-2(x + 5)$ as $-2x + 10$. The choice $12x - 6$ forgets to distribute the $2$ onto $x$."
+    },
+    {
+      "id": "q8",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "A student claims that $2(3x - 5) - (x - 4)$ simplifies to $5x - 14$. Which statement is correct?",
+      "choices": [
+        { "id": "a", "text": "The student is right, because $2 \\times 3x = 6x$ and $-5 - 4 = -9$, then a sign error is ignored." },
+        { "id": "b", "text": "The student is right, because both expressions equal $5x - 14$ at $x = 0$." },
+        { "id": "c", "text": "The student is wrong. The correct simplification is $5x - 6$, and at $x = 2$ both the original expression and $5x - 6$ equal $4$." },
+        { "id": "d", "text": "The student is wrong. The correct simplification is $7x - 6$." }
+      ],
+      "answerId": "c",
+      "explanation": "Distribute: $2(3x - 5) = 6x - 10$, and $-(x - 4) = -x + 4$. Combine: $6x - 10 - x + 4 = 5x - 6$. Check at $x = 2$: original $2(6 - 5) - (2 - 4) = 2(1) - (-2) = 4$, and $5(2) - 6 = 4$. The claimed expression $5x - 14$ equals $-4$ at $x = 2$, so it does not match. The constant $-14$ comes from writing $-(x - 4)$ as $-x - 4$ and then combining $-10 - 4$."
+    },
+    {
+      "id": "q11",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "Simplify $5(x - 2) - 3(2x + 1)$.",
+      "choices": [
+        { "id": "a", "text": "$-x - 13$" },
+        { "id": "b", "text": "$-x - 7$" },
+        { "id": "c", "text": "$11x - 13$" },
+        { "id": "d", "text": "$-x + 13$" }
+      ],
+      "answerId": "a",
+      "explanation": "Distribute: $5(x - 2) = 5x - 10$ and $3(2x + 1) = 6x + 3$. Subtract the second result: $5x - 10 - (6x + 3) = 5x - 10 - 6x - 3 = -x - 13$. The minus sign must change both terms inside the second parentheses. Forgetting to change $+3$ to $-3$ would give $-x - 7$."
+    },
+    {
+      "id": "q12",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "A student claims that $4(2x - 3) - (x - 5)$ simplifies to $7x - 17$. Which statement is correct?",
+      "choices": [
+        { "id": "a", "text": "The student is right, because $8x - 12 - x - 5 = 7x - 17$." },
+        { "id": "b", "text": "The student is wrong. The correct simplification is $7x - 7$, because $-(x - 5) = -x + 5$." },
+        { "id": "c", "text": "The student is wrong. The correct simplification is $9x - 8$." },
+        { "id": "d", "text": "The student is right, because both expressions equal $7x - 17$ at $x = 0$." }
+      ],
+      "answerId": "b",
+      "explanation": "Distribute: $4(2x - 3) = 8x - 12$. Subtract $(x - 5)$ by changing both signs: $-x + 5$. Then $8x - 12 - x + 5 = 7x - 7$. The student wrote $-5$ instead of $+5$, which is the common sign error. Checking only $x = 0$ is not enough if both expressions happen to match at one point; here at $x = 0$ the original is $4(-3) - (-5) = -12 + 5 = -7$, while $7(0) - 17 = -17$."
+    }
+  ]
+}

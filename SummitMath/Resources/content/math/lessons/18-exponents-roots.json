@@ -1,0 +1,398 @@
+{
+  "id": "exponents-roots",
+  "number": 18,
+  "title": "Exponents and square roots",
+  "unitId": "exponents",
+  "summary": "A power $b^n$ means $n$ factors of the base $b$. You will use the exponent properties and their reasons, including zero and negative exponents, and you will find the nonnegative square root of a number.",
+  "estimatedMinutes": 35,
+  "objectives": [
+    "Evaluate powers, including $b^0 = 1$ for $b \\neq 0$, and name the base and the exponent.",
+    "Use the product, power, quotient, and negative-exponent rules, with the reason for each rule.",
+    "Find a square root, and use the sign of a power when the base is negative."
+  ],
+  "theory": [
+    {
+      "kind": "definition",
+      "title": "Power, base, and exponent",
+      "body": "In a power $b^n$, the **base** is $b$ and the **exponent** is the raised number $n$. When $n$ is a positive integer, $b^n$ means $n$ factors of $b$ multiplied together. We say \"$b$ to the $n$th power.\" So $2^3 = 2 \\times 2 \\times 2 = 8$. The exponent is $3$. The base is $2$. A **square** is a power with exponent $2$. A **cube** is a power with exponent $3$. By agreement, $b^0 = 1$ for any $b$ that is not zero. The power $0^0$ is not defined in this course."
+    },
+    {
+      "kind": "definition",
+      "title": "Square root",
+      "body": "A **square root** of a number $N$, written $\\sqrt{N}$, is a number $r$ that is not negative and that satisfies $r^2 = N$. So $\\sqrt{49} = 7$, because $7^2 = 49$. The sign $\\sqrt{\\phantom{N}}$ asks for the root that is not negative. Zero is allowed: $\\sqrt{0} = 0$. Both $7$ and $-7$ square to $49$, but $\\sqrt{49}$ means $7$ only. A negative number has no square root among the numbers in this course, because no number times itself is negative."
+    },
+    {
+      "kind": "property",
+      "title": "Product of powers",
+      "body": "For positive integers $m$ and $n$, $b^m \\times b^n = b^{m+n}$."
+    },
+    {
+      "kind": "proof",
+      "title": "Reason for the product of powers",
+      "body": "$b^m$ is $m$ factors of $b$, and $b^n$ is $n$ factors of $b$. Writing one product after the other writes $m + n$ factors of $b$. That product is $b^{m+n}$."
+    },
+    {
+      "kind": "property",
+      "title": "Power of a power",
+      "body": "For positive integers $m$ and $n$, $(b^m)^n = b^{mn}$."
+    },
+    {
+      "kind": "proof",
+      "title": "Reason for the power of a power",
+      "body": "$b^m$ is a group of $m$ factors of $b$. The exponent $n$ says to write that group $n$ times. $n$ groups of $m$ factors make $m \\times n$ factors. That count is the exponent. So $(b^m)^n = b^{mn}$."
+    },
+    {
+      "kind": "property",
+      "title": "Power of a product",
+      "body": "For a positive integer $n$, $(ab)^n = a^n b^n$."
+    },
+    {
+      "kind": "proof",
+      "title": "Reason for the power of a product",
+      "body": "$(ab)^n$ means the product $ab$ written $n$ times. That is $n$ factors of $a$ and $n$ factors of $b$. Multiplication may be regrouped, so gather the factors of $a$ and gather the factors of $b$. The result is $a^n \\times b^n$."
+    },
+    {
+      "kind": "property",
+      "title": "Power of a quotient",
+      "body": "For a positive integer $n$, and for $b$ not $0$, $\\left(\\frac{a}{b}\\right)^n = \\frac{a^n}{b^n}$."
+    },
+    {
+      "kind": "proof",
+      "title": "Reason for the power of a quotient",
+      "body": "$\\left(\\frac{a}{b}\\right)^n$ means the fraction $\\frac{a}{b}$ multiplied by itself $n$ times. Multiplying fractions multiplies the tops and multiplies the bottoms. The top is $n$ factors of $a$. The bottom is $n$ factors of $b$. That fraction is $\\frac{a^n}{b^n}$."
+    },
+    {
+      "kind": "property",
+      "title": "Quotient of powers",
+      "body": "For positive integers $m$ and $n$ with $m > n$, and for $b$ not $0$, $\\frac{b^m}{b^n} = b^{m-n}$. When $m = n$, $\\frac{b^m}{b^m} = 1$, and that agrees with $b^0 = 1$, because a number that is not $0$, divided by itself, is $1$."
+    },
+    {
+      "kind": "proof",
+      "title": "Reason for the quotient of powers",
+      "body": "The fraction has $m$ factors of $b$ on the top and $n$ factors of $b$ on the bottom. Cut one pair for each factor on the bottom. The number of factors left on the top is $m - n$. Those factors are $b^{m-n}$."
+    },
+    {
+      "kind": "property",
+      "title": "Negative exponent",
+      "body": "For a positive integer $n$, and for $b$ not $0$, $b^{-n} = \\frac{1}{b^n}$."
+    },
+    {
+      "kind": "proof",
+      "title": "Reason for the negative exponent",
+      "body": "Compute $\\frac{b^3}{b^5}$. The bottom has more factors than the top. Cut the $3$ pairs. Two factors of $b$ remain on the bottom, so the value is $\\frac{1}{b^2}$. The exponent subtraction gives $3 - 5 = -2$. For that subtraction to name the same value, $b^{-2}$ means $\\frac{1}{b^2}$. The same cutting, with $n$ factors left on the bottom, says $b^{-n} = \\frac{1}{b^n}$.\n\nThe quotient rule then works when the bottom exponent is larger, too. If the top has fewer factors, cutting leaves the extra factors on the bottom, so the value is $1$ over a power of $b$. That value is a negative power of $b$. Its exponent is the top exponent minus the bottom exponent. So $\\frac{b^m}{b^n} = b^{m-n}$ whenever $b$ is not $0$."
+    },
+    {
+      "kind": "property",
+      "title": "Sign of a power",
+      "body": "A negative base raised to an even exponent is positive. A negative base raised to an odd exponent is negative."
+    },
+    {
+      "kind": "proof",
+      "title": "Reason for the sign of a power",
+      "body": "A pair of negative factors has a positive product. An even exponent uses every factor in such a pair, so the product is positive. An odd exponent leaves one negative factor after the pairs are multiplied, so the product is negative."
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-56",
+      "title": "Example 56. Compute 2^5",
+      "prompt": "Compute $2^5$. Name the base and the exponent.",
+      "steps": [
+        "The base is $2$. The exponent is $5$. The power means $5$ factors of $2$.",
+        "$2 \\times 2 = 4$. Then $4 \\times 2 = 8$. Then $8 \\times 2 = 16$. Then $16 \\times 2 = 32$."
+      ],
+      "answer": "$32$"
+    },
+    {
+      "id": "ex-57",
+      "title": "Example 57. Compute 5^0",
+      "prompt": "Compute $5^0$.",
+      "steps": [
+        "The base is $5$, and $5$ is not $0$. The definition says $b^0 = 1$ for any $b$ that is not zero.",
+        "So $5^0 = 1$."
+      ],
+      "answer": "$1$"
+    },
+    {
+      "id": "ex-58",
+      "title": "Example 58. Compute 3^2 × 3^3",
+      "prompt": "Compute $3^2 \\times 3^3$.",
+      "steps": [
+        "The bases are the same. The property says $b^m \\times b^n = b^{m+n}$. Add the exponents: $2 + 3 = 5$. So $3^2 \\times 3^3 = 3^5$.",
+        "$3^5$ means $5$ factors of $3$. $3 \\times 3 = 9$. Then $9 \\times 3 = 27$. Then $27 \\times 3 = 81$. Then $81 \\times 3 = 243$.",
+        "Check by multiplying the powers separately. $3^2 = 9$ and $3^3 = 27$. Then $9 \\times 27 = 9 \\times 20 + 9 \\times 7 = 180 + 63 = 243$."
+      ],
+      "answer": "$243$"
+    },
+    {
+      "id": "ex-59",
+      "title": "Example 59. Compute (2^3)^2",
+      "prompt": "Compute $(2^3)^2$.",
+      "steps": [
+        "This is a power of a power. The rule says $(b^m)^n = b^{mn}$. The inside exponent is $3$ and the outside exponent is $2$.",
+        "Multiply the exponents: $3 \\times 2 = 6$. So $(2^3)^2 = 2^6$.",
+        "$2^6$ means $6$ factors of $2$. $2 \\times 2 = 4$. Then $4 \\times 2 = 8$. Then $8 \\times 2 = 16$. Then $16 \\times 2 = 32$. Then $32 \\times 2 = 64$.",
+        "Check by computing the inside first. $2^3 = 8$. Then $8^2 = 64$."
+      ],
+      "answer": "$64$"
+    },
+    {
+      "id": "ex-60",
+      "title": "Example 60. Compute (4 × 3)^2",
+      "prompt": "Compute $(4 \\times 3)^2$.",
+      "steps": [
+        "This is a power of a product. The rule says $(ab)^n = a^n b^n$. So $(4 \\times 3)^2 = 4^2 \\times 3^2$.",
+        "$4^2 = 16$ and $3^2 = 9$. Then $16 \\times 9 = 144$.",
+        "Check by multiplying inside the parentheses first. $4 \\times 3 = 12$. Then $12^2 = 144$."
+      ],
+      "answer": "$144$"
+    },
+    {
+      "id": "ex-61",
+      "title": "Example 61. Compute (3/5)^2",
+      "prompt": "Compute $\\left(\\frac{3}{5}\\right)^2$.",
+      "steps": [
+        "This is a power of a quotient. The rule says $\\left(\\frac{a}{b}\\right)^n = \\frac{a^n}{b^n}$. So $\\left(\\frac{3}{5}\\right)^2 = \\frac{3^2}{5^2}$.",
+        "$3^2 = 9$ and $5^2 = 25$. The value is $\\frac{9}{25}$.",
+        "Check by multiplying the fraction by itself. $\\frac{3}{5} \\times \\frac{3}{5} = \\frac{3 \\times 3}{5 \\times 5} = \\frac{9}{25}$."
+      ],
+      "answer": "$\\frac{9}{25}$"
+    },
+    {
+      "id": "ex-62",
+      "title": "Example 62. Compute 10^4 / 10^2",
+      "prompt": "Compute $\\frac{10^4}{10^2}$.",
+      "steps": [
+        "The bases are the same, and the top exponent is larger. The quotient rule says $\\frac{b^m}{b^n} = b^{m-n}$.",
+        "Subtract the exponents: $4 - 2 = 2$. So $\\frac{10^4}{10^2} = 10^2$.",
+        "$10^2 = 100$.",
+        "Check by the values. $10^4 = 10,000$ and $10^2 = 100$. Then $\\frac{10,000}{100} = 100$."
+      ],
+      "answer": "$100$"
+    },
+    {
+      "id": "ex-63",
+      "title": "Example 63. Compute 3^2 / 3^5",
+      "prompt": "Compute $\\frac{3^2}{3^5}$.",
+      "steps": [
+        "The bases are the same, and the bottom exponent is larger. Subtract the exponents: $2 - 5 = -3$. So $\\frac{3^2}{3^5} = 3^{-3}$.",
+        "A negative exponent means $1$ over the matching positive power. $3^{-3} = \\frac{1}{3^3}$.",
+        "$3^3 = 27$. The value is $\\frac{1}{27}$.",
+        "Check by the values. $3^2 = 9$ and $3^5 = 243$. Then $\\frac{9}{243}$. Cut the shared factor $9$. Since $\\frac{243}{9} = 27$, the fraction $\\frac{9}{243}$ equals $\\frac{1}{27}$."
+      ],
+      "answer": "$\\frac{1}{27}$"
+    },
+    {
+      "id": "ex-64",
+      "title": "Example 64. Compute 5^{-2}",
+      "prompt": "Compute $5^{-2}$.",
+      "steps": [
+        "The exponent is negative. The rule says $b^{-n} = \\frac{1}{b^n}$. So $5^{-2} = \\frac{1}{5^2}$.",
+        "$5^2 = 25$. The value is $\\frac{1}{25}$."
+      ],
+      "answer": "$\\frac{1}{25}$"
+    },
+    {
+      "id": "ex-65",
+      "title": "Example 65. Compute (−5)^2",
+      "prompt": "Compute $(-5)^2$.",
+      "steps": [
+        "The base is negative. The exponent $2$ is even. The sign rule says the result is positive.",
+        "Multiply: $(-5) \\times (-5) = 25$. A negative times a negative is positive."
+      ],
+      "answer": "$25$"
+    },
+    {
+      "id": "ex-66",
+      "title": "Example 66. Compute (−2)^5",
+      "prompt": "Compute $(-2)^5$.",
+      "steps": [
+        "The base is negative. The exponent $5$ is odd. The sign rule says the result is negative.",
+        "$(-2) \\times (-2) = 4$. Then $4 \\times (-2) = -8$. Then $-8 \\times (-2) = 16$. Then $16 \\times (-2) = -32$.",
+        "Five negative factors is an odd count, so the product is negative."
+      ],
+      "answer": "$-32$"
+    },
+    {
+      "id": "ex-67",
+      "title": "Example 67. Compute √144",
+      "prompt": "Compute $\\sqrt{144}$.",
+      "steps": [
+        "Find the number $r$ that is not negative and that satisfies $r \\times r = 144$.",
+        "$12 \\times 12 = 144$. So $r = 12$.",
+        "The number $-12$ also satisfies $(-12) \\times (-12) = 144$. The symbol $\\sqrt{\\phantom{N}}$ asks for the root that is not negative, so $\\sqrt{144}$ means $12$."
+      ],
+      "answer": "$12$"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "What is $3^4$?",
+      "choices": [
+        { "id": "a", "text": "$12$" },
+        { "id": "b", "text": "$64$" },
+        { "id": "c", "text": "$81$" },
+        { "id": "d", "text": "$27$" }
+      ],
+      "answerId": "c",
+      "explanation": "$3^4$ means $4$ factors of $3$: $3 \\times 3 \\times 3 \\times 3$. $3 \\times 3 = 9$, then $9 \\times 3 = 27$, then $27 \\times 3 = 81$. Multiplying $3 \\times 4$ would treat the exponent as a factor."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "What is $7^0$?",
+      "choices": [
+        { "id": "a", "text": "$0$" },
+        { "id": "b", "text": "$1$" },
+        { "id": "c", "text": "$7$" },
+        { "id": "d", "text": "undefined, because the exponent is $0$" }
+      ],
+      "answerId": "b",
+      "explanation": "By agreement, $b^0 = 1$ for any $b$ that is not zero. The base $7$ is not zero, so $7^0 = 1$. The power $0^0$ is not defined in this course, but $7^0$ is defined."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "What is $\\sqrt{81}$?",
+      "choices": [
+        { "id": "a", "text": "$9$" },
+        { "id": "b", "text": "$-9$" },
+        { "id": "c", "text": "$40.5$" },
+        { "id": "d", "text": "$8$" }
+      ],
+      "answerId": "a",
+      "explanation": "A square root $\\sqrt{N}$ is the number $r$ that is not negative and that satisfies $r^2 = N$. $9 \\times 9 = 81$, so $\\sqrt{81} = 9$. The number $-9$ also squares to $81$, but the symbol $\\sqrt{\\phantom{N}}$ asks for the nonnegative root only."
+    },
+    {
+      "id": "q9",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "What is $2^5$?",
+      "choices": [
+        { "id": "a", "text": "$10$" },
+        { "id": "b", "text": "$25$" },
+        { "id": "c", "text": "$32$" },
+        { "id": "d", "text": "$7$" }
+      ],
+      "answerId": "c",
+      "explanation": "$2^5$ means $5$ factors of $2$: $2 \\times 2 \\times 2 \\times 2 \\times 2$. $2 \\times 2 = 4$, then $4 \\times 2 = 8$, then $8 \\times 2 = 16$, then $16 \\times 2 = 32$. Multiplying $2 \\times 5$ would give $10$, which is not a power."
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "Simplify $2^3 \\times 2^4$.",
+      "choices": [
+        { "id": "a", "text": "$2^{12}$" },
+        { "id": "b", "text": "$4^7$" },
+        { "id": "c", "text": "$2^7$" },
+        { "id": "d", "text": "$2^1$" }
+      ],
+      "answerId": "c",
+      "explanation": "The bases are the same, so add the exponents: $2^3 \\times 2^4 = 2^{3+4} = 2^7$. Multiplying the exponents would be the power-of-a-power rule, which is a different situation. $2^7 = 128$, and $8 \\times 16 = 128$."
+    },
+    {
+      "id": "q5",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "Simplify $(5^2)^3$.",
+      "choices": [
+        { "id": "a", "text": "$5^5$" },
+        { "id": "b", "text": "$5^6$" },
+        { "id": "c", "text": "$5^8$" },
+        { "id": "d", "text": "$10^3$" }
+      ],
+      "answerId": "b",
+      "explanation": "A power of a power multiplies the exponents: $(5^2)^3 = 5^{2 \\times 3} = 5^6$. Adding the exponents would give $5^5$, which is the product rule, not the power-of-a-power rule. Multiplying the base by the outer exponent would give $10^3$, which is a different computation."
+    },
+    {
+      "id": "q6",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "What is $4^{-2}$?",
+      "choices": [
+        { "id": "a", "text": "$-16$" },
+        { "id": "b", "text": "$-8$" },
+        { "id": "c", "text": "$\\frac{1}{8}$" },
+        { "id": "d", "text": "$\\frac{1}{16}$" }
+      ],
+      "answerId": "d",
+      "explanation": "A negative exponent means $1$ over the matching positive power: $4^{-2} = \\frac{1}{4^2}$. And $4^2 = 16$, so the value is $\\frac{1}{16}$. A negative exponent does not make the value negative."
+    },
+    {
+      "id": "q7",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "What is $(-3)^4$?",
+      "choices": [
+        { "id": "a", "text": "$-81$" },
+        { "id": "b", "text": "$81$" },
+        { "id": "c", "text": "$-12$" },
+        { "id": "d", "text": "$12$" }
+      ],
+      "answerId": "b",
+      "explanation": "The base is negative and the exponent $4$ is even, so the result is positive. $(-3)^4$ means four factors of $-3$. Pair them: $(-3) \\times (-3) = 9$, and $9 \\times 9 = 81$. An even count of negative factors gives a positive product."
+    },
+    {
+      "id": "q8",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "Simplify $\\frac{2^3}{2^7}$.",
+      "choices": [
+        { "id": "a", "text": "$2^4$" },
+        { "id": "b", "text": "$\\frac{1}{16}$" },
+        { "id": "c", "text": "$-4$" },
+        { "id": "d", "text": "$\\frac{1}{8}$" }
+      ],
+      "answerId": "b",
+      "explanation": "Subtract the exponents: $3 - 7 = -4$, so $\\frac{2^3}{2^7} = 2^{-4} = \\frac{1}{2^4} = \\frac{1}{16}$. Check by values: $\\frac{8}{128} = \\frac{1}{16}$. The exponent difference $-4$ is not the value of the quotient. Subtracting in the wrong order would give $2^4 = 16$."
+    },
+    {
+      "id": "q10",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "Simplify $\\frac{3^6}{3^2}$.",
+      "choices": [
+        { "id": "a", "text": "$3^4$" },
+        { "id": "b", "text": "$3^8$" },
+        { "id": "c", "text": "$3^3$" },
+        { "id": "d", "text": "$1^4$" }
+      ],
+      "answerId": "a",
+      "explanation": "When the bases are the same, divide powers by subtracting the exponents: $\\frac{3^6}{3^2} = 3^{6-2} = 3^4$. Adding the exponents would be the product rule, which gives $3^8$. The bases stay $3$; they are not divided to make base $1$."
+    },
+    {
+      "id": "q11",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "What is $\\sqrt{144} + 5^0$?",
+      "choices": [
+        { "id": "a", "text": "$12$" },
+        { "id": "b", "text": "$13$" },
+        { "id": "c", "text": "$17$" },
+        { "id": "d", "text": "$145$" }
+      ],
+      "answerId": "b",
+      "explanation": "$\\sqrt{144} = 12$, because $12 \\times 12 = 144$. And $5^0 = 1$. Then $12 + 1 = 13$. The choice $12$ forgets to add $5^0$. The square root is the nonnegative root, so it is $12$, not $-12$."
+    },
+    {
+      "id": "q12",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "Simplify $(2^3)^2 \\times 2^{-4}$.",
+      "choices": [
+        { "id": "a", "text": "$2^2$" },
+        { "id": "b", "text": "$2^{10}$" },
+        { "id": "c", "text": "$2^{-2}$" },
+        { "id": "d", "text": "$4^2$" }
+      ],
+      "answerId": "a",
+      "explanation": "A power of a power multiplies the exponents: $(2^3)^2 = 2^{6}$. Then multiply powers with the same base by adding exponents: $2^6 \\times 2^{-4} = 2^{6 + (-4)} = 2^2$. Adding $3 + 2$ instead of multiplying would give the wrong first exponent. The choice $4^2$ changes the base and squares $4$."
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "id": "fractions",
+  "number": 7,
+  "title": "Fractions",
+  "unitId": "fractions-decimals",
+  "summary": "A fraction is a part of a whole and also the result of dividing one number by another. Equivalent fractions name the same amount, because multiplying the numerator and the denominator by the same nonzero whole number multiplies the fraction by 1. A fraction is in lowest terms when the numerator and denominator share no prime factor.",
+  "estimatedMinutes": 18,
+  "objectives": [
+    "Name the numerator and denominator and tell proper, improper, and unit fractions apart.",
+    "Explain why the denominator of a fraction is never 0.",
+    "Prove that multiplying the numerator and denominator by the same nonzero whole number gives an equivalent fraction.",
+    "Write a fraction in lowest terms by cutting shared prime factors."
+  ],
+  "theory": [
+    {
+      "kind": "definition",
+      "title": "Fraction, numerator, and denominator",
+      "body": "A **fraction** is a part of a whole. It is also the result of dividing one number by another. The bar from section 2 is the notation. The number above the bar is the **numerator**. It is the dividend: it counts the pieces you have. The number below the bar is the **denominator**. It is the divisor: it tells how many equal pieces make one whole. The denominator is never $0$. Section 2 showed that dividing by $0$ has no answer.\n\nIn $\\frac{3}{4}$ the denominator is $4$, so one whole was cut into $4$ equal pieces. The numerator is $3$, so you have $3$ of those pieces. The same amount is what one person gets when $3$ identical wholes are shared equally among $4$ people. On a number line, cut the segment from $0$ to $1$ into $4$ equal parts and take $3$ of them. You reach that same amount. With letters, $\\frac{a}{b}$ means $a$ pieces of a whole cut into $b$ equal pieces, which is $a$ divided by $b$."
+    },
+    {
+      "kind": "definition",
+      "title": "Proper, improper, and unit fractions",
+      "body": "A **proper fraction** has numerator smaller than denominator, such as $\\frac{3}{4}$. An **improper fraction** has numerator greater than or equal to the denominator, such as $\\frac{7}{4}$. A **unit fraction** has numerator $1$, such as $\\frac{1}{5}$."
+    },
+    {
+      "kind": "property",
+      "title": "Equivalent fractions",
+      "body": "$$\\frac{a}{b} = \\frac{a \\times k}{b \\times k}$$\n\nfor any whole number $k$ that is not zero. The fractions name the same amount. They are called **equivalent**."
+    },
+    {
+      "kind": "proof",
+      "title": "Proof of equivalent fractions",
+      "body": "$\\frac{k}{k} = 1$, because a number divided by itself is $1$: you have every piece the whole was cut into. Multiplying by $1$ does not change a number. And\n\n$$\\frac{a}{b} \\times \\frac{k}{k} = \\frac{a \\times k}{b \\times k}$$\n\nwhich is the rule for multiplying fractions proved in section 9. So the new fraction equals the old one."
+    },
+    {
+      "kind": "definition",
+      "title": "Lowest terms",
+      "body": "A fraction is in **lowest terms**, or **simplest form**, when the numerator and the denominator share no prime factor. Their GCF is then $1$."
+    },
+    {
+      "kind": "text",
+      "title": "How to simplify a fraction",
+      "body": "To simplify, write the prime factorization of the top and the prime factorization of the bottom. A prime that appears in both lists is a shared factor. Cut one copy of it from the top and one copy of it from the bottom. That pair is the fraction $\\frac{p}{p}$. And $\\frac{p}{p} = 1$, so cutting it removes a factor of $1$ and the amount stays the same. Cut the next shared prime the same way. Stop when no prime is left in both lists. Multiply the primes still on top. Multiply the primes still on the bottom.\n\nCut only as many copies of a prime as the side that has fewer of them. A copy with no partner stays where it is. The primes you cut, multiplied together, are the GCF of the top and the bottom. Dividing the top and the bottom by that GCF in one step is the same cutting done all at once."
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-9",
+      "title": "Simplify 18/24",
+      "prompt": "Simplify $\\frac{18}{24}$.",
+      "steps": [
+        "$18 = 2 \\times 3 \\times 3$. And $24 = 2 \\times 2 \\times 2 \\times 3$.",
+        "Write $\\frac{18}{24} = \\frac{2 \\times 3 \\times 3}{2 \\times 2 \\times 2 \\times 3}$.",
+        "Cut one $2$ from the top and one $2$ from the bottom. That pair is $\\frac{2}{2} = 1$.",
+        "Cut one $3$ from the top and one $3$ from the bottom. That pair is $\\frac{3}{3} = 1$.",
+        "The top has one $3$ left. The bottom has $2 \\times 2$ left. Those two $2$s have no partner on the top, so they stay. $2 \\times 2 = 4$.",
+        "$\\frac{18}{24} = \\frac{3}{4}$. Check: $\\frac{3}{4}$ of $24$ is $18$.",
+        "The primes cut were $2$ and $3$. Their product is $6$, and $6$ is $\\mathrm{GCF}(18, 24)$. Dividing $18$ and $24$ by $6$ gives the same $3$ and $4$."
+      ],
+      "answer": "$\\frac{3}{4}$"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "In the fraction $\\frac{5}{8}$, what is the denominator?",
+      "choices": [
+        { "id": "a", "text": "$5$" },
+        { "id": "b", "text": "$8$" },
+        { "id": "c", "text": "$13$" },
+        { "id": "d", "text": "$3$" }
+      ],
+      "answerId": "b",
+      "explanation": "The number above the bar is the numerator. The number below the bar is the denominator. In $\\frac{5}{8}$, the numerator is $5$ and the denominator is $8$. The denominator tells how many equal pieces make one whole. Choice $c$ adds $5 + 8$. Choice $d$ subtracts $8 - 5$."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "Which fraction is improper?",
+      "choices": [
+        { "id": "a", "text": "$\\frac{2}{5}$" },
+        { "id": "b", "text": "$\\frac{1}{6}$" },
+        { "id": "c", "text": "$\\frac{9}{4}$" },
+        { "id": "d", "text": "$\\frac{3}{8}$" }
+      ],
+      "answerId": "c",
+      "explanation": "An improper fraction has numerator greater than or equal to the denominator. In $\\frac{9}{4}$, the numerator $9$ is greater than the denominator $4$. The fractions $\\frac{2}{5}$, $\\frac{1}{6}$, and $\\frac{3}{8}$ have numerators smaller than their denominators, so they are proper. The fraction $\\frac{1}{6}$ is also a unit fraction."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "Why can the denominator of a fraction never be $0$?",
+      "choices": [
+        { "id": "a", "text": "Because a numerator of $0$ is already not allowed." },
+        { "id": "b", "text": "Because the denominator is the divisor, and dividing by $0$ has no answer." },
+        { "id": "c", "text": "Because a whole cannot be cut into equal pieces." },
+        { "id": "d", "text": "Because every fraction must be less than $1$." }
+      ],
+      "answerId": "b",
+      "explanation": "A fraction is also a division. The denominator is the divisor. Section 2 showed that dividing by $0$ has no answer, so the denominator is never $0$. A numerator of $0$ is allowed: $\\frac{0}{5} = 0$. A whole can be cut into equal pieces; that is what the denominator counts. An improper fraction can be greater than $1$."
+    },
+    {
+      "id": "q9",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "In the fraction $\\frac{5}{8}$, what is the numerator?",
+      "choices": [
+        { "id": "a", "text": "$5$" },
+        { "id": "b", "text": "$8$" },
+        { "id": "c", "text": "$13$" },
+        { "id": "d", "text": "$3$" }
+      ],
+      "answerId": "a",
+      "explanation": "The numerator is the number above the bar. In $\\frac{5}{8}$, the numerator is $5$. The denominator is the number below the bar, which is $8$."
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "Which fraction is equivalent to $\\frac{2}{3}$?",
+      "choices": [
+        { "id": "a", "text": "$\\frac{4}{5}$" },
+        { "id": "b", "text": "$\\frac{5}{6}$" },
+        { "id": "c", "text": "$\\frac{8}{12}$" },
+        { "id": "d", "text": "$\\frac{2}{6}$" }
+      ],
+      "answerId": "c",
+      "explanation": "Equivalent fractions come from multiplying the numerator and the denominator by the same nonzero whole number. Multiply $\\frac{2}{3}$ by $\\frac{4}{4}$: $\\frac{2 \\times 4}{3 \\times 4} = \\frac{8}{12}$. Choice $a$ adds $2$ to both the top and the bottom. Choice $b$ adds $3$ to both. Choice $d$ multiplies only the denominator by $2$."
+    },
+    {
+      "id": "q5",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "Simplify $\\frac{16}{20}$.",
+      "choices": [
+        { "id": "a", "text": "$\\frac{8}{10}$" },
+        { "id": "b", "text": "$\\frac{4}{5}$" },
+        { "id": "c", "text": "$\\frac{2}{5}$" },
+        { "id": "d", "text": "$\\frac{16}{20}$" }
+      ],
+      "answerId": "b",
+      "explanation": "Factor: $16 = 2 \\times 2 \\times 2 \\times 2$ and $20 = 2 \\times 2 \\times 5$. Cut two shared $2$s. The top keeps $2 \\times 2 = 4$. The bottom keeps $5$. So $\\frac{16}{20} = \\frac{4}{5}$. The GCF is $4$, and dividing both by $4$ gives the same result. Choice $a$ cuts only one $2$, so $\\frac{8}{10}$ is not yet in lowest terms. Choice $c$ cuts too many factors from the top. Choice $d$ is the original fraction."
+    },
+    {
+      "id": "q6",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "A pizza is cut into $8$ equal slices. Jordan eats $3$ slices. What fraction of the pizza is left?",
+      "choices": [
+        { "id": "a", "text": "$\\frac{3}{8}$" },
+        { "id": "b", "text": "$\\frac{5}{8}$" },
+        { "id": "c", "text": "$\\frac{3}{5}$" },
+        { "id": "d", "text": "$\\frac{8}{3}$" }
+      ],
+      "answerId": "b",
+      "explanation": "The whole pizza is $8$ equal pieces, so the denominator is $8$. Jordan eats $3$ pieces, so $8 - 3 = 5$ pieces are left. The fraction left is $\\frac{5}{8}$. Choice $a$ is the fraction eaten. Choice $c$ uses the leftover pieces as the denominator. Choice $d$ swaps numerator and denominator of the eaten fraction."
+    },
+    {
+      "id": "q10",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "Which fraction is equivalent to $\\frac{3}{4}$?",
+      "choices": [
+        { "id": "a", "text": "$\\frac{6}{7}$" },
+        { "id": "b", "text": "$\\frac{9}{12}$" },
+        { "id": "c", "text": "$\\frac{3}{8}$" },
+        { "id": "d", "text": "$\\frac{4}{3}$" }
+      ],
+      "answerId": "b",
+      "explanation": "Multiply the numerator and the denominator by the same nonzero number. $3 \\times 3 = 9$ and $4 \\times 3 = 12$, so $\\frac{3}{4} = \\frac{9}{12}$. The fraction $\\frac{6}{7}$ adds $3$ to both parts, which does not keep the same amount. $\\frac{4}{3}$ swaps the numerator and the denominator."
+    },
+    {
+      "id": "q7",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "Simplify $\\frac{45}{75}$ by cutting shared primes. What is the GCF of $45$ and $75$, and what is the simplified fraction?",
+      "choices": [
+        { "id": "a", "text": "GCF $5$, simplified $\\frac{9}{15}$" },
+        { "id": "b", "text": "GCF $15$, simplified $\\frac{3}{5}$" },
+        { "id": "c", "text": "GCF $15$, simplified $\\frac{9}{15}$" },
+        { "id": "d", "text": "GCF $3$, simplified $\\frac{15}{25}$" }
+      ],
+      "answerId": "b",
+      "explanation": "Factor: $45 = 3 \\times 3 \\times 5$ and $75 = 3 \\times 5 \\times 5$. Cut one shared $3$ and one shared $5$. The top keeps $3$. The bottom keeps $5$. So $\\frac{45}{75} = \\frac{3}{5}$. The primes cut are $3$ and $5$, and $3 \\times 5 = 15$, which is $\\mathrm{GCF}(45, 75)$. Dividing both by $15$ gives $\\frac{3}{5}$. Choice $a$ cuts only the $5$. Choice $c$ names the GCF correctly but stops before finishing the cut. Choice $d$ cuts only the $3$."
+    },
+    {
+      "id": "q8",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "Which argument correctly shows that $\\frac{4}{6} = \\frac{2}{3}$?",
+      "choices": [
+        { "id": "a", "text": "Subtract $2$ from the numerator and the denominator: $\\frac{4 - 2}{6 - 2} = \\frac{2}{4}$, and $\\frac{2}{4}$ is close to $\\frac{2}{3}$." },
+        { "id": "b", "text": "Write $\\frac{4}{6} = \\frac{2 \\times 2}{3 \\times 2}$. Cut the pair $\\frac{2}{2} = 1$. The amount stays the same, so $\\frac{4}{6} = \\frac{2}{3}$." },
+        { "id": "c", "text": "Add the numerator and denominator: $4 + 6 = 10$ and $2 + 3 = 5$, and $10$ is twice $5$." },
+        { "id": "d", "text": "The numerators $4$ and $2$ are both even, so the fractions are equal." }
+      ],
+      "answerId": "b",
+      "explanation": "To simplify, cut a shared prime from the top and the bottom. The pair $\\frac{2}{2}$ equals $1$, so cutting it does not change the amount. That is why $\\frac{4}{6} = \\frac{2}{3}$. Choice $a$ subtracts the same number from the top and the bottom, which does not keep the amount the same: $\\frac{2}{4} = \\frac{1}{2}$, not $\\frac{2}{3}$. Choice $c$ compares sums, not the fractions. Choice $d$ uses even numerators, which does not make two fractions equal."
+    },
+    {
+      "id": "q11",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "Write $\\frac{28}{42}$ in lowest terms.",
+      "choices": [
+        { "id": "a", "text": "$\\frac{14}{21}$" },
+        { "id": "b", "text": "$\\frac{4}{6}$" },
+        { "id": "c", "text": "$\\frac{2}{3}$" },
+        { "id": "d", "text": "$\\frac{7}{6}$" }
+      ],
+      "answerId": "c",
+      "explanation": "The GCF of $28$ and $42$ is $14$. Cut the shared $14$: $\\frac{28}{42} = \\frac{2}{3}$. Check: $2 \\times 14 = 28$ and $3 \\times 14 = 42$. The fractions $\\frac{14}{21}$ and $\\frac{4}{6}$ are equivalent, but they are not in lowest terms because $14$ and $21$ still share $7$, and $4$ and $6$ still share $2$."
+    },
+    {
+      "id": "q12",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "Which statement correctly compares $\\frac{3}{5}$ and $\\frac{5}{8}$?",
+      "choices": [
+        { "id": "a", "text": "$\\frac{3}{5} > \\frac{5}{8}$, because $3 + 5 < 5 + 8$." },
+        { "id": "b", "text": "$\\frac{3}{5} < \\frac{5}{8}$, because the cross products give $3 \\times 8 = 24$ and $5 \\times 5 = 25$, and $24 < 25$." },
+        { "id": "c", "text": "$\\frac{3}{5} = \\frac{5}{8}$, because both fractions are less than $1$." },
+        { "id": "d", "text": "$\\frac{3}{5} > \\frac{5}{8}$, because $5 > 3$." }
+      ],
+      "answerId": "b",
+      "explanation": "To compare $\\frac{a}{b}$ and $\\frac{c}{d}$, compare the cross products $a \\times d$ and $b \\times c$. Here $3 \\times 8 = 24$ and $5 \\times 5 = 25$. Because $24 < 25$, $\\frac{3}{5} < \\frac{5}{8}$. Adding numerators and denominators does not compare the amounts. Both fractions being less than $1$ does not make them equal."
+    }
+  ]
+}

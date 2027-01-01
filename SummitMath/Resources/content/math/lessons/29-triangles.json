@@ -1,0 +1,751 @@
+{
+  "id": "triangles",
+  "number": 29,
+  "title": "Triangles and the Pythagorean theorem",
+  "unitId": "geometry",
+  "summary": "Triangles are classified by sides and angles. The interior angles add to 180 degrees, an exterior angle equals the sum of the two remote interior angles, and the Pythagorean theorem relates the sides of a right triangle. Special right triangles have side ratios worth remembering.",
+  "estimatedMinutes": 22,
+  "objectives": [
+    "Classify triangles as equilateral, isosceles, scalene, or right, and name the hypotenuse and legs.",
+    "Use the angle-sum theorem, the exterior-angle theorem, and the triangle inequality.",
+    "Use the Pythagorean theorem and its converse, including common triples.",
+    "Use the side ratios of 45-45-90 and 30-60-90 triangles."
+  ],
+  "theory": [
+    {
+      "kind": "definition",
+      "title": "Triangles",
+      "body": "A **triangle** is the figure made by three segments that meet end to end and enclose one region. An **equilateral** triangle has all three sides equal, and then all three angles equal $60^\\circ$. An **isosceles** triangle has at least two sides equal. The angles opposite those equal sides are equal. A **scalene** triangle has no two sides equal. A **right triangle** has one right angle. The side opposite the right angle is the **hypotenuse**. The other two sides are the **legs**.",
+      "figure": {
+        "type": "geometry",
+        "caption": "A right triangle: the legs meet at the right angle, and the hypotenuse is opposite that angle.",
+        "shapes": [
+          {
+            "kind": "right-triangle",
+            "width": 3,
+            "height": 4,
+            "sideLabels": [
+              "leg",
+              "leg",
+              "hypotenuse"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kind": "theorem",
+      "title": "Angle sum of a triangle",
+      "body": "The three interior angles of a triangle add to $180^\\circ$.",
+      "figure": {
+        "type": "geometry",
+        "caption": "The three interior angles of triangle ABC add to $180^\\circ$.",
+        "shapes": [
+          {
+            "kind": "polygon",
+            "fill": true,
+            "color": "navy",
+            "vertices": [
+              {
+                "x": 3.0,
+                "y": 4.2,
+                "label": "A"
+              },
+              {
+                "x": 0.6,
+                "y": 0.8,
+                "label": "B"
+              },
+              {
+                "x": 5.6,
+                "y": 0.8,
+                "label": "C"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kind": "proof",
+      "title": "Proof of the angle sum",
+      "body": "Draw triangle $ABC$, with $A$ at the top and $BC$ along the bottom. Through $A$, draw the line parallel to $BC$. The angle between the left side of that line and side $AB$ equals angle $B$, because those are alternate interior angles for the transversal $AB$. The angle between the right side of that line and side $AC$ equals angle $C$, for the transversal $AC$. Those two angles and angle $A$ sit next to each other on the straight line through $A$, so they add to $180^\\circ$. Therefore angle $A$ + angle $B$ + angle $C$ = $180^\\circ$.",
+      "figure": {
+        "type": "geometry",
+        "caption": "The three arcs on the straight line match angle B, angle A, and angle C. A straight line is $180^\\circ$.",
+        "shapes": [
+          {
+            "kind": "line",
+            "x1": 0.4,
+            "y1": 4.2,
+            "x2": 6.4,
+            "y2": 4.2,
+            "dashed": true,
+            "color": "muted"
+          },
+          {
+            "kind": "polygon",
+            "color": "navy",
+            "vertices": [
+              {
+                "x": 3.4,
+                "y": 4.2,
+                "label": "A"
+              },
+              {
+                "x": 0.8,
+                "y": 0.8,
+                "label": "B"
+              },
+              {
+                "x": 6.0,
+                "y": 0.8,
+                "label": "C"
+              }
+            ]
+          },
+          {
+            "kind": "angle",
+            "x": 3.4,
+            "y": 4.2,
+            "x1": 0.4,
+            "y1": 4.2,
+            "x2": 0.8,
+            "y2": 0.8,
+            "label": "angle B",
+            "color": "coral",
+            "rays": false
+          },
+          {
+            "kind": "angle",
+            "x": 3.4,
+            "y": 4.2,
+            "x1": 0.8,
+            "y1": 0.8,
+            "x2": 6.0,
+            "y2": 0.8,
+            "label": "angle A",
+            "color": "coral",
+            "rays": false
+          },
+          {
+            "kind": "angle",
+            "x": 3.4,
+            "y": 4.2,
+            "x1": 6.4,
+            "y1": 4.2,
+            "x2": 6.0,
+            "y2": 0.8,
+            "label": "angle C",
+            "color": "coral",
+            "rays": false
+          }
+        ]
+      }
+    },
+    {
+      "kind": "theorem",
+      "title": "Exterior angle",
+      "body": "An exterior angle of a triangle, formed by extending one side, equals the sum of the two interior angles that are not next to it.",
+      "figure": {
+        "type": "geometry",
+        "caption": "The exterior angle equals the sum of the two remote interior angles.",
+        "shapes": [
+          {
+            "kind": "polygon",
+            "color": "navy",
+            "vertices": [
+              {
+                "x": 1.0,
+                "y": 3.4,
+                "label": "A"
+              },
+              {
+                "x": 0.4,
+                "y": 0.8,
+                "label": "B"
+              },
+              {
+                "x": 4.2,
+                "y": 0.8,
+                "label": "C"
+              }
+            ]
+          },
+          {
+            "kind": "ray",
+            "x1": 4.2,
+            "y1": 0.8,
+            "x2": 6.4,
+            "y2": 0.8,
+            "color": "teal"
+          },
+          {
+            "kind": "label",
+            "x": 5.2,
+            "y": 1.6,
+            "label": "exterior",
+            "color": "coral"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "proof",
+      "title": "Proof of the exterior angle theorem",
+      "body": "The exterior angle and the interior angle next to it form a linear pair, so they add to $180^\\circ$. The three interior angles also add to $180^\\circ$. Remove the shared interior angle from both sums. What remains of the exterior angle equals the sum of the other two interior angles."
+    },
+    {
+      "kind": "property",
+      "title": "Triangle inequality",
+      "body": "Each side of a triangle is shorter than the sum of the other two, and longer than their difference. Sides $2$, $3$, and $8$ do not form a triangle, because $2 + 3$ is not greater than $8$.",
+      "figure": {
+        "type": "geometry",
+        "caption": "The straight side is shorter than the path through the third vertex.",
+        "shapes": [
+          {
+            "kind": "polygon",
+            "fill": true,
+            "color": "navy",
+            "vertices": [
+              {
+                "x": 0.8,
+                "y": 0.8,
+                "label": "A"
+              },
+              {
+                "x": 5.4,
+                "y": 0.8,
+                "label": "B"
+              },
+              {
+                "x": 2.4,
+                "y": 3.6,
+                "label": "C"
+              }
+            ],
+            "sideLabels": [
+              "c",
+              "a",
+              "b"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kind": "proof",
+      "title": "Reason for the triangle inequality",
+      "body": "The straight path from one vertex to another is the shortest path. Going by way of the third vertex is a longer path, so that detour is longer than the side it replaces."
+    },
+    {
+      "kind": "theorem",
+      "title": "Pythagorean theorem",
+      "body": "In a right triangle with legs $a$ and $b$ and hypotenuse $c$, $a^2 + b^2 = c^2$.",
+      "figure": {
+        "type": "geometry",
+        "caption": "In a right triangle, $a^2 + b^2 = c^2$.",
+        "shapes": [
+          {
+            "kind": "right-triangle",
+            "width": 3,
+            "height": 4,
+            "sideLabels": [
+              "a",
+              "b",
+              "c"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kind": "proof",
+      "title": "Proof of the Pythagorean theorem",
+      "body": "Draw a square whose side is $a + b$. Into the four corners place four copies of the right triangle, each with the right angle in a corner of the big square, leg $b$ along one side and leg $a$ along the next. The four hypotenuses form an inner square of side $c$. The area of the big square is $(a + b)^2 = a^2 + 2ab + b^2$. The four triangles have total area $4 \\times \\frac{1}{2}ab = 2ab$. Subtract: the inner square has area $a^2 + 2ab + b^2 - 2ab = a^2 + b^2$. But that inner square also has area $c^2$. Therefore $a^2 + b^2 = c^2$.",
+      "figure": {
+        "type": "geometry",
+        "caption": "Four copies of the right triangle inside a square of side $a + b$. The inner square has side $c$.",
+        "shapes": [
+          {
+            "kind": "pythagorean-square",
+            "width": 3,
+            "height": 4,
+            "labels": [
+              "a",
+              "b",
+              "c"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kind": "theorem",
+      "title": "Converse of the Pythagorean theorem",
+      "body": "If the three sides of a triangle satisfy $a^2 + b^2 = c^2$ with $c$ the longest side, then the angle opposite $c$ is a right angle. Build a second triangle with legs $a$ and $b$ and a right angle between them. Its hypotenuse is $\\sqrt{a^2 + b^2} = c$. The two triangles have the same three side lengths, so they match, and the original triangle has a right angle too."
+    },
+    {
+      "kind": "note",
+      "title": "Triples worth remembering",
+      "body": "Triples worth remembering, and their multiples: $3$-$4$-$5$, $5$-$12$-$13$, $7$-$24$-$25$, $8$-$15$-$17$, $9$-$40$-$41$."
+    },
+    {
+      "kind": "theorem",
+      "title": "Special right triangles",
+      "body": "In a $45$-$45$-$90$ triangle the sides are in the ratio $1 : 1 : \\sqrt{2}$. In a $30$-$60$-$90$ triangle the sides are in the ratio $1 : \\sqrt{3} : 2$, with the $1$ opposite the $30^\\circ$ angle and the $2$ the hypotenuse.",
+      "figure": {
+        "type": "geometry",
+        "caption": "A $45$-$45$-$90$ triangle has equal legs. A $30$-$60$-$90$ triangle has sides $1 : \\sqrt{3} : 2$.",
+        "shapes": [
+          {
+            "kind": "polygon",
+            "color": "navy",
+            "rightAngle": true,
+            "vertices": [
+              {
+                "x": 0.6,
+                "y": 0.8,
+                "label": "90°"
+              },
+              {
+                "x": 3.0,
+                "y": 0.8,
+                "label": "45°"
+              },
+              {
+                "x": 0.6,
+                "y": 3.2,
+                "label": "45°"
+              }
+            ],
+            "sideLabels": [
+              "x",
+              "x√2",
+              "x"
+            ]
+          },
+          {
+            "kind": "polygon",
+            "color": "teal",
+            "rightAngle": true,
+            "vertices": [
+              {
+                "x": 5.0,
+                "y": 0.8,
+                "label": "90°"
+              },
+              {
+                "x": 8.4,
+                "y": 0.8,
+                "label": "30°"
+              },
+              {
+                "x": 5.0,
+                "y": 2.8,
+                "label": "60°"
+              }
+            ],
+            "sideLabels": [
+              "√3",
+              "2",
+              "1"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kind": "proof",
+      "title": "Proof of the special-triangle ratios",
+      "body": "If the two acute angles are equal, each is $45^\\circ$, because they share the $90^\\circ$ left after the right angle. The legs opposite those equal angles are equal. Call each leg $x$. The Pythagorean theorem gives hypotenuse $\\sqrt{x^2 + x^2} = \\sqrt{2x^2} = x\\sqrt{2}$.\n\nFor $30$-$60$-$90$, start with an equilateral triangle of side $2x$. Every angle is $60^\\circ$. The perpendicular from one vertex to the opposite side cuts that side in half and cuts the $60^\\circ$ angle in half, so it makes two right triangles with angles $30^\\circ$, $60^\\circ$, and $90^\\circ$. The short leg is $x$. The hypotenuse is $2x$. The remaining leg is $\\sqrt{(2x)^2 - x^2} = \\sqrt{3x^2} = x\\sqrt{3}$, and it sits opposite the $60^\\circ$ angle."
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-84",
+      "title": "A right triangle has legs 6 and 8. Find the hypotenuse.",
+      "prompt": "A right triangle has legs $6$ and $8$. Find the hypotenuse.",
+      "steps": [
+        "The Pythagorean theorem says $a^2 + b^2 = c^2$, where $c$ is the hypotenuse. Here $a = 6$ and $b = 8$.",
+        "$6^2 = 36$ and $8^2 = 64$. Add: $36 + 64 = 100$. So $c^2 = 100$.",
+        "$c$ is the root of $100$ that is not negative. $10 \\times 10 = 100$, so $c = 10$.",
+        "Check: $6^2 + 8^2 = 36 + 64 = 100$, and $10^2 = 100$.",
+        "The sides $6$, $8$, and $10$ are the sides $3$, $4$, and $5$ with every side multiplied by $2$."
+      ],
+      "answer": "$10$",
+      "figure": {
+        "type": "geometry",
+        "caption": "Legs $6$ and $8$. The hypotenuse is the side opposite the right angle.",
+        "shapes": [
+          {
+            "kind": "right-triangle",
+            "width": 8,
+            "height": 6,
+            "sideLabels": [
+              "8",
+              "6",
+              "?"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ex-85",
+      "title": "Can sides 7, 8, and 11 be a right triangle?",
+      "prompt": "Can sides $7$, $8$, and $11$ be a right triangle?",
+      "steps": [
+        "The longest side is $11$. In a right triangle the right angle is opposite the longest side, so the converse tests $7^2 + 8^2$ against $11^2$.",
+        "$7^2 = 49$ and $8^2 = 64$. Add: $49 + 64 = 113$.",
+        "$11^2 = 121$.",
+        "$113$ is not equal to $121$, so $a^2 + b^2$ is not $c^2$. The triangle is not a right triangle.",
+        "$121$ is larger than $113$. The square of the longest side is larger than the sum of the other two squares, so the angle opposite $11$ is obtuse."
+      ],
+      "answer": "No. The angle opposite $11$ is obtuse.",
+      "figure": {
+        "type": "geometry",
+        "caption": "Sides $7$, $8$, and $11$. The longest side is opposite the largest angle.",
+        "shapes": [
+          {
+            "kind": "polygon",
+            "color": "navy",
+            "vertices": [
+              {
+                "x": 0.6,
+                "y": 0.8
+              },
+              {
+                "x": 5.4,
+                "y": 0.8
+              },
+              {
+                "x": 1.8,
+                "y": 3.6
+              }
+            ],
+            "sideLabels": [
+              "11",
+              "8",
+              "7"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "A triangle has angles $40^\\circ$ and $65^\\circ$. What is the third angle?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$75^\\circ$"
+        },
+        {
+          "id": "b",
+          "text": "$85^\\circ$"
+        },
+        {
+          "id": "c",
+          "text": "$105^\\circ$"
+        },
+        {
+          "id": "d",
+          "text": "$115^\\circ$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "The three interior angles add to $180^\\circ$. So the third angle is $180 - 40 - 65 = 75^\\circ$. Choice $b$ subtracts only $65$ from $150$. Choice $c$ subtracts from $210$. Choice $d$ subtracts from $220$."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "In a right triangle, what is the hypotenuse?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Either of the two shorter sides"
+        },
+        {
+          "id": "b",
+          "text": "The side opposite the right angle"
+        },
+        {
+          "id": "c",
+          "text": "The side next to the right angle that is not a leg"
+        },
+        {
+          "id": "d",
+          "text": "Any side of an equilateral triangle"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "A right triangle has one right angle. The side opposite the right angle is the hypotenuse. The other two sides are the legs."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "Which set of lengths can be the sides of a triangle?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$2$, $3$, $8$"
+        },
+        {
+          "id": "b",
+          "text": "$4$, $5$, $10$"
+        },
+        {
+          "id": "c",
+          "text": "$5$, $6$, $9$"
+        },
+        {
+          "id": "d",
+          "text": "$1$, $2$, $4$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "Each side must be shorter than the sum of the other two. For $5$, $6$, and $9$: $5 + 6 = 11 > 9$, $5 + 9 = 14 > 6$, and $6 + 9 = 15 > 5$. The other sets fail: $2 + 3 = 5$ is not greater than $8$, $4 + 5 = 9$ is not greater than $10$, and $1 + 2 = 3$ is not greater than $4$."
+    },
+    {
+      "id": "q9",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "A triangle has angles $50^\\circ$ and $60^\\circ$. What is the third angle?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$70^\\circ$"
+        },
+        {
+          "id": "b",
+          "text": "$80^\\circ$"
+        },
+        {
+          "id": "c",
+          "text": "$110^\\circ$"
+        },
+        {
+          "id": "d",
+          "text": "$120^\\circ$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "The interior angles of a triangle add to $180^\\circ$. The third angle is $180^\\circ - 50^\\circ - 60^\\circ = 70^\\circ$. The choice $110^\\circ$ subtracts only $50^\\circ$ from $160^\\circ$ or otherwise misses one angle."
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "A right triangle has legs $5$ and $12$. What is the hypotenuse?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$13$"
+        },
+        {
+          "id": "b",
+          "text": "$17$"
+        },
+        {
+          "id": "c",
+          "text": "$\\sqrt{17}$"
+        },
+        {
+          "id": "d",
+          "text": "$60$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "The Pythagorean theorem says $5^2 + 12^2 = c^2$. $25 + 144 = 169$, and $\\sqrt{169} = 13$. This is the $5$-$12$-$13$ triple. Choice $b$ adds the legs. Choice $c$ takes a square root too early. Choice $d$ multiplies the legs."
+    },
+    {
+      "id": "q5",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "Two interior angles of a triangle measure $48^\\circ$ and $67^\\circ$. One side is extended to form an exterior angle next to the third interior angle. What is that exterior angle?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$65^\\circ$"
+        },
+        {
+          "id": "b",
+          "text": "$115^\\circ$"
+        },
+        {
+          "id": "c",
+          "text": "$125^\\circ$"
+        },
+        {
+          "id": "d",
+          "text": "$180^\\circ$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "The exterior angle equals the sum of the two remote interior angles: $48 + 67 = 115^\\circ$. Check: the third interior angle is $180 - 48 - 67 = 65^\\circ$, and the exterior angle is $180 - 65 = 115^\\circ$. Choice $a$ is the third interior angle. Choice $c$ adds $10$ extra degrees. Choice $d$ is a straight angle, not this exterior angle."
+    },
+    {
+      "id": "q6",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "A $45$-$45$-$90$ triangle has legs of length $7$. What is the hypotenuse?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$7$"
+        },
+        {
+          "id": "b",
+          "text": "$7\\sqrt{2}$"
+        },
+        {
+          "id": "c",
+          "text": "$7\\sqrt{3}$"
+        },
+        {
+          "id": "d",
+          "text": "$14$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "In a $45$-$45$-$90$ triangle the sides are in the ratio $1 : 1 : \\sqrt{2}$. If each leg is $7$, the hypotenuse is $7\\sqrt{2}$. Choice $a$ uses a leg length. Choice $c$ uses the $30$-$60$-$90$ ratio. Choice $d$ doubles the leg, which would be the hypotenuse only if the ratio were $1 : 1 : 2$."
+    },
+    {
+      "id": "q10",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "A right triangle has legs $6$ and $8$. What is the hypotenuse?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$10$"
+        },
+        {
+          "id": "b",
+          "text": "$14$"
+        },
+        {
+          "id": "c",
+          "text": "$\\sqrt{14}$"
+        },
+        {
+          "id": "d",
+          "text": "$48$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "The Pythagorean theorem says $a^2 + b^2 = c^2$ for a right triangle. $6^2 + 8^2 = 36 + 64 = 100$, and $\\sqrt{100} = 10$. The hypotenuse is $10$. Adding the legs gives $14$, which is not the hypotenuse."
+    },
+    {
+      "id": "q7",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "A right triangle has hypotenuse $15$ and one leg $9$. What is the other leg?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$6$"
+        },
+        {
+          "id": "b",
+          "text": "$12$"
+        },
+        {
+          "id": "c",
+          "text": "$\\sqrt{306}$"
+        },
+        {
+          "id": "d",
+          "text": "$24$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Let the missing leg be $b$. Then $9^2 + b^2 = 15^2$, so $81 + b^2 = 225$ and $b^2 = 144$. The positive root is $12$. This is a multiple of the $3$-$4$-$5$ triple. Choice $a$ subtracts $15 - 9$. Choice $c$ adds the squares instead of subtracting. Choice $d$ doubles $12$."
+    },
+    {
+      "id": "q8",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "A triangle has sides $9$, $12$, and $16$. What can you conclude?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "It is a right triangle, because $9 + 12 = 21$."
+        },
+        {
+          "id": "b",
+          "text": "It is a right triangle, because $9^2 + 12^2 = 16^2$."
+        },
+        {
+          "id": "c",
+          "text": "It is not a right triangle, because $9^2 + 12^2 = 225$ and $16^2 = 256$."
+        },
+        {
+          "id": "d",
+          "text": "It cannot be a triangle, because $9 + 12$ is not greater than $16$."
+        }
+      ],
+      "answerId": "c",
+      "explanation": "The sides do form a triangle, because $9 + 12 = 21 > 16$. The longest side is $16$. The converse tests $9^2 + 12^2$ against $16^2$: $81 + 144 = 225$, and $16^2 = 256$. Since $225 \\neq 256$, the triangle is not right. In fact $256 > 225$, so the angle opposite $16$ is obtuse. Choice $d$ is false because $21 > 16$."
+    },
+    {
+      "id": "q11",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "A right triangle has hypotenuse $17$ and one leg $8$. What is the other leg?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$9$"
+        },
+        {
+          "id": "b",
+          "text": "$15$"
+        },
+        {
+          "id": "c",
+          "text": "$\\sqrt{353}$"
+        },
+        {
+          "id": "d",
+          "text": "$25$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Let the missing leg be $a$. Then $a^2 + 8^2 = 17^2$, so $a^2 + 64 = 289$. Subtract $64$: $a^2 = 225$. Then $a = 15$. Check: $15^2 + 8^2 = 225 + 64 = 289 = 17^2$. Adding $17 + 8$ does not find a leg."
+    },
+    {
+      "id": "q12",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "A triangle has sides $5$, $12$, and $13$. What can you conclude?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "It is not a triangle, because $5 + 12$ is not greater than $13$."
+        },
+        {
+          "id": "b",
+          "text": "It is a right triangle, because $5^2 + 12^2 = 13^2$."
+        },
+        {
+          "id": "c",
+          "text": "It is a right triangle, because $5 + 12 = 17$."
+        },
+        {
+          "id": "d",
+          "text": "It is not a right triangle, because $5^2 + 12^2 = 169$ and $13^2 = 144$."
+        }
+      ],
+      "answerId": "b",
+      "explanation": "First check the triangle inequality: $5 + 12 = 17 > 13$, so the sides can form a triangle. Then $5^2 + 12^2 = 25 + 144 = 169$ and $13^2 = 169$. The converse of the Pythagorean theorem says the triangle is right. The last choice swaps the squares of $13$ and a wrong total."
+    }
+  ]
+}

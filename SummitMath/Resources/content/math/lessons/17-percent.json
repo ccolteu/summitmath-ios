@@ -1,0 +1,342 @@
+{
+  "id": "percent",
+  "number": 17,
+  "title": "Percent",
+  "unitId": "ratios-percent",
+  "summary": "Percent means per hundred. You will find a percent of a number, and you will use percents for tax, discount, tip, commission, markup, and percent change. Simple interest is $I = P \\times r \\times t$; compound interest is beyond this course.",
+  "estimatedMinutes": 30,
+  "objectives": [
+    "Change among percents, fractions, and decimals, and find $n\\%$ of a number.",
+    "Compute tax, discount, tip, commission, markup, and a sale that includes both a discount and tax.",
+    "Find a percent increase or decrease from the original amount, and compute simple interest."
+  ],
+  "theory": [
+    {
+      "kind": "definition",
+      "title": "Percent",
+      "body": "**Percent** means \"per hundred.\" $n\\%$ means $\\frac{n}{100}$. So $25\\% = \\frac{25}{100} = \\frac{1}{4} = 0.25$. To change a percent to a decimal, divide by $100$, which moves the decimal point two places left. To change a decimal to a percent, multiply by $100$."
+    },
+    {
+      "kind": "property",
+      "title": "Percent of a number, and percent change",
+      "body": "\"$n\\%$ of a number $P$\" means $\\frac{n}{100} \\times P$. A percent increase or decrease is always computed from the original amount, unless the problem names a different base. The change is the new amount minus the original amount. The percent is that change divided by the original amount."
+    },
+    {
+      "kind": "definition",
+      "title": "Tax, discount, tip, commission, and markup",
+      "body": "**Sales tax** is a percent of a price, added to the price. The tax is (tax rate) $\\times$ price. The total paid is price $+$ tax.\n\nA **discount**, also called a **markdown**, is a percent of the original price, subtracted from that price. The sale price is original price $-$ discount. The percent you still pay is $100\\%$ minus the discount percent.\n\nA **tip**, also called a **gratuity**, is a percent of a bill, added to the bill.\n\n**Commission** is a percent of a sale, paid to the person who made the sale.\n\nA **markup** is a percent of what a store paid, added to that cost to get the selling price."
+    },
+    {
+      "kind": "definition",
+      "title": "Simple interest",
+      "body": "The **principal**, written $P$, is the starting amount of money. It is the money deposited, or the money borrowed. The **interest rate**, written $r$ in the formula, is the percent paid or charged per year. In the formula, write that percent as a decimal. The **time**, written $t$, is the number of years. A span of months is that number of months divided by $12$.\n\n**Simple interest** is $I = P \\times r \\times t$. The interest is not added back into the principal. The **balance**, also called the amount, is $A = P + I$. That is the principal plus the interest."
+    },
+    {
+      "kind": "note",
+      "title": "Compound interest is beyond this course",
+      "body": "**Compound interest** adds each period's interest into the principal, and later interest is computed on that new principal. Computing compound interest is beyond this course. The formula in this section is simple interest only."
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-45",
+      "title": "Example 45. Find 18% of 250",
+      "prompt": "Find $18\\%$ of $250$.",
+      "steps": [
+        "$18\\%$ means $\\frac{18}{100}$.",
+        "$18\\%$ of $250$ means $\\frac{18}{100} \\times 250$.",
+        "$\\frac{250}{100} = 2.5$, so the product is $18 \\times 2.5$. And $18 \\times 2 = 36$, and $18 \\times 0.5 = 9$. Add: $36 + 9 = 45$.",
+        "Check with a decimal. $18\\% = 0.18$, and $0.18 \\times 250 = 45$."
+      ],
+      "answer": "$45$"
+    },
+    {
+      "id": "ex-46",
+      "title": "Example 46. Sale price of a shirt",
+      "prompt": "A shirt costs $\\$60$. It is on sale at $15\\%$ off. Find the sale price.",
+      "steps": [
+        "The discount is $15\\%$ of the original price. $15\\% = \\frac{15}{100} = 0.15$.",
+        "$0.15 \\times 60 = 9$. The discount is $\\$9$.",
+        "The sale price is the original price minus the discount: $60 - 9 = 51$.",
+        "Check by the percent still paid. $100\\% - 15\\% = 85\\%$, and $85\\% = 0.85$. Then $0.85 \\times 60 = 51$."
+      ],
+      "answer": "$\\$51$"
+    },
+    {
+      "id": "ex-47",
+      "title": "Example 47. Sales tax on a $60 item",
+      "prompt": "A $\\$60$ item has $7\\%$ sales tax. Find the tax and the total paid.",
+      "steps": [
+        "The tax is $7\\%$ of the price. $7\\% = \\frac{7}{100} = 0.07$.",
+        "$0.07 \\times 60 = 4.20$. The tax is $\\$4.20$.",
+        "The total is the price plus the tax: $60 + 4.20 = 64.20$.",
+        "Check. The total is $100\\%$ of the price plus $7\\%$ of the price, which is $107\\%$ of $60$. And $1.07 \\times 60 = 64.20$."
+      ],
+      "answer": "tax $\\$4.20$, total $\\$64.20$"
+    },
+    {
+      "id": "ex-48",
+      "title": "Example 48. Tip on a $40 meal",
+      "prompt": "A meal costs $\\$40$. The tip is $20\\%$ of the bill. Find the tip and the total.",
+      "steps": [
+        "$20\\% = \\frac{20}{100} = \\frac{1}{5} = 0.20$.",
+        "The tip is $0.20 \\times 40 = 8$. The tip is $\\$8$.",
+        "The total is $40 + 8 = 48$."
+      ],
+      "answer": "tip $\\$8$, total $\\$48$"
+    },
+    {
+      "id": "ex-49",
+      "title": "Example 49. Commission on $2,500 of sales",
+      "prompt": "A salesperson earns $4\\%$ commission on $\\$2,500$ of sales. Find the commission.",
+      "steps": [
+        "Commission is a percent of the sales. $4\\% = \\frac{4}{100} = 0.04$.",
+        "$0.04 \\times 2,500 = 100$.",
+        "Check: $\\frac{4}{100} \\times 2,500 = 4 \\times 25 = 100$."
+      ],
+      "answer": "$\\$100$"
+    },
+    {
+      "id": "ex-50",
+      "title": "Example 50. Markup on a lamp",
+      "prompt": "A store pays $\\$40$ for a lamp and marks the price up by $25\\%$. Find the selling price.",
+      "steps": [
+        "The markup is $25\\%$ of the cost. $25\\% = \\frac{1}{4}$, and $\\frac{1}{4}$ of $40$ is $10$.",
+        "The selling price is the cost plus the markup: $40 + 10 = 50$.",
+        "Check. The selling price is $125\\%$ of the cost. $1.25 \\times 40 = 50$."
+      ],
+      "answer": "$\\$50$"
+    },
+    {
+      "id": "ex-51",
+      "title": "Example 51. Discount then tax on a jacket",
+      "prompt": "A $\\$80$ jacket is discounted $25\\%$, then $8\\%$ tax is charged on the sale price. What is the total?",
+      "steps": [
+        "The discount is $25\\%$ of the original price. $25\\%$ means $\\frac{25}{100} = \\frac{1}{4}$. And $\\frac{1}{4}$ of $80$ is $\\frac{80}{4} = 20$.",
+        "The sale price is the original price minus the discount: $80 - 20 = 60$.",
+        "The tax is $8\\%$ of the sale price, $60$. $8\\%$ means $\\frac{8}{100} = 0.08$. And $0.08 \\times 60 = 4.80$.",
+        "Add the tax to the sale price: $60 + 4.80 = 64.80$.",
+        "Check the tax another way. $\\frac{8}{100} \\times 60 = \\frac{480}{100} = 4.80$. The same tax."
+      ],
+      "answer": "$\\$64.80$"
+    },
+    {
+      "id": "ex-52",
+      "title": "Example 52. Percent increase from 40 to 50",
+      "prompt": "What percent increase is it from $40$ to $50$?",
+      "steps": [
+        "The change is $50 - 40 = 10$.",
+        "A percent increase uses the original amount as the denominator. The original amount is $40$.",
+        "$\\frac{10}{40} = \\frac{1}{4}$. And $\\frac{1}{4} = \\frac{25}{100} = 25\\%$.",
+        "The new amount is larger, so this is an increase."
+      ],
+      "answer": "a $25\\%$ increase"
+    },
+    {
+      "id": "ex-53",
+      "title": "Example 53. Percent decrease from $80 to $60",
+      "prompt": "A price falls from $\\$80$ to $\\$60$. What is the percent decrease?",
+      "steps": [
+        "The change is $80 - 60 = 20$.",
+        "The original amount is $80$. The percent uses that original amount as the denominator: $\\frac{20}{80}$.",
+        "$\\frac{20}{80} = \\frac{1}{4}$. And $\\frac{1}{4} = \\frac{25}{100} = 25\\%$.",
+        "The new amount is smaller, so this is a decrease."
+      ],
+      "answer": "a $25\\%$ decrease"
+    },
+    {
+      "id": "ex-54",
+      "title": "Example 54. Simple interest on $800 for 3 years",
+      "prompt": "$\\$800$ is deposited at $5\\%$ simple interest for $3$ years. Find the interest and the balance.",
+      "steps": [
+        "The principal $P$ is $800$. The time $t$ is $3$ years. The rate $5\\%$ is written as a decimal: $\\frac{5}{100} = 0.05$. So $r = 0.05$.",
+        "$I = P \\times r \\times t = 800 \\times 0.05 \\times 3$.",
+        "$800 \\times 0.05 = 40$. That is the interest for one year. Then $40 \\times 3 = 120$. The interest is $\\$120$.",
+        "The balance is $A = P + I = 800 + 120 = 920$."
+      ],
+      "answer": "interest $\\$120$, balance $\\$920$"
+    },
+    {
+      "id": "ex-55",
+      "title": "Example 55. Simple interest on $200 for 6 months",
+      "prompt": "$\\$200$ is borrowed for $6$ months at $8\\%$ simple interest. Find the interest.",
+      "steps": [
+        "The principal $P$ is $200$. The rate $8\\%$ is $\\frac{8}{100} = 0.08$.",
+        "The time is $6$ months. A year has $12$ months, so $t = \\frac{6}{12} = \\frac{1}{2}$ year.",
+        "$I = 200 \\times 0.08 \\times \\frac{1}{2}$.",
+        "$200 \\times 0.08 = 16$. Then $16 \\times \\frac{1}{2} = 8$."
+      ],
+      "answer": "$\\$8$"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "What is $30\\%$ written as a decimal?",
+      "choices": [
+        { "id": "a", "text": "$3.0$" },
+        { "id": "b", "text": "$0.30$" },
+        { "id": "c", "text": "$0.03$" },
+        { "id": "d", "text": "$30.0$" }
+      ],
+      "answerId": "b",
+      "explanation": "To change a percent to a decimal, divide by $100$, which moves the decimal point two places left. $30\\% = \\frac{30}{100} = 0.30$. Moving the point only one place would give $3.0$, which is $300\\%$."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "Find $20\\%$ of $80$.",
+      "choices": [
+        { "id": "a", "text": "$4$" },
+        { "id": "b", "text": "$20$" },
+        { "id": "c", "text": "$16$" },
+        { "id": "d", "text": "$100$" }
+      ],
+      "answerId": "c",
+      "explanation": "$20\\%$ of $80$ means $\\frac{20}{100} \\times 80$. And $\\frac{20}{100} = 0.20$, so $0.20 \\times 80 = 16$. Also, $20\\% = \\frac{1}{5}$, and $\\frac{1}{5}$ of $80$ is $16$."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "A $\\$50$ item has $6\\%$ sales tax. What is the tax?",
+      "choices": [
+        { "id": "a", "text": "$\\$3.00$" },
+        { "id": "b", "text": "$\\$6.00$" },
+        { "id": "c", "text": "$\\$53.00$" },
+        { "id": "d", "text": "$\\$0.30$" }
+      ],
+      "answerId": "a",
+      "explanation": "The tax is $6\\%$ of the price. $6\\% = 0.06$, and $0.06 \\times 50 = 3.00$. The tax is $\\$3.00$. The total paid would be $50 + 3 = 53$, but the question asks for the tax."
+    },
+    {
+      "id": "q9",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "What is $45\\%$ written as a decimal?",
+      "choices": [
+        { "id": "a", "text": "$4.5$" },
+        { "id": "b", "text": "$0.45$" },
+        { "id": "c", "text": "$0.045$" },
+        { "id": "d", "text": "$45.0$" }
+      ],
+      "answerId": "b",
+      "explanation": "To change a percent to a decimal, divide by $100$, which moves the decimal point two places left. $45\\% = \\frac{45}{100} = 0.45$. Moving the point only one place would give $4.5$."
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "A jacket costs $\\$90$. It is on sale at $20\\%$ off. What is the sale price?",
+      "choices": [
+        { "id": "a", "text": "$\\$18$" },
+        { "id": "b", "text": "$\\$70$" },
+        { "id": "c", "text": "$\\$72$" },
+        { "id": "d", "text": "$\\$108$" }
+      ],
+      "answerId": "c",
+      "explanation": "The discount is $20\\%$ of $90$: $0.20 \\times 90 = 18$. The sale price is $90 - 18 = 72$. Check with the percent still paid: $80\\%$ of $90$ is $0.80 \\times 90 = 72$. The discount itself is $\\$18$, not the sale price."
+    },
+    {
+      "id": "q5",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "A meal costs $\\$25$. The tip is $16\\%$ of the bill. What is the total, including the tip?",
+      "choices": [
+        { "id": "a", "text": "$\\$4$" },
+        { "id": "b", "text": "$\\$29$" },
+        { "id": "c", "text": "$\\$41$" },
+        { "id": "d", "text": "$\\$21$" }
+      ],
+      "answerId": "b",
+      "explanation": "The tip is $16\\%$ of $25$: $0.16 \\times 25 = 4$. The total is $25 + 4 = 29$. Check: $116\\%$ of $25$ is $1.16 \\times 25 = 29$."
+    },
+    {
+      "id": "q6",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "A price rises from $50$ to $60$. What is the percent increase?",
+      "choices": [
+        { "id": "a", "text": "$10\\%$" },
+        { "id": "b", "text": "$16\\frac{2}{3}\\%$" },
+        { "id": "c", "text": "$20\\%$" },
+        { "id": "d", "text": "$60\\%$" }
+      ],
+      "answerId": "c",
+      "explanation": "The change is $60 - 50 = 10$. A percent increase uses the original amount as the denominator: $\\frac{10}{50} = \\frac{1}{5} = 20\\%$. Using the new amount as the denominator would give $\\frac{10}{60}$, which is not the percent increase from the original amount."
+    },
+    {
+      "id": "q10",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "A shirt costs $\\$40$. It is on sale at $25\\%$ off. What is the sale price?",
+      "choices": [
+        { "id": "a", "text": "$\\$10$" },
+        { "id": "b", "text": "$\\$30$" },
+        { "id": "c", "text": "$\\$35$" },
+        { "id": "d", "text": "$\\$50$" }
+      ],
+      "answerId": "b",
+      "explanation": "The discount is $25\\%$ of $40$: $0.25 \\times 40 = 10$. The sale price is $40 - 10 = 30$. Check: $75\\%$ of $40$ is $0.75 \\times 40 = 30$. The choice $\\$10$ is the discount, not the sale price."
+    },
+    {
+      "id": "q7",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "A $\\$120$ coat is discounted $25\\%$, then $10\\%$ tax is charged on the sale price. What is the total?",
+      "choices": [
+        { "id": "a", "text": "$\\$90.00$" },
+        { "id": "b", "text": "$\\$99.00$" },
+        { "id": "c", "text": "$\\$102.00$" },
+        { "id": "d", "text": "$\\$132.00$" }
+      ],
+      "answerId": "b",
+      "explanation": "The discount is $25\\%$ of $120$: $\\frac{1}{4}$ of $120$ is $30$. The sale price is $120 - 30 = 90$. Tax is $10\\%$ of the sale price: $0.10 \\times 90 = 9$. The total is $90 + 9 = 99$. Charging tax on the original $\\$120$ would be wrong, because tax is charged on the sale price."
+    },
+    {
+      "id": "q8",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "$\\$500$ is deposited at $4\\%$ simple interest for $2$ years. What is the balance?",
+      "choices": [
+        { "id": "a", "text": "$\\$20$" },
+        { "id": "b", "text": "$\\$40$" },
+        { "id": "c", "text": "$\\$520$" },
+        { "id": "d", "text": "$\\$540$" }
+      ],
+      "answerId": "d",
+      "explanation": "$P = 500$, $r = 0.04$, and $t = 2$. Simple interest is $I = P \\times r \\times t = 500 \\times 0.04 \\times 2 = 40$. The balance is $A = P + I = 500 + 40 = 540$. The interest alone is $\\$40$, and one year of interest is $\\$20$. This course uses simple interest only; compound interest is beyond this course."
+    },
+    {
+      "id": "q11",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "A $\\$80$ jacket is discounted $20\\%$, then $5\\%$ tax is charged on the sale price. What is the total?",
+      "choices": [
+        { "id": "a", "text": "$\\$64.00$" },
+        { "id": "b", "text": "$\\$67.20$" },
+        { "id": "c", "text": "$\\$68.00$" },
+        { "id": "d", "text": "$\\$84.00$" }
+      ],
+      "answerId": "b",
+      "explanation": "The discount is $20\\%$ of $80$: $0.20 \\times 80 = 16$. The sale price is $80 - 16 = 64$. Tax is $5\\%$ of the sale price: $0.05 \\times 64 = 3.20$. The total is $64 + 3.20 = 67.20$. The choice $\\$64$ stops before tax. Charging tax on the original $\\$80$ would be a different, incorrect total."
+    },
+    {
+      "id": "q12",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "A price rises from $80$ to $100$. What is the percent increase?",
+      "choices": [
+        { "id": "a", "text": "$20\\%$" },
+        { "id": "b", "text": "$25\\%$" },
+        { "id": "c", "text": "$80\\%$" },
+        { "id": "d", "text": "$125\\%$" }
+      ],
+      "answerId": "b",
+      "explanation": "The change is $100 - 80 = 20$. A percent increase uses the original amount as the denominator: $\\frac{20}{80} = \\frac{1}{4} = 25\\%$. Using the new amount as the denominator would give $\\frac{20}{100} = 20\\%$, which is the wrong base."
+    }
+  ]
+}

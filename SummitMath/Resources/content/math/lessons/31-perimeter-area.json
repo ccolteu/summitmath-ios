@@ -1,0 +1,759 @@
+{
+  "id": "perimeter-area",
+  "number": 31,
+  "title": "Perimeter and Area",
+  "unitId": "geometry",
+  "summary": "Perimeter is the distance around a plane figure, and area is the amount of surface it covers. Height is the perpendicular distance to the base line, not the length of a slanted side. This lesson states the area formulas for a rectangle, parallelogram, triangle, and trapezoid, and shows why those formulas work.",
+  "estimatedMinutes": 20,
+  "objectives": [
+    "Distinguish perimeter from area, including the units each one uses.",
+    "Identify the height of a triangle or parallelogram as a perpendicular distance.",
+    "Use the area formulas for a rectangle, parallelogram, triangle, and trapezoid.",
+    "Explain the proofs that justify those area formulas.",
+    "Find a missing height, including with the Pythagorean theorem, before computing area."
+  ],
+  "theory": [
+    {
+      "kind": "definition",
+      "title": "Perimeter and area",
+      "body": "The **perimeter** of a plane figure is the distance around it. Add the lengths of all the sides. Perimeter is a length, so it is measured in units such as inches, feet, or meters.\n\nThe **area** is the amount of surface the figure covers, measured in square units. A square unit is a square whose sides are 1 unit long. Section 16 converts one square unit into another. For example, 1 square foot = 144 square inches, because a 1-foot square is 12 inches by 12 inches, and $12 \\times 12 = 144$.",
+      "figure": {
+        "type": "geometry",
+        "caption": "Perimeter is the distance around. Area is the surface inside.",
+        "shapes": [
+          {
+            "kind": "polygon",
+            "fill": true,
+            "color": "navy",
+            "vertices": [
+              {
+                "x": 0.6,
+                "y": 0.8
+              },
+              {
+                "x": 5.0,
+                "y": 0.8
+              },
+              {
+                "x": 5.0,
+                "y": 3.2
+              },
+              {
+                "x": 0.6,
+                "y": 3.2
+              }
+            ],
+            "sideLabels": [
+              "9 cm",
+              "4 cm",
+              "9 cm",
+              "4 cm"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kind": "definition",
+      "title": "Height and base",
+      "body": "A **height** of a triangle or a parallelogram is the perpendicular distance from a vertex to the line containing the opposite side, called the base. The height meets the base line at a right angle.\n\nThe height may fall outside the triangle if an angle is obtuse. In that case you still measure to the line that contains the base, even if that line must be extended.\n\nThe height is perpendicular to the base line. It is not the slanted side, unless that side happens to be perpendicular to the base. Using a slanted side as the height is a common mistake.",
+      "figure": {
+        "type": "geometry",
+        "caption": "The height is perpendicular to the base line. It is not the slanted side.",
+        "shapes": [
+          {
+            "kind": "polygon",
+            "fill": true,
+            "color": "navy",
+            "vertices": [
+              {
+                "x": 0.6,
+                "y": 0.8
+              },
+              {
+                "x": 4.4,
+                "y": 0.8
+              },
+              {
+                "x": 5.4,
+                "y": 3.2
+              },
+              {
+                "x": 1.6,
+                "y": 3.2
+              }
+            ],
+            "sideLabels": [
+              "b",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "kind": "segment",
+            "x1": 1.6,
+            "y1": 3.2,
+            "x2": 1.6,
+            "y2": 0.8,
+            "dashed": true,
+            "color": "coral",
+            "label": "h"
+          },
+          {
+            "kind": "polygon",
+            "fill": true,
+            "color": "teal",
+            "vertices": [
+              {
+                "x": 7.0,
+                "y": 0.8
+              },
+              {
+                "x": 11.0,
+                "y": 0.8
+              },
+              {
+                "x": 8.6,
+                "y": 3.4
+              }
+            ],
+            "sideLabels": [
+              "b",
+              "",
+              ""
+            ]
+          },
+          {
+            "kind": "segment",
+            "x1": 8.6,
+            "y1": 3.4,
+            "x2": 8.6,
+            "y2": 0.8,
+            "dashed": true,
+            "color": "coral",
+            "label": "h"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "theorem",
+      "title": "Area formulas",
+      "body": "Area of a rectangle = length $\\times$ width.\n\nArea of a parallelogram = base $\\times$ height.\n\nArea of a triangle = $\\frac{1}{2} \\times$ base $\\times$ height.\n\nArea of a trapezoid = $\\frac{\\text{height}}{2} \\times (\\text{base}_1 + \\text{base}_2)$.\n\nIn each formula that uses a height, that height must be the perpendicular height.",
+      "figure": {
+        "type": "geometry",
+        "caption": "A trapezoid has two bases and a perpendicular height.",
+        "shapes": [
+          {
+            "kind": "polygon",
+            "fill": true,
+            "color": "navy",
+            "vertices": [
+              {
+                "x": 0.6,
+                "y": 0.8
+              },
+              {
+                "x": 5.6,
+                "y": 0.8
+              },
+              {
+                "x": 4.4,
+                "y": 3.2
+              },
+              {
+                "x": 1.8,
+                "y": 3.2
+              }
+            ],
+            "sideLabels": [
+              "b2",
+              "",
+              "b1",
+              ""
+            ]
+          },
+          {
+            "kind": "segment",
+            "x1": 1.8,
+            "y1": 3.2,
+            "x2": 1.8,
+            "y2": 0.8,
+            "dashed": true,
+            "color": "coral",
+            "label": "h"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "proof",
+      "title": "Why the rectangle formula works",
+      "body": "A rectangle of length $\\ell$ and width $w$ can be covered by $\\ell$ rows of $w$ unit squares when the sides are whole numbers, so the area is $\\ell w$.\n\nThe same formula holds for other positive lengths by cutting and scaling. If you cut each unit into smaller equal pieces, the count of those smaller squares still matches length times width, after you convert back to the original square units."
+    },
+    {
+      "kind": "proof",
+      "title": "Why the parallelogram formula works",
+      "body": "For a parallelogram, drop a perpendicular from one vertex to the opposite base line. That perpendicular cuts off a right triangle at one end.\n\nSlide that triangle to the other end. You obtain a rectangle with the same base and the same height. The parallelogram and the rectangle cover the same amount of surface, so the area is base $\\times$ height.",
+      "figure": {
+        "type": "geometry",
+        "caption": "Cut off a right triangle and slide it to the other end. The rectangle has the same base and height.",
+        "shapes": [
+          {
+            "kind": "polygon",
+            "fill": true,
+            "color": "navy",
+            "vertices": [
+              {
+                "x": 0.6,
+                "y": 0.8
+              },
+              {
+                "x": 4.2,
+                "y": 0.8
+              },
+              {
+                "x": 5.2,
+                "y": 3.0
+              },
+              {
+                "x": 1.6,
+                "y": 3.0
+              }
+            ]
+          },
+          {
+            "kind": "segment",
+            "x1": 1.6,
+            "y1": 3.0,
+            "x2": 1.6,
+            "y2": 0.8,
+            "dashed": true,
+            "color": "coral"
+          },
+          {
+            "kind": "polygon",
+            "fill": true,
+            "color": "teal",
+            "vertices": [
+              {
+                "x": 6.6,
+                "y": 0.8
+              },
+              {
+                "x": 10.2,
+                "y": 0.8
+              },
+              {
+                "x": 10.2,
+                "y": 3.0
+              },
+              {
+                "x": 6.6,
+                "y": 3.0
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kind": "proof",
+      "title": "Why the triangle formula works",
+      "body": "Two copies of a triangle, one turned around, make a parallelogram with the same base and height. The parallelogram has area base $\\times$ height.\n\nEach triangle is half of that parallelogram, so the triangle has half that area: $\\frac{1}{2} \\times$ base $\\times$ height.",
+      "figure": {
+        "type": "geometry",
+        "caption": "Two copies of a triangle make a parallelogram with the same base and height.",
+        "shapes": [
+          {
+            "kind": "polygon",
+            "fill": true,
+            "color": "navy",
+            "vertices": [
+              {
+                "x": 0.6,
+                "y": 0.8
+              },
+              {
+                "x": 4.0,
+                "y": 0.8
+              },
+              {
+                "x": 2.0,
+                "y": 3.2
+              }
+            ]
+          },
+          {
+            "kind": "polygon",
+            "fill": true,
+            "color": "teal",
+            "vertices": [
+              {
+                "x": 4.0,
+                "y": 0.8
+              },
+              {
+                "x": 6.0,
+                "y": 3.2
+              },
+              {
+                "x": 2.0,
+                "y": 3.2
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kind": "proof",
+      "title": "Why the trapezoid formula works",
+      "body": "Two copies of a trapezoid, one turned around, make a parallelogram whose base is $\\text{base}_1 + \\text{base}_2$ and whose height is the trapezoid’s height.\n\nThat parallelogram has area height $\\times (\\text{base}_1 + \\text{base}_2)$. One trapezoid is half of it, so the trapezoid has area $\\frac{\\text{height}}{2} \\times (\\text{base}_1 + \\text{base}_2)$."
+    },
+    {
+      "kind": "note",
+      "title": "Finding a missing height",
+      "body": "Sometimes a problem gives a slanted side instead of the height. If the trapezoid is isosceles, the difference of the bases is shared equally by the two ends. Each overhang and the slanted side form a right triangle. Use the Pythagorean theorem to find the height, then use the area formula.\n\nDo not put the slanted side into the area formula in place of the height.",
+      "figure": {
+        "type": "geometry",
+        "caption": "Each overhang and the slanted side form a right triangle. Use that triangle to find the height.",
+        "shapes": [
+          {
+            "kind": "polygon",
+            "fill": true,
+            "color": "navy",
+            "vertices": [
+              {
+                "x": 0.4,
+                "y": 0.8
+              },
+              {
+                "x": 6.0,
+                "y": 0.8
+              },
+              {
+                "x": 4.6,
+                "y": 3.2
+              },
+              {
+                "x": 1.8,
+                "y": 3.2
+              }
+            ],
+            "sideLabels": [
+              "16",
+              "5",
+              "10",
+              "5"
+            ]
+          },
+          {
+            "kind": "segment",
+            "x1": 1.8,
+            "y1": 3.2,
+            "x2": 1.8,
+            "y2": 0.8,
+            "dashed": true,
+            "color": "coral",
+            "label": "h"
+          },
+          {
+            "kind": "segment",
+            "x1": 4.6,
+            "y1": 3.2,
+            "x2": 4.6,
+            "y2": 0.8,
+            "dashed": true,
+            "color": "coral"
+          }
+        ]
+      }
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-87",
+      "title": "Example 87. Area of a trapezoid with a missing height",
+      "prompt": "A trapezoid has bases 10 and 16 and non-parallel sides of length 5. The difference of the bases is 6, so each end overhangs by 3 if the trapezoid is isosceles. Find the area.",
+      "steps": [
+        "The overhang of 3 and the slanted side of 5 form a right triangle. The height $h$ satisfies $h^2 + 3^2 = 5^2$, so $h^2 = 25 - 9 = 16$, and $h = 4$.",
+        "Area $= \\frac{4}{2} \\times (10 + 16) = 2 \\times 26 = 52$.",
+        "Using 5 as the height is wrong. The height is 4, not the slanted side."
+      ],
+      "answer": "52 square units",
+      "figure": {
+        "type": "geometry",
+        "caption": "Bases $10$ and $16$, legs $5$. Each overhang is $3$. The height is not the slanted side.",
+        "shapes": [
+          {
+            "kind": "polygon",
+            "fill": true,
+            "color": "navy",
+            "vertices": [
+              {
+                "x": 0.4,
+                "y": 0.8
+              },
+              {
+                "x": 6.0,
+                "y": 0.8
+              },
+              {
+                "x": 4.6,
+                "y": 3.2
+              },
+              {
+                "x": 1.8,
+                "y": 3.2
+              }
+            ],
+            "sideLabels": [
+              "16",
+              "5",
+              "10",
+              "5"
+            ]
+          },
+          {
+            "kind": "segment",
+            "x1": 1.8,
+            "y1": 3.2,
+            "x2": 1.8,
+            "y2": 0.8,
+            "dashed": true,
+            "color": "coral",
+            "label": "h"
+          },
+          {
+            "kind": "label",
+            "x": 1.1,
+            "y": 0.3,
+            "label": "3"
+          },
+          {
+            "kind": "label",
+            "x": 5.3,
+            "y": 0.3,
+            "label": "3"
+          }
+        ]
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "A rectangle is 9 cm long and 4 cm wide. What is its perimeter?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$13$ cm"
+        },
+        {
+          "id": "b",
+          "text": "$26$ cm"
+        },
+        {
+          "id": "c",
+          "text": "$36$ cm"
+        },
+        {
+          "id": "d",
+          "text": "$36$ cm$^2$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Perimeter is the distance around the rectangle: $2 \\times (9 + 4) = 2 \\times 13 = 26$ cm. The choice $13$ cm adds the length and width only once. The choice $36$ cm$^2$ is the area, $9 \\times 4 = 36$. The choice $36$ cm uses the area number with a length unit."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "A triangle has base 10 in and height 6 in. What is its area?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$60$ in$^2$"
+        },
+        {
+          "id": "b",
+          "text": "$16$ in$^2$"
+        },
+        {
+          "id": "c",
+          "text": "$30$ in$^2$"
+        },
+        {
+          "id": "d",
+          "text": "$32$ in$^2$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "Area of a triangle $= \\frac{1}{2} \\times$ base $\\times$ height $= \\frac{1}{2} \\times 10 \\times 6 = 30$ in$^2$. The choice $60$ in$^2$ forgets the $\\frac{1}{2}$ and treats the triangle like a parallelogram. The choice $16$ in$^2$ adds base and height. The choice $32$ in$^2$ is a perimeter-style mix of the side lengths."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "A parallelogram has base 12 ft and perpendicular height 5 ft. The slanted side is 7 ft. What is the area?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$60$ ft$^2$"
+        },
+        {
+          "id": "b",
+          "text": "$84$ ft$^2$"
+        },
+        {
+          "id": "c",
+          "text": "$34$ ft$^2$"
+        },
+        {
+          "id": "d",
+          "text": "$30$ ft$^2$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "Area of a parallelogram $=$ base $\\times$ height $= 12 \\times 5 = 60$ ft$^2$. The height is the perpendicular distance, 5 ft, not the slanted side. The choice $84$ ft$^2$ wrongly uses the slanted side: $12 \\times 7 = 84$. The choice $34$ ft$^2$ adds the given lengths. The choice $30$ ft$^2$ takes half of the correct area, which would be the triangle formula."
+    },
+    {
+      "id": "q9",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "A square has side $6$ cm. What is its perimeter?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$12$ cm"
+        },
+        {
+          "id": "b",
+          "text": "$24$ cm"
+        },
+        {
+          "id": "c",
+          "text": "$36$ cm"
+        },
+        {
+          "id": "d",
+          "text": "$36$ cm$^2$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "A square has four equal sides, so the perimeter is $4 \\times 6 = 24$ cm. Perimeter is a length, so the unit is cm, not cm$^2$. The area would be $6 \\times 6 = 36$ cm$^2$, which is a different measure."
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "A trapezoid has bases 8 m and 14 m and height 6 m. What is its area?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$132$ m$^2$"
+        },
+        {
+          "id": "b",
+          "text": "$48$ m$^2$"
+        },
+        {
+          "id": "c",
+          "text": "$84$ m$^2$"
+        },
+        {
+          "id": "d",
+          "text": "$66$ m$^2$"
+        }
+      ],
+      "answerId": "d",
+      "explanation": "Area of a trapezoid $= \\frac{\\text{height}}{2} \\times (\\text{base}_1 + \\text{base}_2) = \\frac{6}{2} \\times (8 + 14) = 3 \\times 22 = 66$ m$^2$. The choice $132$ m$^2$ forgets to divide by 2. The choice $48$ m$^2$ uses only the shorter base: $8 \\times 6 = 48$. The choice $84$ m$^2$ uses $14 \\times 6$ and ignores the shorter base."
+    },
+    {
+      "id": "q5",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "A rectangular garden is 15 ft long and 8 ft wide. A bag of seed covers 20 square feet. How many bags are needed to cover the garden?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6 bags"
+        },
+        {
+          "id": "b",
+          "text": "5 bags"
+        },
+        {
+          "id": "c",
+          "text": "4 bags"
+        },
+        {
+          "id": "d",
+          "text": "8 bags"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "The garden area is length $\\times$ width $= 15 \\times 8 = 120$ square feet. Each bag covers 20 square feet, so the number of bags is $\\frac{120}{20} = 6$. The choice 5 bags uses a perimeter mix such as $15 + 8 = 23$ and then rounds. The choice 4 bags divides $120$ by $30$. The choice 8 bags uses the width as if it were the number of bags."
+    },
+    {
+      "id": "q6",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "An obtuse triangle has base 9 cm. The height to the line containing that base is 4 cm, and that height falls outside the triangle. A slanted side is 5 cm. What is the area?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$22.5$ cm$^2$"
+        },
+        {
+          "id": "b",
+          "text": "$18$ cm$^2$"
+        },
+        {
+          "id": "c",
+          "text": "$36$ cm$^2$"
+        },
+        {
+          "id": "d",
+          "text": "$20$ cm$^2$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "The height may fall outside the triangle if an angle is obtuse. You still use the perpendicular height, 4 cm. Area $= \\frac{1}{2} \\times 9 \\times 4 = 18$ cm$^2$. The choice $22.5$ cm$^2$ wrongly uses the slanted side 5: $\\frac{1}{2} \\times 9 \\times 5 = 22.5$. The choice $36$ cm$^2$ forgets the $\\frac{1}{2}$. The choice $20$ cm$^2$ adds 9, 4, and a leftover 7."
+    },
+    {
+      "id": "q10",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "A triangle has base $14$ m and height $9$ m. What is its area?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$23$ m$^2$"
+        },
+        {
+          "id": "b",
+          "text": "$63$ m$^2$"
+        },
+        {
+          "id": "c",
+          "text": "$126$ m$^2$"
+        },
+        {
+          "id": "d",
+          "text": "$46$ m$^2$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "The area of a triangle is $\\frac{1}{2} \\times \\text{base} \\times \\text{height} = \\frac{1}{2} \\times 14 \\times 9 = 63$ square meters. Forgetting the $\\frac{1}{2}$ would give $126$ m$^2$, which is the area of a parallelogram with the same base and height."
+    },
+    {
+      "id": "q7",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "A parallelogram has area 96 square inches and base 12 inches. What is the perpendicular height?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8 inches"
+        },
+        {
+          "id": "b",
+          "text": "4 inches"
+        },
+        {
+          "id": "c",
+          "text": "16 inches"
+        },
+        {
+          "id": "d",
+          "text": "84 inches"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "Area of a parallelogram $=$ base $\\times$ height, so $96 = 12 \\times h$. Divide: $h = \\frac{96}{12} = 8$ inches. The choice 4 inches takes half, as if the figure were a triangle. The choice 16 inches doubles the height. The choice 84 inches subtracts the base from the area."
+    },
+    {
+      "id": "q8",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "An isosceles trapezoid has bases 7 cm and 17 cm. Each non-parallel side is 13 cm. What is the area?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$156$ cm$^2$"
+        },
+        {
+          "id": "b",
+          "text": "$120$ cm$^2$"
+        },
+        {
+          "id": "c",
+          "text": "$144$ cm$^2$"
+        },
+        {
+          "id": "d",
+          "text": "$78$ cm$^2$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "The difference of the bases is $17 - 7 = 10$, so each end overhangs by 5 cm. The overhang 5 and the slanted side 13 form a right triangle. The height $h$ satisfies $h^2 + 5^2 = 13^2$, so $h^2 = 169 - 25 = 144$, and $h = 12$. Area $= \\frac{12}{2} \\times (7 + 17) = 6 \\times 24 = 144$ cm$^2$. The choice $156$ cm$^2$ wrongly uses 13 as the height: $\\frac{13}{2} \\times 24 = 156$. The choice $120$ cm$^2$ uses height 10, mixing the base difference with the height. The choice $78$ cm$^2$ forgets to add both bases correctly and uses only part of the formula."
+    },
+    {
+      "id": "q11",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "A triangle has area $40$ square inches and base $10$ inches. What is the height?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$4$ inches"
+        },
+        {
+          "id": "b",
+          "text": "$8$ inches"
+        },
+        {
+          "id": "c",
+          "text": "$20$ inches"
+        },
+        {
+          "id": "d",
+          "text": "$30$ inches"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Area is $\\frac{1}{2} \\times \\text{base} \\times \\text{height}$, so $40 = \\frac{1}{2} \\times 10 \\times h = 5h$. Then $h = \\frac{40}{5} = 8$ inches. Dividing $40$ by $10$ without using the $\\frac{1}{2}$ would give $4$ inches, which is the height of a parallelogram, not a triangle."
+    },
+    {
+      "id": "q12",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "A right triangle has legs $9$ cm and $12$ cm. What is its area?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$21$ cm$^2$"
+        },
+        {
+          "id": "b",
+          "text": "$54$ cm$^2$"
+        },
+        {
+          "id": "c",
+          "text": "$108$ cm$^2$"
+        },
+        {
+          "id": "d",
+          "text": "$15$ cm$^2$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "The legs of a right triangle are perpendicular, so one leg can be the base and the other the height. Area $= \\frac{1}{2} \\times 9 \\times 12 = 54$ cm$^2$. The hypotenuse is $15$ cm, but the legs, not the hypotenuse, are the perpendicular pair. Forgetting the $\\frac{1}{2}$ would give $108$ cm$^2$."
+    }
+  ]
+}

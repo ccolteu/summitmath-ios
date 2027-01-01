@@ -1,0 +1,258 @@
+{
+  "id": "mean-median-mode",
+  "number": 35,
+  "title": "Mean, Median, Mode, and Range",
+  "unitId": "data-probability",
+  "summary": "Mean, median, and mode describe the center of a list of numbers, and they are not the same idea. The range measures spread: the largest number minus the smallest. This lesson shows how to compute each measure, including a median when the list has two middle numbers.",
+  "estimatedMinutes": 16,
+  "objectives": [
+    "Define mean, median, mode, and range.",
+    "Compute the mean as the sum divided by how many numbers there are.",
+    "Order a list and find the median, including the mean of two middle numbers.",
+    "Identify the mode, including lists with more than one mode or no mode.",
+    "Use range to measure spread, and tell center from spread."
+  ],
+  "theory": [
+    {
+      "kind": "definition",
+      "title": "Mean",
+      "body": "For a list of numbers, the **mean** is the sum divided by how many numbers there are. It is also called the average.\n\nIf the list is $9, 2, 4, 4, 6$, the sum is $25$ and there are $5$ numbers, so the mean is $\\frac{25}{5} = 5$. The mean uses every number in the list. One very large or very small number can pull the mean toward itself."
+    },
+    {
+      "kind": "definition",
+      "title": "Median",
+      "body": "The **median** is the middle number after the list is ordered. If there are two middle numbers, the median is their mean.\n\nAlways order the list first, from smallest to largest. For an odd count, the middle position is one more than half the count. For 5 numbers, the middle is the 3rd number. For an even count, average the two middle numbers. For 6 numbers, average the 3rd and 4th numbers."
+    },
+    {
+      "kind": "definition",
+      "title": "Mode",
+      "body": "The **mode** is the number that appears most often. A list can have more than one mode, or none, if no number repeats.\n\nIf two numbers tie for the greatest count, both are modes. If every number appears once, the list has no mode. The mode is a number from the list, not a count of how often it appears."
+    },
+    {
+      "kind": "definition",
+      "title": "Range",
+      "body": "The **range** is the largest number minus the smallest number. Range measures spread.\n\nMean, median, and mode measure the center, and they are not the same idea. A list can have mean 5, median 4, and mode 4, as in the examples of this lesson. The range of that list is 7, which describes how far the values spread, not where the center is."
+    },
+    {
+      "kind": "note",
+      "title": "A careful order of work",
+      "body": "To find the mean, add first, then divide. To find the median, order first, then pick the middle. To find the mode, count repeats. To find the range, subtract smallest from largest.\n\nDo not order the list to find the mean. Do not pick a middle number from an unordered list. Do not call the range a measure of center."
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-97",
+      "title": "Example 97. Mean of a list",
+      "prompt": "For the list 9, 2, 4, 4, 6, find the mean.",
+      "steps": [
+        "The mean is the sum divided by how many numbers there are. There are 5 numbers.",
+        "Add: $9 + 2 = 11$. Then $11 + 4 = 15$. Then $15 + 4 = 19$. Then $19 + 6 = 25$.",
+        "Divide: $\\frac{25}{5} = 5$."
+      ],
+      "answer": "5"
+    },
+    {
+      "id": "ex-98",
+      "title": "Example 98. Median of a list",
+      "prompt": "For the list 9, 2, 4, 4, 6, find the median.",
+      "steps": [
+        "Order the list from smallest to largest: 2, 4, 4, 6, 9.",
+        "There are 5 numbers. The middle one is the third number.",
+        "The third number is 4."
+      ],
+      "answer": "4"
+    },
+    {
+      "id": "ex-99",
+      "title": "Example 99. Mode of a list",
+      "prompt": "For the list 9, 2, 4, 4, 6, find the mode.",
+      "steps": [
+        "Count how often each number appears. The number 4 appears twice.",
+        "The numbers 9, 2, and 6 each appear once.",
+        "The mode is the number that appears most often. That number is 4."
+      ],
+      "answer": "4"
+    },
+    {
+      "id": "ex-100",
+      "title": "Example 100. Range of a list",
+      "prompt": "For the list 9, 2, 4, 4, 6, find the range.",
+      "steps": [
+        "The range is the largest number minus the smallest number.",
+        "The largest is 9. The smallest is 2.",
+        "$9 - 2 = 7$."
+      ],
+      "answer": "7"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "What is the mean of 3, 7, 8, and 10?",
+      "choices": [
+        { "id": "a", "text": "$7$" },
+        { "id": "b", "text": "$7.5$" },
+        { "id": "c", "text": "$8$" },
+        { "id": "d", "text": "$28$" }
+      ],
+      "answerId": "a",
+      "explanation": "The sum is $3 + 7 + 8 + 10 = 28$. There are 4 numbers, so the mean is $\\frac{28}{4} = 7$. The choice $7.5$ is the median, the mean of 7 and 8. The choice $8$ picks one middle-looking value. The choice $28$ is the sum, not the mean."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "What is the range of 12, 5, 9, and 20?",
+      "choices": [
+        { "id": "a", "text": "$11.5$" },
+        { "id": "b", "text": "$15$" },
+        { "id": "c", "text": "$8$" },
+        { "id": "d", "text": "$20$" }
+      ],
+      "answerId": "b",
+      "explanation": "The largest number is 20 and the smallest is 5. The range is $20 - 5 = 15$. The choice $11.5$ is the mean. The choice $8$ subtracts 12 from 20. The choice $20$ is the largest number, not the spread."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "What is the mode of 5, 8, 5, 3, 8, 5, and 2?",
+      "choices": [
+        { "id": "a", "text": "$8$" },
+        { "id": "b", "text": "$3$" },
+        { "id": "c", "text": "$5$" },
+        { "id": "d", "text": "no mode" }
+      ],
+      "answerId": "c",
+      "explanation": "The number 5 appears three times. The number 8 appears twice. The numbers 3 and 2 appear once. The mode is the number that appears most often, so the mode is 5. The choice 8 is the second most common value. The choice 3 is not the most frequent. The list does have a mode, because 5 repeats more than any other number."
+    },
+    {
+      "id": "q9",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "What is the mean of $6$, $8$, and $10$?",
+      "choices": [
+        { "id": "a", "text": "$8$" },
+        { "id": "b", "text": "$24$" },
+        { "id": "c", "text": "$6$" },
+        { "id": "d", "text": "$10$" }
+      ],
+      "answerId": "a",
+      "explanation": "The mean is the sum divided by how many numbers there are. $6 + 8 + 10 = 24$, and $24 \\div 3 = 8$. The choice $24$ is the sum, not the mean."
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "What is the median of 11, 4, 7, 15, 6, and 9?",
+      "choices": [
+        { "id": "a", "text": "$7$" },
+        { "id": "b", "text": "$8$" },
+        { "id": "c", "text": "$9$" },
+        { "id": "d", "text": "$8.5$" }
+      ],
+      "answerId": "b",
+      "explanation": "Order the list: 4, 6, 7, 9, 11, 15. There are 6 numbers, so the median is the mean of the two middle numbers, 7 and 9. $\\frac{7 + 9}{2} = 8$. The choice $7$ is only the lower middle number. The choice $9$ is only the upper middle number. The choice $8.5$ is close but uses the wrong pair, such as 6 and 11."
+    },
+    {
+      "id": "q5",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "A list is 2, 9, 4, 7, and 11. Which statement is true?",
+      "choices": [
+        { "id": "a", "text": "The mode is 2." },
+        { "id": "b", "text": "The list has two modes, 2 and 11." },
+        { "id": "c", "text": "The list has no mode." },
+        { "id": "d", "text": "The mode is 7, the median." }
+      ],
+      "answerId": "c",
+      "explanation": "Each number appears once. A list has no mode if no number repeats. The choice that names 2 treats the first number as the mode. The choice that names 2 and 11 treats the smallest and largest as modes. The median of the ordered list 2, 4, 7, 9, 11 is 7, but the median is not automatically the mode."
+    },
+    {
+      "id": "q6",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "Five quiz scores are 8, 10, 7, 9, and 6. What score is the median?",
+      "choices": [
+        { "id": "a", "text": "$8$" },
+        { "id": "b", "text": "$10$" },
+        { "id": "c", "text": "$7$" },
+        { "id": "d", "text": "$6$" }
+      ],
+      "answerId": "a",
+      "explanation": "Order the scores: 6, 7, 8, 9, 10. There are 5 scores, so the median is the third score, which is 8. The mean is also $\\frac{8 + 10 + 7 + 9 + 6}{5} = \\frac{40}{5} = 8$, but the question asks for the median. The choice 10 is the highest score. The choice 7 is the second score in the ordered list. The choice 6 is the lowest score."
+    },
+    {
+      "id": "q10",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "What is the median of $3$, $9$, $1$, $7$, and $5$?",
+      "choices": [
+        { "id": "a", "text": "$3$" },
+        { "id": "b", "text": "$5$" },
+        { "id": "c", "text": "$7$" },
+        { "id": "d", "text": "$9$" }
+      ],
+      "answerId": "b",
+      "explanation": "Order the list: $1, 3, 5, 7, 9$. There are $5$ numbers, so the median is the middle number, $5$. The choice $3$ is the middle of the unordered list as written, but the median uses the ordered list."
+    },
+    {
+      "id": "q7",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "Four numbers have mean 12. Three of the numbers are 9, 14, and 11. What is the fourth number?",
+      "choices": [
+        { "id": "a", "text": "$12$" },
+        { "id": "b", "text": "$14$" },
+        { "id": "c", "text": "$48$" },
+        { "id": "d", "text": "$13$" }
+      ],
+      "answerId": "b",
+      "explanation": "The mean is the sum divided by 4, so the sum of all four numbers is $12 \\times 4 = 48$. The three known numbers add to $9 + 14 + 11 = 34$. The fourth number is $48 - 34 = 14$. The choice 12 repeats the mean. The choice 48 is the total sum. The choice 13 is a nearby miss from subtracting incorrectly."
+    },
+    {
+      "id": "q8",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "The list 4, 5, 5, 6, and 30 has which pair of measures?",
+      "choices": [
+        { "id": "a", "text": "mean 10 and median 5" },
+        { "id": "b", "text": "mean 5 and median 10" },
+        { "id": "c", "text": "mean 10 and median 10" },
+        { "id": "d", "text": "mean 5 and median 5" }
+      ],
+      "answerId": "a",
+      "explanation": "The ordered list is 4, 5, 5, 6, 30. The median is the middle number, 5. The sum is $4 + 5 + 5 + 6 + 30 = 50$, so the mean is $\\frac{50}{5} = 10$. The large value 30 pulls the mean up, while the median stays at 5. The other choices swap or equate the two measures. Mean and median are both measures of center, but they are not the same idea."
+    },
+    {
+      "id": "q11",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "Five numbers have mean $9$. Four of the numbers are $6$, $8$, $10$, and $12$. What is the fifth number?",
+      "choices": [
+        { "id": "a", "text": "$9$" },
+        { "id": "b", "text": "$8$" },
+        { "id": "c", "text": "$45$" },
+        { "id": "d", "text": "$7$" }
+      ],
+      "answerId": "a",
+      "explanation": "If the mean is $9$ and there are $5$ numbers, the sum is $5 \\times 9 = 45$. The four known numbers sum to $6 + 8 + 10 + 12 = 36$. The fifth number is $45 - 36 = 9$. The choice $45$ is the total sum, not the missing number."
+    },
+    {
+      "id": "q12",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "The list $2$, $2$, $3$, $4$, and $19$ has which pair of measures?",
+      "choices": [
+        { "id": "a", "text": "mean $6$ and median $3$" },
+        { "id": "b", "text": "mean $3$ and median $6$" },
+        { "id": "c", "text": "mean $6$ and median $6$" },
+        { "id": "d", "text": "mean $3$ and median $3$" }
+      ],
+      "answerId": "a",
+      "explanation": "The sum is $2 + 2 + 3 + 4 + 19 = 30$, and $30 \\div 5 = 6$, so the mean is $6$. The list is already ordered, and the middle number is $3$, so the median is $3$. The outlier $19$ pulls the mean up, but it does not change the middle position."
+    }
+  ]
+}

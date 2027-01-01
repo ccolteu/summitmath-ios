@@ -1,0 +1,234 @@
+{
+  "id": "factors-primes",
+  "number": 5,
+  "title": "Factors, Multiples, and Prime Numbers",
+  "unitId": "number-sense",
+  "summary": "A factor divides a whole number with remainder 0, and a prime has exactly two different factors: 1 and itself. Every whole number is even or odd, and divisibility tests use the last digit or the sum of the digits. The test for 3 works because every place except ones is a multiple of 3 plus 1, so a number and the sum of its digits leave the same remainder when divided by 3.",
+  "estimatedMinutes": 18,
+  "objectives": [
+    "List the factors of a whole number and tell primes from composite numbers.",
+    "Write a prime factorization by dividing by primes in order, smallest first.",
+    "Use the definitions of even and odd, and the last-digit fact for even numbers.",
+    "Apply divisibility tests for 2, 3, 5, 9, and 10, and explain the reason for the test for 3."
+  ],
+  "theory": [
+    {
+      "kind": "definition",
+      "title": "Factor",
+      "body": "A whole number greater than $0$ is a **factor** of another if it divides that number with remainder $0$. The factors of $12$ are $1$, $2$, $3$, $4$, $6$, and $12$."
+    },
+    {
+      "kind": "definition",
+      "title": "Prime, composite, and prime factorization",
+      "body": "A **prime number** is a whole number greater than $1$ whose only factors are $1$ and itself. The first primes are $2$, $3$, $5$, $7$, $11$, $13$, $17$, $19$, $23$. The number $1$ is not prime, because a prime must have exactly two different factors, and $1$ has only one.\n\nA **composite number** is a whole number greater than $1$ that is not prime. $12$ is composite.\n\nA **prime factorization** writes a composite number as a product of primes. $12 = 2 \\times 2 \\times 3$."
+    },
+    {
+      "kind": "definition",
+      "title": "Even and odd",
+      "body": "A whole number is **even** when $2$ is a factor of it. It equals $2$ times some whole number. The even whole numbers are $0$, $2$, $4$, $6$, $8$, and so on.\n\nA whole number is **odd** when $2$ is not a factor of it. The odd whole numbers are $1$, $3$, $5$, $7$, $9$, and so on.\n\nEvery whole number is one of these two. The same number cannot be both, because $2$ cannot both be a factor of it and fail to be a factor of it. The last digit of an even whole number is $0$, $2$, $4$, $6$, or $8$."
+    },
+    {
+      "kind": "property",
+      "title": "Divisibility tests",
+      "body": "A number is divisible by $2$ if its last digit is even. By $3$ if the sum of its digits is divisible by $3$. By $5$ if it ends in $0$ or $5$. By $9$ if the sum of its digits is divisible by $9$. By $10$ if it ends in $0$."
+    },
+    {
+      "kind": "proof",
+      "title": "Reason for the test for 3",
+      "body": "Each place except the ones place is a multiple of $3$, plus $1$.\n\n$10 = 9 + 1$, and $9 = 3 \\times 3$, so $\\frac{10}{3}$ leaves remainder $1$.\n\n$100 = 99 + 1$, and $99 = 33 \\times 3$, so $\\frac{100}{3}$ leaves remainder $1$.\n\n$1{,}000 = 999 + 1$, and $999 = 333 \\times 3$, so $\\frac{1{,}000}{3}$ leaves remainder $1$.\n\nThe same pattern holds for every larger place. Now split $352$ by places:\n\n$$352 = 3 \\times 100 + 5 \\times 10 + 2$$\n\nReplace $100$ by $99 + 1$, and $10$ by $9 + 1$:\n\n$$352 = 3 \\times (99 + 1) + 5 \\times (9 + 1) + 2 = (3 \\times 99 + 5 \\times 9) + (3 + 5 + 2)$$\n\nThe first parentheses is built from $99$ and $9$, both multiples of $3$, so $3$ divides it with remainder $0$. Throw that piece away. What is left is the sum of the digits, $3 + 5 + 2 = 10$. So $352$ and $10$ leave the same remainder when divided by $3$. And $10 = 3 \\times 3 + 1$, so the remainder is $1$. The number $352$ is not divisible by $3$.\n\nThe same split works for any whole number: the places that are multiples of $3$ drop out, and the digits are what remain. If the digit sum is still large, add its digits. That sum has the same remainder again.\n\nFor $351$ the digits add to $9$, and $\\frac{9}{3}$ has remainder $0$, so $351$ is divisible by $3$. The test for $9$ uses the same split, because $9$, $99$, and $999$ are multiples of $9$ as well."
+    },
+    {
+      "kind": "note",
+      "title": "1 is neither prime nor composite",
+      "body": "A prime must be greater than $1$ and have exactly two different factors. A composite number must be greater than $1$ and not prime. So $1$ is neither prime nor composite. Also, $2$ is the only even prime: every other even number has $2$ as a factor besides $1$ and itself."
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-6",
+      "title": "Write the prime factorization of 180",
+      "prompt": "Write the prime factorization of $180$.",
+      "steps": [
+        "Start with the primes in order, smallest first: $2$, $3$, $5$, $7$, $11$, and so on. Begin with $180$ and with the smallest prime, $2$.",
+        "Divide by $2$ for as long as $2$ is a factor. $\\frac{180}{2} = 90$, with remainder $0$, so write down a $2$. Then $\\frac{90}{2} = 45$, with remainder $0$, so write down another $2$.",
+        "$\\frac{45}{2}$ is $22$ with remainder $1$. The remainder is not $0$, so $2$ is no longer a factor. Stop using $2$. Move to the next smallest prime, $3$.",
+        "Divide by $3$ for as long as $3$ is a factor. $\\frac{45}{3} = 15$, with remainder $0$. Write down a $3$. Then $\\frac{15}{3} = 5$, with remainder $0$. Write down another $3$.",
+        "$\\frac{5}{3}$ is $1$ with remainder $2$. The remainder is not $0$, so stop using $3$. Move to the next smallest prime, $5$.",
+        "$\\frac{5}{5} = 1$, with remainder $0$. Write down a $5$. The number left is $1$, so the work is finished.",
+        "The primes written down are the prime factorization: $180 = 2 \\times 2 \\times 3 \\times 3 \\times 5$.",
+        "Check by multiplying those primes back together. $2 \\times 2 = 4$. Then $4 \\times 3 = 12$. Then $12 \\times 3 = 36$. Then $36 \\times 5 = 180$."
+      ],
+      "answer": "$2 \\times 2 \\times 3 \\times 3 \\times 5$"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "Which list gives all the factors of $18$?",
+      "choices": [
+        { "id": "a", "text": "$1, 2, 3, 6, 9, 18$" },
+        { "id": "b", "text": "$2, 3, 6, 9$" },
+        { "id": "c", "text": "$1, 2, 3, 4, 6, 9, 18$" },
+        { "id": "d", "text": "$18, 36, 54$" }
+      ],
+      "answerId": "a",
+      "explanation": "A factor of $18$ is a whole number greater than $0$ that divides $18$ with remainder $0$. Those numbers are $1$, $2$, $3$, $6$, $9$, and $18$. Choice $b$ leaves out $1$ and $18$. Choice $c$ includes $4$, but $\\frac{18}{4}$ is $4$ with remainder $2$. Choice $d$ lists multiples of $18$, not factors."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "Which number is prime?",
+      "choices": [
+        { "id": "a", "text": "$1$" },
+        { "id": "b", "text": "$9$" },
+        { "id": "c", "text": "$15$" },
+        { "id": "d", "text": "$17$" }
+      ],
+      "answerId": "d",
+      "explanation": "A prime is a whole number greater than $1$ whose only factors are $1$ and itself. The factors of $17$ are $1$ and $17$, so $17$ is prime. The number $1$ is not prime, because it has only one factor. The number $9$ has factors $1$, $3$, and $9$. The number $15$ has factors $1$, $3$, $5$, and $15$."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "Which number is divisible by $5$?",
+      "choices": [
+        { "id": "a", "text": "$42$" },
+        { "id": "b", "text": "$53$" },
+        { "id": "c", "text": "$70$" },
+        { "id": "d", "text": "$81$" }
+      ],
+      "answerId": "c",
+      "explanation": "A number is divisible by $5$ if it ends in $0$ or $5$. The number $70$ ends in $0$, so it is divisible by $5$. The numbers $42$, $53$, and $81$ do not end in $0$ or $5$."
+    },
+    {
+      "id": "q9",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "Which number is composite?",
+      "choices": [
+        { "id": "a", "text": "$2$" },
+        { "id": "b", "text": "$3$" },
+        { "id": "c", "text": "$9$" },
+        { "id": "d", "text": "$11$" }
+      ],
+      "answerId": "c",
+      "explanation": "A composite number has more than two factors. The factors of $9$ are $1$, $3$, and $9$, so $9$ is composite. The numbers $2$, $3$, and $11$ have exactly two factors, $1$ and themselves, so they are prime."
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "Is $246$ divisible by $3$? Use the digit-sum test.",
+      "choices": [
+        { "id": "a", "text": "Yes, because $2 + 4 + 6 = 12$, and $12$ is divisible by $3$." },
+        { "id": "b", "text": "No, because $246$ is even." },
+        { "id": "c", "text": "No, because the last digit is $6$, and $6$ is not divisible by $3$." },
+        { "id": "d", "text": "Yes, because $246$ ends in an even digit." }
+      ],
+      "answerId": "a",
+      "explanation": "A number is divisible by $3$ if the sum of its digits is divisible by $3$. For $246$, the digits add to $2 + 4 + 6 = 12$, and $\\frac{12}{3} = 4$ with remainder $0$. So $246$ is divisible by $3$. Being even is the test for $2$, not for $3$. The last digit alone is not the test for $3$."
+    },
+    {
+      "id": "q5",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "What is the prime factorization of $84$?",
+      "choices": [
+        { "id": "a", "text": "$2 \\times 2 \\times 3 \\times 7$" },
+        { "id": "b", "text": "$4 \\times 3 \\times 7$" },
+        { "id": "c", "text": "$2 \\times 3 \\times 14$" },
+        { "id": "d", "text": "$2 \\times 2 \\times 21$" }
+      ],
+      "answerId": "a",
+      "explanation": "Divide by primes in order. $\\frac{84}{2} = 42$, $\\frac{42}{2} = 21$, $\\frac{21}{3} = 7$, and $\\frac{7}{7} = 1$. So $84 = 2 \\times 2 \\times 3 \\times 7$. Check: $2 \\times 2 = 4$, $4 \\times 3 = 12$, $12 \\times 7 = 84$. Choices $b$, $c$, and $d$ still contain composite factors $4$, $14$, or $21$, so they are not prime factorizations."
+    },
+    {
+      "id": "q6",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "Why does $352$ leave the same remainder as $3 + 5 + 2$ when each is divided by $3$?",
+      "choices": [
+        { "id": "a", "text": "Because every digit of $352$ is already a multiple of $3$." },
+        { "id": "b", "text": "Because $352 = (3 \\times 99 + 5 \\times 9) + (3 + 5 + 2)$, and the first parentheses is divisible by $3$." },
+        { "id": "c", "text": "Because $352$ ends in $2$, and $2$ is the remainder." },
+        { "id": "d", "text": "Because the test for $3$ uses only the last digit." }
+      ],
+      "answerId": "b",
+      "explanation": "Split $352$ by places and replace $100$ by $99 + 1$ and $10$ by $9 + 1$. Then $352 = (3 \\times 99 + 5 \\times 9) + (3 + 5 + 2)$. The first parentheses is built from multiples of $3$, so $3$ divides it with remainder $0$. What remains is the digit sum $10$. So $352$ and $10$ leave the same remainder when divided by $3$. Choice $a$ is false: $5$ is not a multiple of $3$. Choices $c$ and $d$ describe a last-digit test, which is not the test for $3$."
+    },
+    {
+      "id": "q10",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "Is $1{,}245$ divisible by $5$? Use the last-digit test.",
+      "choices": [
+        { "id": "a", "text": "Yes, because the last digit is $5$." },
+        { "id": "b", "text": "No, because the digit sum is not divisible by $5$." },
+        { "id": "c", "text": "Yes, because $1{,}245$ is odd." },
+        { "id": "d", "text": "No, because $1{,}245$ does not end in $0$." }
+      ],
+      "answerId": "a",
+      "explanation": "A whole number is divisible by $5$ when its last digit is $0$ or $5$. The last digit of $1{,}245$ is $5$, so $1{,}245$ is divisible by $5$. The digit-sum test is for $3$ and $9$, not for $5$. Ending in $0$ is the test for $10$, which is stricter than the test for $5$."
+    },
+    {
+      "id": "q7",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "A four-digit code is $7{,}2d4$, where $d$ is a digit. The code must be divisible by $9$. Which digit can $d$ be?",
+      "choices": [
+        { "id": "a", "text": "$2$" },
+        { "id": "b", "text": "$4$" },
+        { "id": "c", "text": "$5$" },
+        { "id": "d", "text": "$8$" }
+      ],
+      "answerId": "c",
+      "explanation": "A number is divisible by $9$ if the sum of its digits is divisible by $9$. The known digits add to $7 + 2 + 4 = 13$. Then $13 + d$ must be a multiple of $9$. The next multiple of $9$ after $13$ is $18$, so $d = 5$, and $13 + 5 = 18$. Check: $7{,}254$ has digit sum $18$, and $\\frac{18}{9} = 2$. For $d = 2$, the sum is $15$. For $d = 4$, the sum is $17$. For $d = 8$, the sum is $21$. None of $15$, $17$, or $21$ is divisible by $9$."
+    },
+    {
+      "id": "q8",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "Which statement about primes and odd numbers is true?",
+      "choices": [
+        { "id": "a", "text": "$1$ is prime, because its only factor is itself." },
+        { "id": "b", "text": "$0$ is odd, because it is not a counting number." },
+        { "id": "c", "text": "$2$ is the only even prime, and $9$ is composite." },
+        { "id": "d", "text": "Every odd number is prime." }
+      ],
+      "answerId": "c",
+      "explanation": "The number $2$ is prime, and it is even. Every other even number greater than $2$ has $2$ as an extra factor, so it is composite. The number $9$ has factors $1$, $3$, and $9$, so $9$ is composite. Choice $a$ is false: $1$ is not prime, because a prime must have exactly two different factors. Choice $b$ is false: $0$ is even, because $2$ is a factor of $0$ and $0 = 2 \\times 0$. Choice $d$ is false: $9$ and $15$ are odd and composite."
+    },
+    {
+      "id": "q11",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "What is the prime factorization of $90$?",
+      "choices": [
+        { "id": "a", "text": "$2 \\times 3 \\times 3 \\times 5$" },
+        { "id": "b", "text": "$2 \\times 5 \\times 9$" },
+        { "id": "c", "text": "$3 \\times 3 \\times 10$" },
+        { "id": "d", "text": "$2 \\times 3 \\times 15$" }
+      ],
+      "answerId": "a",
+      "explanation": "Divide by primes, smallest first. $90 = 2 \\times 45$, $45 = 3 \\times 15$, and $15 = 3 \\times 5$. So $90 = 2 \\times 3 \\times 3 \\times 5$. Check: $2 \\times 3 = 6$, $6 \\times 3 = 18$, $18 \\times 5 = 90$. The other choices still contain composite factors $9$, $10$, or $15$."
+    },
+    {
+      "id": "q12",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "A number is divisible by $10$. Which statement must be true?",
+      "choices": [
+        { "id": "a", "text": "The number is divisible by $2$ and by $5$." },
+        { "id": "b", "text": "The number is divisible by $3$." },
+        { "id": "c", "text": "The number is prime." },
+        { "id": "d", "text": "The last digit must be $5$." }
+      ],
+      "answerId": "a",
+      "explanation": "A number divisible by $10$ ends in $0$. A number that ends in $0$ is even, so it is divisible by $2$, and it is also divisible by $5$. So it is divisible by both $2$ and $5$. It need not be divisible by $3$: $20$ is divisible by $10$ but $2 + 0 = 2$ is not divisible by $3$. A number divisible by $10$ is not prime, because it has more than two factors."
+    }
+  ]
+}

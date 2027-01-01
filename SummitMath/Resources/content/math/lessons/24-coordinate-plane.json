@@ -1,0 +1,301 @@
+{
+  "id": "coordinate-plane",
+  "number": 24,
+  "title": "The coordinate plane, slope, and lines",
+  "unitId": "algebra",
+  "summary": "The coordinate plane names every point with an ordered pair $(x, y)$. You will find slope from two points, read intercepts, write a line in slope-intercept form $y = mx + b$, and use slope to decide whether lines are parallel or perpendicular.",
+  "estimatedMinutes": 24,
+  "objectives": [
+    "Plot and name points using the $x$-axis, $y$-axis, and origin.",
+    "Compute slope as rise over run, and identify horizontal, vertical, positive, and negative slopes.",
+    "Write $y = mx + b$ from a slope and $y$-intercept, and compare slopes of parallel and perpendicular lines."
+  ],
+  "theory": [
+    {
+      "kind": "definition",
+      "title": "Coordinate plane and ordered pairs",
+      "body": "The **coordinate plane** is formed by two number lines that cross at right angles at $0$. The horizontal number line is the **$x$-axis**. The vertical number line is the **$y$-axis**. Their crossing is the **origin**.\n\nA point is named by an **ordered pair** $(x, y)$. The first number, the **$x$-coordinate**, tells how far to move right (positive) or left (negative) from the origin. The second, the **$y$-coordinate**, tells how far to move up or down. Order matters: $(2, 5)$ and $(5, 2)$ are different points."
+    },
+    {
+      "kind": "definition",
+      "title": "Slope",
+      "body": "The **slope** of a line through two different points $(x_1, y_1)$ and $(x_2, y_2)$ is $\\frac{y_2 - y_1}{x_2 - x_1}$, provided $x_2 \\neq x_1$. Slope is the rise divided by the run.\n\nA larger positive slope is a steeper climb from left to right. A negative slope falls from left to right. A horizontal line has slope $0$. A vertical line has no slope, because the run is $0$ and division by zero is not allowed. We say its slope is undefined."
+    },
+    {
+      "kind": "definition",
+      "title": "Intercepts",
+      "body": "The **$y$-intercept** is the $y$-coordinate of the point where the line crosses the $y$-axis. The **$x$-intercept** is the $x$-coordinate where it crosses the $x$-axis."
+    },
+    {
+      "kind": "property",
+      "title": "Slope-intercept form, parallel lines, and perpendicular lines",
+      "body": "A line with slope $m$ and $y$-intercept $b$ has equation $y = mx + b$. This is called slope-intercept form. Parallel lines have the same slope. Two lines are perpendicular when the product of their slopes is $-1$, except that a horizontal line is perpendicular to a vertical line."
+    },
+    {
+      "kind": "proof",
+      "title": "Reason for the equation $y = mx + b$",
+      "body": "Starting at the intercept $(0, b)$, a run of $x$ must be matched by a rise of $mx$, because slope is $\\frac{\\text{rise}}{\\text{run}}$. The $y$-coordinate is then $b + mx$."
+    },
+    {
+      "kind": "note",
+      "title": "The line $y = 2x - 1$",
+      "body": "The line $y = 2x - 1$ crosses the $y$-axis at $(0, -1)$. From $(0, -1)$ to $(1, 1)$ the run is $1$ and the rise is $2$, so the slope is $2$.",
+      "figure": {
+        "type": "coordinate",
+        "caption": "The line $y = 2x - 1$ through $(0, -1)$ and $(1, 1)$.",
+        "xMin": -2,
+        "xMax": 4,
+        "yMin": -3,
+        "yMax": 4,
+        "lines": [{ "m": 2, "b": -1, "color": "navy" }],
+        "points": [
+          { "x": 0, "y": -1, "label": "(0, −1)" },
+          { "x": 1, "y": 1, "label": "(1, 1)" }
+        ],
+        "riseRun": { "x1": 0, "y1": -1, "x2": 1, "y2": 1 }
+      }
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-77",
+      "title": "Example 77. Slope through $(1, 2)$ and $(4, 8)$",
+      "prompt": "Find the slope of the line through $(1, 2)$ and $(4, 8)$.",
+      "steps": [
+        "Slope is the rise divided by the run. The rise is the change in $y$: $8 - 2 = 6$.",
+        "The run is the change in $x$: $4 - 1 = 3$.",
+        "The slope is $\\frac{6}{3}$. Cut the shared $3$: $6 = 2 \\times 3$ and $3 = 3$, so $\\frac{6}{3} = 2$."
+      ],
+      "answer": "$2$",
+      "figure": {
+        "type": "coordinate",
+        "caption": "Rise $6$ and run $3$ between $(1, 2)$ and $(4, 8)$.",
+        "xMin": -1,
+        "xMax": 6,
+        "yMin": 0,
+        "yMax": 10,
+        "points": [
+          { "x": 1, "y": 2, "label": "(1, 2)" },
+          { "x": 4, "y": 8, "label": "(4, 8)" }
+        ],
+        "segments": [{ "x1": 1, "y1": 2, "x2": 4, "y2": 8, "color": "navy" }],
+        "riseRun": { "x1": 1, "y1": 2, "x2": 4, "y2": 8 }
+      }
+    },
+    {
+      "id": "ex-78",
+      "title": "Example 78. Equation with slope $2$ and $y$-intercept $-1$",
+      "prompt": "Write the equation of the line with slope $2$ and $y$-intercept $-1$.",
+      "steps": [
+        "Slope-intercept form is $y = mx + b$. Here the slope $m$ is $2$, and the $y$-intercept $b$ is $-1$.",
+        "Write those numbers in: $y = 2x + (-1)$, which is $y = 2x - 1$.",
+        "Check the intercept. When $x = 0$, $y = 2 \\times 0 - 1 = -1$. The line crosses the $y$-axis at $-1$.",
+        "Check the slope. From $x = 0$ to $x = 1$, $y$ goes from $-1$ to $1$. The rise is $2$ and the run is $1$, so the slope is $2$."
+      ],
+      "answer": "$y = 2x - 1$",
+      "figure": {
+        "type": "coordinate",
+        "caption": "Slope $2$ with $y$-intercept $-1$.",
+        "xMin": -2,
+        "xMax": 4,
+        "yMin": -3,
+        "yMax": 4,
+        "lines": [{ "m": 2, "b": -1, "color": "navy" }],
+        "points": [{ "x": 0, "y": -1, "label": "(0, -1)" }]
+      }
+    },
+    {
+      "id": "ex-79",
+      "title": "Example 79. Slope perpendicular to a line of slope $2$",
+      "prompt": "What slope is perpendicular to a line of slope $2$?",
+      "steps": [
+        "Two lines are perpendicular when the product of their slopes is $-1$. Let the unknown slope be $m$. Then $2 \\times m = -1$.",
+        "Divide both sides by $2$: $m = -\\frac{1}{2}$.",
+        "Check the product: $2 \\times \\left(-\\frac{1}{2}\\right) = -1$. The product is the required $-1$."
+      ],
+      "answer": "$-\\frac{1}{2}$",
+      "figure": {
+        "type": "coordinate",
+        "caption": "Slopes $2$ and $-\\frac{1}{2}$ are perpendicular because their product is $-1$.",
+        "xMin": -2,
+        "xMax": 4,
+        "yMin": -3,
+        "yMax": 5,
+        "lines": [
+          { "m": 2, "b": -1, "color": "navy", "label": "m = 2" },
+          { "m": -0.5, "b": 2, "color": "teal", "label": "m = -1/2" }
+        ]
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "Which point is $3$ units left of the origin and $4$ units up?",
+      "choices": [
+        { "id": "a", "text": "$(3, 4)$" },
+        { "id": "b", "text": "$(-3, 4)$" },
+        { "id": "c", "text": "$(4, -3)$" },
+        { "id": "d", "text": "$(-3, -4)$" }
+      ],
+      "answerId": "b",
+      "explanation": "The $x$-coordinate tells left or right, and left is negative, so $x = -3$. The $y$-coordinate tells up or down, and up is positive, so $y = 4$. The point is $(-3, 4)$. The pair $(3, 4)$ is $3$ units right, not left."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "What is the slope of a horizontal line?",
+      "choices": [
+        { "id": "a", "text": "$1$" },
+        { "id": "b", "text": "undefined" },
+        { "id": "c", "text": "$0$" },
+        { "id": "d", "text": "$-1$" }
+      ],
+      "answerId": "c",
+      "explanation": "A horizontal line has slope $0$, because the rise is $0$ while the run is not $0$. A vertical line has undefined slope, because the run is $0$ and division by zero is not allowed."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "The line $y = -3x + 5$ crosses the $y$-axis at which point?",
+      "choices": [
+        { "id": "a", "text": "$(0, 5)$" },
+        { "id": "b", "text": "$(5, 0)$" },
+        { "id": "c", "text": "$(0, -3)$" },
+        { "id": "d", "text": "$(-3, 5)$" }
+      ],
+      "answerId": "a",
+      "explanation": "In $y = mx + b$, the $y$-intercept is $b$. Here $b = 5$, so the line crosses the $y$-axis at $(0, 5)$. When $x = 0$, $y = -3(0) + 5 = 5$. The point $(5, 0)$ would be an $x$-intercept, not the $y$-intercept."
+    },
+    {
+      "id": "q9",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "Which point is $2$ units right of the origin and $5$ units down?",
+      "choices": [
+        { "id": "a", "text": "$(2, 5)$" },
+        { "id": "b", "text": "$(-2, 5)$" },
+        { "id": "c", "text": "$(2, -5)$" },
+        { "id": "d", "text": "$(-2, -5)$" }
+      ],
+      "answerId": "c",
+      "explanation": "Right is positive $x$, so $x = 2$. Down is negative $y$, so $y = -5$. The point is $(2, -5)$. The point $(2, 5)$ is $5$ units up, not down."
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "Find the slope of the line through $(-2, 1)$ and $(4, 7)$.",
+      "choices": [
+        { "id": "a", "text": "$\\frac{6}{2}$" },
+        { "id": "b", "text": "$1$" },
+        { "id": "c", "text": "$-1$" },
+        { "id": "d", "text": "$6$" }
+      ],
+      "answerId": "b",
+      "explanation": "Slope is $\\frac{y_2 - y_1}{x_2 - x_1} = \\frac{7 - 1}{4 - (-2)} = \\frac{6}{6} = 1$. The choice $\\frac{6}{2}$ uses $4 - 2$ and forgets that subtracting $-2$ is adding $2$. The slope is positive, so the line climbs from left to right."
+    },
+    {
+      "id": "q5",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "Which equation describes the line with slope $-4$ and $y$-intercept $2$?",
+      "choices": [
+        { "id": "a", "text": "$y = 2x - 4$" },
+        { "id": "b", "text": "$y = -4x - 2$" },
+        { "id": "c", "text": "$y = 4x + 2$" },
+        { "id": "d", "text": "$y = -4x + 2$" }
+      ],
+      "answerId": "d",
+      "explanation": "Slope-intercept form is $y = mx + b$. Put $m = -4$ and $b = 2$ to get $y = -4x + 2$. The equation $y = 2x - 4$ swaps the slope and the intercept."
+    },
+    {
+      "id": "q6",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "Line $\\ell$ has slope $\\frac{2}{3}$. Which slope belongs to a line parallel to $\\ell$?",
+      "choices": [
+        { "id": "a", "text": "$-\\frac{2}{3}$" },
+        { "id": "b", "text": "$\\frac{3}{2}$" },
+        { "id": "c", "text": "$\\frac{2}{3}$" },
+        { "id": "d", "text": "$-\\frac{3}{2}$" }
+      ],
+      "answerId": "c",
+      "explanation": "Parallel lines have the same slope, so a line parallel to $\\ell$ has slope $\\frac{2}{3}$. The slope $-\\frac{3}{2}$ is the negative reciprocal, which is perpendicular to $\\ell$, because $\\frac{2}{3} \\times \\left(-\\frac{3}{2}\\right) = -1$."
+    },
+    {
+      "id": "q10",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "Find the slope of the line through $(1, 4)$ and $(5, 12)$.",
+      "choices": [
+        { "id": "a", "text": "$2$" },
+        { "id": "b", "text": "$8$" },
+        { "id": "c", "text": "$\\frac{1}{2}$" },
+        { "id": "d", "text": "$-2$" }
+      ],
+      "answerId": "a",
+      "explanation": "Slope is $\\frac{y_2 - y_1}{x_2 - x_1} = \\frac{12 - 4}{5 - 1} = \\frac{8}{4} = 2$. The choice $8$ is the rise alone, without dividing by the run. A negative slope would mean the line falls as $x$ increases."
+    },
+    {
+      "id": "q7",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "A line passes through $(0, -2)$ and $(3, 4)$. What is its equation?",
+      "choices": [
+        { "id": "a", "text": "$y = 2x - 2$" },
+        { "id": "b", "text": "$y = 2x + 2$" },
+        { "id": "c", "text": "$y = \\frac{2}{3}x - 2$" },
+        { "id": "d", "text": "$y = 6x - 2$" }
+      ],
+      "answerId": "a",
+      "explanation": "The $y$-intercept is $-2$, because the line crosses the $y$-axis at $(0, -2)$. The slope is $\\frac{4 - (-2)}{3 - 0} = \\frac{6}{3} = 2$. So $y = 2x - 2$. Check: when $x = 3$, $y = 2(3) - 2 = 4$, which matches $(3, 4)$. The equation $y = 6x - 2$ uses the rise $6$ as the slope and forgets to divide by the run $3$."
+    },
+    {
+      "id": "q8",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "Line $p$ has slope $-\\frac{4}{5}$. What slope is perpendicular to line $p$?",
+      "choices": [
+        { "id": "a", "text": "$-\\frac{4}{5}$" },
+        { "id": "b", "text": "$\\frac{4}{5}$" },
+        { "id": "c", "text": "$-\\frac{5}{4}$" },
+        { "id": "d", "text": "$\\frac{5}{4}$" }
+      ],
+      "answerId": "d",
+      "explanation": "Perpendicular slopes have product $-1$, so the perpendicular slope is the negative reciprocal of $-\\frac{4}{5}$. The reciprocal of $-\\frac{4}{5}$ is $-\\frac{5}{4}$, and the negative of that is $\\frac{5}{4}$. Check: $\\left(-\\frac{4}{5}\\right) \\times \\frac{5}{4} = -1$. The slope $-\\frac{5}{4}$ is the reciprocal without changing the sign, and its product with $-\\frac{4}{5}$ is $+1$, not $-1$."
+    },
+    {
+      "id": "q11",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "A line has slope $-3$ and passes through $(0, 4)$. What is its equation?",
+      "choices": [
+        { "id": "a", "text": "$y = -3x + 4$" },
+        { "id": "b", "text": "$y = 4x - 3$" },
+        { "id": "c", "text": "$y = -3x - 4$" },
+        { "id": "d", "text": "$y = 3x + 4$" }
+      ],
+      "answerId": "a",
+      "explanation": "The point $(0, 4)$ is the $y$-intercept, so $b = 4$. Slope-intercept form is $y = mx + b$, so $y = -3x + 4$. The equation $y = 4x - 3$ swaps the slope and the intercept. A positive slope $3$ would rise, not fall."
+    },
+    {
+      "id": "q12",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "Line $q$ has slope $\\frac{2}{7}$. What slope is perpendicular to line $q$?",
+      "choices": [
+        { "id": "a", "text": "$\\frac{2}{7}$" },
+        { "id": "b", "text": "$-\\frac{2}{7}$" },
+        { "id": "c", "text": "$\\frac{7}{2}$" },
+        { "id": "d", "text": "$-\\frac{7}{2}$" }
+      ],
+      "answerId": "d",
+      "explanation": "Perpendicular slopes have product $-1$, so the perpendicular slope is the negative reciprocal of $\\frac{2}{7}$. The reciprocal is $\\frac{7}{2}$, and the negative reciprocal is $-\\frac{7}{2}$. Check: $\\frac{2}{7} \\times \\left(-\\frac{7}{2}\\right) = -1$. The slope $-\\frac{2}{7}$ is only the opposite, not the negative reciprocal."
+    }
+  ]
+}

@@ -1,0 +1,641 @@
+{
+  "id": "congruence-similarity",
+  "number": 34,
+  "title": "Congruence, Similarity, and Moving a Figure",
+  "unitId": "geometry",
+  "summary": "Congruent figures match exactly after slides, turns, and flips. Similar figures have the same shape, and matching sides share one scale factor. This lesson also covers how lengths, areas, and volumes scale, the rigid motions and dilations, and the tests that prove triangles congruent or similar.",
+  "estimatedMinutes": 22,
+  "objectives": [
+    "Define congruence and similarity, including the meaning of matching letters.",
+    "Use a scale factor to scale lengths, areas, and volumes.",
+    "Describe translations, reflections, rotations, and dilations.",
+    "Apply the congruence tests SSS, SAS, ASA, AAS, and HL, and know that SSA is not a test.",
+    "Apply the similarity tests AA, proportional sides, and two proportional sides with the included angle."
+  ],
+  "theory": [
+    {
+      "kind": "definition",
+      "title": "Congruence",
+      "body": "Two figures are **congruent** when one can be moved onto the other by slides, turns, and flips, with no stretching. Matching sides are equal and matching angles are equal.\n\nThe order of the letters records the match: if triangle $ABC$ is congruent to triangle $DEF$, then $A$ matches $D$, $B$ matches $E$, and $C$ matches $F$. Side $AB$ matches side $DE$, and angle $A$ matches angle $D$.",
+      "figure": {
+        "type": "geometry",
+        "caption": "Congruent triangles match exactly. Here triangle ABC matches triangle DEF.",
+        "shapes": [
+          {
+            "kind": "polygon",
+            "fill": true,
+            "color": "navy",
+            "vertices": [
+              {
+                "x": 0.6,
+                "y": 0.6,
+                "label": "A"
+              },
+              {
+                "x": 3.2,
+                "y": 0.6,
+                "label": "B"
+              },
+              {
+                "x": 1.4,
+                "y": 2.8,
+                "label": "C"
+              }
+            ]
+          },
+          {
+            "kind": "polygon",
+            "fill": true,
+            "color": "teal",
+            "vertices": [
+              {
+                "x": 5.0,
+                "y": 0.6,
+                "label": "D"
+              },
+              {
+                "x": 7.6,
+                "y": 0.6,
+                "label": "E"
+              },
+              {
+                "x": 5.8,
+                "y": 2.8,
+                "label": "F"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kind": "definition",
+      "title": "Similarity and scale factor",
+      "body": "Two figures are **similar** when one is a scaled copy of the other. Matching angles are equal, and matching sides are in the same ratio. That ratio is the **scale factor** $k$.\n\nLengths scale by $k$. Areas scale by $k^2$, because area is measured in squares and a square of side $k$ has area $k^2$. Volumes scale by $k^3$.\n\nIf the scale factor from a smaller figure to a larger figure is $\\frac{5}{2}$, then each larger length is $\\frac{5}{2}$ times the matching smaller length, and the larger area is $\\left(\\frac{5}{2}\\right)^2$ times the smaller area.",
+      "figure": {
+        "type": "geometry",
+        "caption": "Similar triangles have the same shape. The larger one is a scaled copy.",
+        "shapes": [
+          {
+            "kind": "polygon",
+            "fill": true,
+            "color": "navy",
+            "vertices": [
+              {
+                "x": 0.5,
+                "y": 0.6,
+                "label": "A"
+              },
+              {
+                "x": 2.3,
+                "y": 0.6,
+                "label": "B"
+              },
+              {
+                "x": 1.1,
+                "y": 2.0,
+                "label": "C"
+              }
+            ],
+            "sideLabels": [
+              "2",
+              "",
+              ""
+            ]
+          },
+          {
+            "kind": "polygon",
+            "fill": true,
+            "color": "teal",
+            "vertices": [
+              {
+                "x": 3.6,
+                "y": 0.6,
+                "label": "D"
+              },
+              {
+                "x": 8.1,
+                "y": 0.6,
+                "label": "E"
+              },
+              {
+                "x": 5.1,
+                "y": 4.1,
+                "label": "F"
+              }
+            ],
+            "sideLabels": [
+              "5",
+              "",
+              ""
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kind": "definition",
+      "title": "Transformations",
+      "body": "A **translation** slides every point the same distance in the same direction. A **reflection** flips the figure across a line. A **rotation** turns the figure about a point by a fixed angle. A **dilation** from a center multiplies every distance from that center by $k$.\n\nTranslations, reflections, and rotations produce congruent figures. A dilation with $k \\neq 1$ produces a similar figure that is not congruent. A dilation with $k = 1$ leaves every distance unchanged.",
+      "figure": {
+        "type": "geometry",
+        "caption": "A translation slides every point the same distance in the same direction.",
+        "shapes": [
+          {
+            "kind": "polygon",
+            "fill": true,
+            "color": "navy",
+            "vertices": [
+              {
+                "x": 0.5,
+                "y": 0.6,
+                "label": "A"
+              },
+              {
+                "x": 2.5,
+                "y": 0.6,
+                "label": "B"
+              },
+              {
+                "x": 1.2,
+                "y": 2.4,
+                "label": "C"
+              }
+            ]
+          },
+          {
+            "kind": "polygon",
+            "fill": true,
+            "color": "teal",
+            "vertices": [
+              {
+                "x": 4.0,
+                "y": 1.6,
+                "label": "A'"
+              },
+              {
+                "x": 6.0,
+                "y": 1.6,
+                "label": "B'"
+              },
+              {
+                "x": 4.7,
+                "y": 3.4,
+                "label": "C'"
+              }
+            ]
+          },
+          {
+            "kind": "segment",
+            "x1": 1.2,
+            "y1": 2.4,
+            "x2": 4.7,
+            "y2": 3.4,
+            "dashed": true,
+            "color": "coral"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "property",
+      "title": "Congruence tests",
+      "body": "Triangles are congruent by SSS (three sides), SAS (two sides and the included angle), ASA, AAS, or HL (hypotenuse and one leg of a right triangle).\n\nSSA is not a congruence test, except for that right-triangle case HL. Two sides and a non-included angle do not lock the triangle in every case.\n\nAAA shows similarity only, not congruence: the same shape can come in different sizes. Equal angles do not force equal side lengths."
+    },
+    {
+      "kind": "property",
+      "title": "Similarity tests",
+      "body": "Triangles are similar by AA (two angles), or by all three pairs of sides proportional, or by two pairs of sides proportional with the included angles equal.\n\nIf two angles of one triangle equal two angles of another triangle, the third angles are equal too, because the angles of a triangle add to $180^\\circ$. That is why AA is enough for similarity."
+    },
+    {
+      "kind": "note",
+      "title": "A 90° rotation about the origin",
+      "body": "A 90° counterclockwise turn about the origin sends the point $(x, y)$ to $(-y, x)$. A turn about the origin does not change the distance from the origin. You can check a rotation by comparing $x^2 + y^2$ before and after the turn.",
+      "figure": {
+        "type": "coordinate",
+        "caption": "A $90^\\circ$ counterclockwise turn about the origin sends $(x, y)$ to $(-y, x)$.",
+        "xMin": -3,
+        "xMax": 3,
+        "yMin": -3,
+        "yMax": 3,
+        "points": [
+          {
+            "x": 2,
+            "y": 1,
+            "label": "(2, 1)",
+            "color": "navy"
+          }
+        ]
+      }
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-95",
+      "title": "Example 95. Area of a similar triangle",
+      "prompt": "Two similar triangles have side ratio 2:5. The smaller has area 8. Find the larger area.",
+      "steps": [
+        "The scale factor from the smaller triangle to the larger is $\\frac{5}{2}$.",
+        "Areas scale by the square of the scale factor. $\\left(\\frac{5}{2}\\right)^2 = \\frac{25}{4}$.",
+        "The larger area is $8 \\times \\frac{25}{4}$. First $\\frac{8}{4} = 2$, so $2 \\times 25 = 50$.",
+        "Check the fraction form: $8 \\times \\frac{25}{4} = \\frac{200}{4} = 50$."
+      ],
+      "answer": "50",
+      "figure": {
+        "type": "geometry",
+        "caption": "Similar triangles with side ratio $2:5$. The smaller area is $8$.",
+        "shapes": [
+          {
+            "kind": "polygon",
+            "fill": true,
+            "color": "navy",
+            "vertices": [
+              {
+                "x": 0.5,
+                "y": 0.6
+              },
+              {
+                "x": 2.3,
+                "y": 0.6
+              },
+              {
+                "x": 1.1,
+                "y": 2.0
+              }
+            ],
+            "sideLabels": [
+              "2",
+              "",
+              ""
+            ]
+          },
+          {
+            "kind": "polygon",
+            "fill": true,
+            "color": "teal",
+            "vertices": [
+              {
+                "x": 3.6,
+                "y": 0.6
+              },
+              {
+                "x": 8.1,
+                "y": 0.6
+              },
+              {
+                "x": 5.1,
+                "y": 4.1
+              }
+            ],
+            "sideLabels": [
+              "5",
+              "",
+              ""
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ex-96",
+      "title": "Example 96. Rotate a point 90° counterclockwise",
+      "prompt": "A point $(2, 1)$ is rotated 90° counterclockwise about the origin. Where does it go?",
+      "steps": [
+        "A 90° counterclockwise turn about the origin sends the point $(x, y)$ to $(-y, x)$.",
+        "Here $x = 2$ and $y = 1$. Then $-y = -1$, and $x$ stays 2. The image is $(-1, 2)$.",
+        "Check the distance from the origin. A turn about the origin does not change that distance. For $(2, 1)$, the square of the distance is $2^2 + 1^2 = 5$. For $(-1, 2)$, it is $(-1)^2 + 2^2 = 5$. The distances match."
+      ],
+      "answer": "$(-1, 2)$",
+      "figure": {
+        "type": "coordinate",
+        "caption": "The point $(2, 1)$ before the turn. The image is found from the rotation rule.",
+        "xMin": -3,
+        "xMax": 3,
+        "yMin": -3,
+        "yMax": 3,
+        "points": [
+          {
+            "x": 2,
+            "y": 1,
+            "label": "(2, 1)",
+            "color": "navy"
+          }
+        ]
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "Two figures are congruent. Which statement must be true?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Matching sides are equal and matching angles are equal."
+        },
+        {
+          "id": "b",
+          "text": "The figures have the same shape, but one may be larger."
+        },
+        {
+          "id": "c",
+          "text": "The figures must sit in the same place on the page."
+        },
+        {
+          "id": "d",
+          "text": "Only the angles match; the sides may differ."
+        }
+      ],
+      "answerId": "a",
+      "explanation": "Congruent figures match exactly after slides, turns, and flips, with no stretching. Matching sides are equal and matching angles are equal. Same shape with a possible size change is similarity, not congruence. Congruent figures can be moved, so they do not have to sit in the same place. Matching angles alone can happen for similar figures of different sizes."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "A figure is translated 4 units right. What is true of the image?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "The image is similar but not congruent."
+        },
+        {
+          "id": "b",
+          "text": "The image is congruent to the original figure."
+        },
+        {
+          "id": "c",
+          "text": "Every length is multiplied by 4."
+        },
+        {
+          "id": "d",
+          "text": "The image is a reflection of the original."
+        }
+      ],
+      "answerId": "b",
+      "explanation": "A translation slides every point the same distance in the same direction. Translations produce congruent figures. Similarity without congruence comes from a dilation with $k \\neq 1$. Multiplying lengths by 4 would be a dilation. A reflection flips across a line, which a slide does not do."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "Two similar pentagons have scale factor 3 from the smaller to the larger. A side of the smaller pentagon is 4. What is the matching side of the larger pentagon?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$7$"
+        },
+        {
+          "id": "b",
+          "text": "$12$"
+        },
+        {
+          "id": "c",
+          "text": "$36$"
+        },
+        {
+          "id": "d",
+          "text": "$4$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Lengths scale by the scale factor $k$. Here $k = 3$, so the matching larger side is $4 \\times 3 = 12$. The choice $7$ adds 3. The choice $36$ squares the side and then multiplies, which is an area-style mistake. The choice $4$ leaves the side unchanged."
+    },
+    {
+      "id": "q9",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "Two figures are similar. Which statement must be true?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Matching angles are equal and matching sides are proportional."
+        },
+        {
+          "id": "b",
+          "text": "Matching sides are equal."
+        },
+        {
+          "id": "c",
+          "text": "The figures must be the same size."
+        },
+        {
+          "id": "d",
+          "text": "Only the sides match; the angles may differ."
+        }
+      ],
+      "answerId": "a",
+      "explanation": "Similar figures have the same shape: matching angles are equal and matching sides are in proportion. Congruent figures are a special case in which the scale factor is $1$, so matching sides are equal. Similar figures need not be the same size."
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "Two similar triangles have side ratio 3:4. The smaller has area 18. What is the larger area?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$24$"
+        },
+        {
+          "id": "b",
+          "text": "$32$"
+        },
+        {
+          "id": "c",
+          "text": "$72$"
+        },
+        {
+          "id": "d",
+          "text": "$42.67$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "The scale factor from smaller to larger is $\\frac{4}{3}$. Areas scale by $k^2 = \\left(\\frac{4}{3}\\right)^2 = \\frac{16}{9}$. The larger area is $18 \\times \\frac{16}{9} = 2 \\times 16 = 32$. The choice $24$ scales the area by $\\frac{4}{3}$ instead of by $\\frac{16}{9}$: $18 \\times \\frac{4}{3} = 24$. The choice $72$ multiplies by 4. The choice $42.67$ is about $18 \\times \\frac{64}{27}$, which cubes the scale factor instead of squaring it."
+    },
+    {
+      "id": "q5",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "Two triangles have two pairs of equal sides and the included angles equal. Which test proves the triangles congruent?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "SSS"
+        },
+        {
+          "id": "b",
+          "text": "ASA"
+        },
+        {
+          "id": "c",
+          "text": "SAS"
+        },
+        {
+          "id": "d",
+          "text": "AAA"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "SAS means two sides and the included angle. That is exactly the given information. SSS needs three sides. ASA needs two angles and the included side. AAA shows similarity only, not congruence."
+    },
+    {
+      "id": "q6",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "The point $(3, -2)$ is rotated 90° counterclockwise about the origin. What is the image?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$(2, 3)$"
+        },
+        {
+          "id": "b",
+          "text": "$(-2, -3)$"
+        },
+        {
+          "id": "c",
+          "text": "$(-3, 2)$"
+        },
+        {
+          "id": "d",
+          "text": "$(2, -3)$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "A 90° counterclockwise turn about the origin sends $(x, y)$ to $(-y, x)$. Here $x = 3$ and $y = -2$, so $-y = 2$ and the image is $(2, 3)$. Check the distance: $3^2 + (-2)^2 = 13$ and $2^2 + 3^2 = 13$. The choice $(-2, -3)$ is the 90° clockwise image, because a clockwise turn sends $(x, y)$ to $(y, -x)$. The choice $(-3, 2)$ reflects through the origin in one coordinate only. The choice $(2, -3)$ swaps the coordinates without the sign change required by the rule."
+    },
+    {
+      "id": "q10",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "The point $(-4, 1)$ is reflected across the $x$-axis. What is the image?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$(-4, -1)$"
+        },
+        {
+          "id": "b",
+          "text": "$(4, 1)$"
+        },
+        {
+          "id": "c",
+          "text": "$(4, -1)$"
+        },
+        {
+          "id": "d",
+          "text": "$(-1, -4)$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "A reflection across the $x$-axis keeps the $x$-coordinate and changes the sign of the $y$-coordinate. The image of $(-4, 1)$ is $(-4, -1)$. Changing the sign of $x$ would be a reflection across the $y$-axis."
+    },
+    {
+      "id": "q7",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "Two similar solids have corresponding lengths in the ratio 2:5. The smaller solid has volume 16. What is the volume of the larger solid?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$40$"
+        },
+        {
+          "id": "b",
+          "text": "$100$"
+        },
+        {
+          "id": "c",
+          "text": "$250$"
+        },
+        {
+          "id": "d",
+          "text": "$80$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "The scale factor from smaller to larger is $\\frac{5}{2}$. Volumes scale by $k^3 = \\left(\\frac{5}{2}\\right)^3 = \\frac{125}{8}$. The larger volume is $16 \\times \\frac{125}{8} = 2 \\times 125 = 250$. The choice $40$ scales by $\\frac{5}{2}$: $16 \\times \\frac{5}{2} = 40$. The choice $100$ scales by $k^2 = \\frac{25}{4}$: $16 \\times \\frac{25}{4} = 100$, which would be an area. The choice $80$ doubles 40."
+    },
+    {
+      "id": "q8",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "Which information is not enough to prove that two triangles are congruent?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Three pairs of equal sides"
+        },
+        {
+          "id": "b",
+          "text": "Two sides and a non-included angle, with the triangles not known to be right triangles"
+        },
+        {
+          "id": "c",
+          "text": "Two angles and the included side"
+        },
+        {
+          "id": "d",
+          "text": "The hypotenuse and one leg of two right triangles"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "SSA is not a congruence test, except for the right-triangle case HL. Two sides and a non-included angle, without knowing the triangles are right triangles, does not prove congruence. Three pairs of equal sides is SSS. Two angles and the included side is ASA. Hypotenuse and one leg of two right triangles is HL."
+    },
+    {
+      "id": "q11",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "Two similar triangles have side ratio $2:5$. The larger has area $75$. What is the smaller area?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$30$"
+        },
+        {
+          "id": "b",
+          "text": "$12$"
+        },
+        {
+          "id": "c",
+          "text": "$15$"
+        },
+        {
+          "id": "d",
+          "text": "$187.5$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Areas of similar figures scale by the square of the side ratio. The side ratio from larger to smaller is $\\frac{2}{5}$, so the area ratio is $\\left(\\frac{2}{5}\\right)^2 = \\frac{4}{25}$. The smaller area is $75 \\times \\frac{4}{25} = 12$. Scaling area by $\\frac{2}{5}$ would give $30$, which uses the length factor only once."
+    },
+    {
+      "id": "q12",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "Two triangles have two pairs of equal angles. Which test proves the triangles similar?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "SSS"
+        },
+        {
+          "id": "b",
+          "text": "SAS"
+        },
+        {
+          "id": "c",
+          "text": "AA"
+        },
+        {
+          "id": "d",
+          "text": "HL"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "If two angles of one triangle equal two angles of another, the third angles are also equal, and the triangles are similar by AA. SSS, SAS, and HL are congruence tests, which need matching lengths as well. Similarity does not require the triangles to be the same size."
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "id": "order-of-operations",
+  "number": 4,
+  "title": "The Order of Operations",
+  "unitId": "number-sense",
+  "summary": "An expression with more than one operation is worked in a fixed order: grouping symbols first, then exponents, then multiplication and division from left to right, then addition and subtraction from left to right. Multiplication does not outrank division, and addition does not outrank subtraction. Treating PEMDAS as six separate ranks hides those left-to-right pairs.",
+  "estimatedMinutes": 15,
+  "objectives": [
+    "State the order used to work an expression with more than one operation.",
+    "Work grouping symbols first, then multiplication and division from left to right, then addition and subtraction from left to right.",
+    "Explain why multiplication and division are partners, and why addition and subtraction are partners.",
+    "Avoid the PEMDAS mistake of treating the letters as six separate ranks."
+  ],
+  "theory": [
+    {
+      "kind": "property",
+      "title": "The order of operations",
+      "body": "An expression with more than one operation is worked in this order.\n\n1. Work inside grouping symbols first: parentheses $( )$, then brackets $[ ]$.\n2. Work exponents. An exponent is defined in section 18. Until then, skip this step.\n3. Do multiplication and division, from left to right, whichever comes first.\n4. Do addition and subtraction, from left to right, whichever comes first."
+    },
+    {
+      "kind": "note",
+      "title": "PEMDAS warning",
+      "body": "Multiplication does not outrank division. They are partners, done left to right. The same is true of addition and subtraction. The letters PEMDAS hide this if you treat them as six separate ranks.\n\nIf you see $12 \\div 3 \\times 2$, you do not multiply first just because the letter M comes before D. You work left to right: first $\\frac{12}{3} = 4$, then $4 \\times 2 = 8$.\n\nIf you see $20 - 8 + 4$, you do not add first just because the letter A comes before S. You work left to right: first $20 - 8 = 12$, then $12 + 4 = 16$."
+    },
+    {
+      "kind": "text",
+      "title": "How to keep the expression organized",
+      "body": "After each step, rewrite the whole expression with the result of that step in place. That rewrite makes the next left-to-right pair easier to see. Parentheses change the order on purpose: work inside them before you use the rest of the rules."
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-5",
+      "title": "Compute 20 − 12/3 × 2 + (5 − 1)",
+      "prompt": "Compute $20 - \\frac{12}{3} \\times 2 + (5 - 1)$.",
+      "steps": [
+        "Parentheses: $5 - 1 = 4$. The expression is now $20 - \\frac{12}{3} \\times 2 + 4$.",
+        "Division and multiplication, left to right. First $\\frac{12}{3} = 4$. Now $20 - 4 \\times 2 + 4$.",
+        "Next $4 \\times 2 = 8$. Now $20 - 8 + 4$.",
+        "Addition and subtraction, left to right. $20 - 8 = 12$. Then $12 + 4 = 16$."
+      ],
+      "answer": "$16$. Doing $8 + 4$ before the subtraction would be wrong, and would give $20 - 12 = 8$."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "What should you do first in $6 + 3 \\times 4$?",
+      "choices": [
+        { "id": "a", "text": "Add $6 + 3$, because addition is written first." },
+        { "id": "b", "text": "Multiply $3 \\times 4$, because multiplication is done before addition." },
+        { "id": "c", "text": "Add $3 + 4$, because those digits are next to each other." },
+        { "id": "d", "text": "Multiply $6 \\times 3$, because the first two numbers should be combined." }
+      ],
+      "answerId": "b",
+      "explanation": "There are no grouping symbols and no exponents. Multiplication is done before addition, so first compute $3 \\times 4 = 12$. Then $6 + 12 = 18$. Choice $a$ adds before multiplying. Choice $c$ invents an addition that is not in the expression. Choice $d$ multiplies the wrong pair."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "Compute $18 - 6 + 2$.",
+      "choices": [
+        { "id": "a", "text": "$10$" },
+        { "id": "b", "text": "$14$" },
+        { "id": "c", "text": "$12$" },
+        { "id": "d", "text": "$26$" }
+      ],
+      "answerId": "b",
+      "explanation": "Addition and subtraction are partners, done left to right. First $18 - 6 = 12$. Then $12 + 2 = 14$. Choice $a$ does $6 + 2$ first and then $18 - 8$. Choice $c$ stops after the subtraction. Choice $d$ adds all three numbers."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "Compute $\\frac{24}{4} \\times 3$.",
+      "choices": [
+        { "id": "a", "text": "$2$" },
+        { "id": "b", "text": "$18$" },
+        { "id": "c", "text": "$8$" },
+        { "id": "d", "text": "$27$" }
+      ],
+      "answerId": "b",
+      "explanation": "Multiplication and division are partners, done left to right. First $\\frac{24}{4} = 6$. Then $6 \\times 3 = 18$. Choice $a$ does $4 \\times 3$ first and then $\\frac{24}{12}$. Choice $c$ stops after the division. Choice $d$ adds $24 + 3$."
+    },
+    {
+      "id": "q9",
+      "type": "multiple-choice",
+      "difficulty": "easy",
+      "prompt": "What should you do first in $8 + 2 \\times 5$?",
+      "choices": [
+        { "id": "a", "text": "Add $8 + 2$, because addition is written first." },
+        { "id": "b", "text": "Multiply $2 \\times 5$, because multiplication is done before addition." },
+        { "id": "c", "text": "Add $2 + 5$, because those digits are next to each other." },
+        { "id": "d", "text": "Multiply $8 \\times 2$, because the first two numbers should be combined." }
+      ],
+      "answerId": "b",
+      "explanation": "Multiplication is done before addition, unless grouping symbols change the order. So first compute $2 \\times 5 = 10$, then $8 + 10 = 18$. Adding $8 + 2$ first would ignore the order of operations and give $10 \\times 5 = 50$."
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "Compute $5 + (9 - 3) \\times 2$.",
+      "choices": [
+        { "id": "a", "text": "$17$" },
+        { "id": "b", "text": "$22$" },
+        { "id": "c", "text": "$11$" },
+        { "id": "d", "text": "$28$" }
+      ],
+      "answerId": "a",
+      "explanation": "Work inside parentheses first: $9 - 3 = 6$. The expression is now $5 + 6 \\times 2$. Multiply before adding: $6 \\times 2 = 12$. Then $5 + 12 = 17$. Choice $b$ does $5 + 6$ first and then multiplies by $2$. Choice $c$ computes $5 + 9 - 3$. Choice $d$ does $(5 + 9) \\times 2$."
+    },
+    {
+      "id": "q5",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "A student computes $16 \\div 4 \\times 2$ by doing $4 \\times 2$ first, getting $16 \\div 8 = 2$. What is the correct value, and why?",
+      "choices": [
+        { "id": "a", "text": "$2$, because multiplication always comes before division." },
+        { "id": "b", "text": "$8$, because division and multiplication are done left to right: first $\\frac{16}{4} = 4$, then $4 \\times 2 = 8$." },
+        { "id": "c", "text": "$10$, because $16 - 4 - 2 = 10$." },
+        { "id": "d", "text": "$32$, because $16 \\times 2 = 32$." }
+      ],
+      "answerId": "b",
+      "explanation": "Multiplication does not outrank division. They are partners, done left to right. First $\\frac{16}{4} = 4$, then $4 \\times 2 = 8$. The student’s value $2$ comes from treating M as a higher rank than D. Choice $c$ subtracts instead of dividing and multiplying. Choice $d$ ignores the division."
+    },
+    {
+      "id": "q6",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "Compute $30 - \\frac{18}{3} + 4 \\times 2$.",
+      "choices": [
+        { "id": "a", "text": "$32$" },
+        { "id": "b", "text": "$20$" },
+        { "id": "c", "text": "$28$" },
+        { "id": "d", "text": "$16$" }
+      ],
+      "answerId": "a",
+      "explanation": "Do multiplication and division from left to right. First $\\frac{18}{3} = 6$, so the expression is $30 - 6 + 4 \\times 2$. Next $4 \\times 2 = 8$, so the expression is $30 - 6 + 8$. Then addition and subtraction from left to right: $30 - 6 = 24$, then $24 + 8 = 32$. Choice $b$ does $6 + 8$ first and then $30 - 10$. Choice $c$ computes $30 - 6 + 4$ and forgets to multiply $4 \\times 2$. Choice $d$ does $30 - 6 - 8$."
+    },
+    {
+      "id": "q10",
+      "type": "multiple-choice",
+      "difficulty": "medium",
+      "prompt": "Compute $4 + 6 \\times (3 + 1)$.",
+      "choices": [
+        { "id": "a", "text": "$40$" },
+        { "id": "b", "text": "$28$" },
+        { "id": "c", "text": "$22$" },
+        { "id": "d", "text": "$13$" }
+      ],
+      "answerId": "b",
+      "explanation": "Work inside the parentheses first: $3 + 1 = 4$. The expression is now $4 + 6 \\times 4$. Multiply before adding: $6 \\times 4 = 24$. Then $4 + 24 = 28$. The choice $40$ adds $4 + 6$ first and then multiplies by $4$."
+    },
+    {
+      "id": "q7",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "Compute $40 - \\frac{24}{6} \\times 3 + (8 - 5)$.",
+      "choices": [
+        { "id": "a", "text": "$31$" },
+        { "id": "b", "text": "$25$" },
+        { "id": "c", "text": "$15$" },
+        { "id": "d", "text": "$39$" }
+      ],
+      "answerId": "a",
+      "explanation": "Parentheses first: $8 - 5 = 3$. The expression is $40 - \\frac{24}{6} \\times 3 + 3$. Division and multiplication, left to right: $\\frac{24}{6} = 4$, so $40 - 4 \\times 3 + 3$. Then $4 \\times 3 = 12$, so $40 - 12 + 3$. Then left to right: $40 - 12 = 28$, then $28 + 3 = 31$. Choice $b$ does $12 + 3$ first and gets $40 - 15 = 25$. Choice $c$ does $40 - 12 - 3$. Choice $d$ computes $40 - 4 + 3$ and forgets to multiply by $3$."
+    },
+    {
+      "id": "q8",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "Which expression has value $10$?",
+      "choices": [
+        { "id": "a", "text": "$2 + 4 \\times 3 - 4$" },
+        { "id": "b", "text": "$(2 + 4) \\times 3 - 4$" },
+        { "id": "c", "text": "$2 + 4 \\times (3 - 4)$" },
+        { "id": "d", "text": "$2 + 4 \\times 3 + 4$" }
+      ],
+      "answerId": "a",
+      "explanation": "In $2 + 4 \\times 3 - 4$, multiply first: $4 \\times 3 = 12$. Then left to right: $2 + 12 = 14$, and $14 - 4 = 10$. Choice $b$ is $(6) \\times 3 - 4 = 18 - 4 = 14$. Choice $c$ is $2 + 4 \\times (-1)$, which is not $10$ among the whole-number work of this lesson; even reading it as $3 - 4$ making a smaller amount, the value is not $10$. Choice $d$ is $2 + 12 + 4 = 18$."
+    },
+    {
+      "id": "q11",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "Compute $18 - \\frac{12}{3} \\times 2 + (7 - 4)$.",
+      "choices": [
+        { "id": "a", "text": "$13$" },
+        { "id": "b", "text": "$7$" },
+        { "id": "c", "text": "$15$" },
+        { "id": "d", "text": "$5$" }
+      ],
+      "answerId": "a",
+      "explanation": "Parentheses first: $7 - 4 = 3$. The expression is $18 - \\frac{12}{3} \\times 2 + 3$. Division and multiplication left to right: $\\frac{12}{3} = 4$, then $4 \\times 2 = 8$. Now $18 - 8 + 3$. Left to right: $18 - 8 = 10$, then $10 + 3 = 13$. The choice $7$ multiplies $2 + 3$ or otherwise changes the order after the division."
+    },
+    {
+      "id": "q12",
+      "type": "multiple-choice",
+      "difficulty": "hard",
+      "prompt": "A student computes $20 - 8 \\div 2$ as $(20 - 8) \\div 2 = 6$. What is the correct value, and why?",
+      "choices": [
+        { "id": "a", "text": "$6$, because subtraction always comes first." },
+        { "id": "b", "text": "$16$, because division is done before subtraction: first $\\frac{8}{2} = 4$, then $20 - 4 = 16$." },
+        { "id": "c", "text": "$12$, because $20 - 8 = 12$." },
+        { "id": "d", "text": "$4$, because $8 \\div 2 = 4$ and the $20$ is ignored." }
+      ],
+      "answerId": "b",
+      "explanation": "Division is done before subtraction. First $\\frac{8}{2} = 4$, then $20 - 4 = 16$. The student treated the expression as if parentheses were written around $20 - 8$. No such parentheses are present, so subtraction does not come first."
+    }
+  ]
+}
