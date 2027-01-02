@@ -143,11 +143,6 @@ final class AppModel: ObservableObject {
         reloadProgress()
     }
 
-    func setParentPin(_ pin: String) {
-        progressStore.setParentPin(courseId: courseId(), pin: pin)
-        reloadProgress()
-    }
-
     func saveProfile(name: String, avatarId: String) {
         progressStore.saveProfile(courseId: courseId(), name: name, avatarId: avatarId)
         reloadProgress()

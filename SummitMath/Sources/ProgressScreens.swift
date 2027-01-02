@@ -53,20 +53,12 @@ struct ParentScreen: View {
     @ObservedObject var model: AppModel
     var onBack: () -> Void
     @State private var lessons: [Lesson] = []
-    @State private var unlocked = false
-    @State private var pin = ""
-    @State private var confirm = ""
-    @State private var error: String?
 
     var body: some View {
         VStack(spacing: 0) {
             ScreenBar(title: "Parent check-in", onBack: onBack)
             if let loaded = model.course {
-                if !unlocked {
-                    pinGate
-                } else {
-                    parentBody(loaded)
-                }
+                parentBody(loaded)
             }
         }
         .background(Palette.cream)
@@ -75,92 +67,28 @@ struct ParentScreen: View {
         }
     }
 
-    private var pinGate: some View {
-        let needsSetup = (model.progress.parentPin ?? "").isEmpty
-        return ScrollView {
-            SummitCard {
-                Text(needsSetup ? "Set a 4-digit parent PIN" : "Enter the parent PIN")
-                    .font(.system(size: 20, weight: .semibold))
-                    .foregroundColor(Palette.ink)
-                Text(needsSetup ? "This keeps the parent view separate from the student screens." : "This view shows practice and scores.")
-                    .foregroundColor(Palette.muted)
-                    .padding(.top, 8)
-                pinField($pin, "PIN").padding(.top, 12)
-                if needsSetup {
-                    pinField($confirm, "Confirm PIN").padding(.top, 10)
-                }
-                if let error {
-                    Text(error).foregroundColor(Palette.bad).padding(.top, 8)
-                }
-                SummitButton(text: needsSetup ? "Save PIN" : "Open check-in") {
-                    if pin.count != 4 {
-                        error = "Use 4 digits."
-                    } else if needsSetup && pin != confirm {
-                        error = "The two PINs do not match."
-                    } else if needsSetup {
-                        model.setParentPin(pin)
-                        unlocked = true
-                    } else if pin == model.progress.parentPin {
-                        unlocked = true
-                    } else {
-                        error = "That PIN did not match."
-                    }
-                }
-                .padding(.top, 14)
-            }
-            .padding(20)
-        }
-    }
-
-    private func pinField(_ value: Binding<String>, _ label: String) -> some View {
-        VStack(alignment: .leading, spacing: 4) {
-            Text(label).font(.system(size: 14)).foregroundColor(Palette.muted)
-            SecureField("", text: value)
-                .keyboardType(.numberPad)
-                .onChange(of: value.wrappedValue) { next in
-                    value.wrappedValue = String(next.filter(\.isNumber).prefix(4))
-                    error = nil
-                }
-                .padding(12)
-                .background(Palette.card)
-                .overlay(RoundedRectangle(cornerRadius: 10).stroke(Palette.line, lineWidth: 1))
-        }
-    }
-
     private func parentBody(_ loaded: Course) -> some View {
         let lessonsDone = loaded.lessons.filter { lessonCompletion(model.progress.lessons[$0.id]) >= 1 }.count
         let lessonCompletionPercent = loaded.lessons.isEmpty ? 0.0 : loaded.lessons.map { lessonCompletion(model.progress.lessons[$0.id]) }.reduce(0, +) / Double(loaded.lessons.count)
-        let correctPercent = model.progress.totalAnswered <= 0 ? 0.0 : Double(model.progress.totalCorrect) / Double(model.progress.totalAnswered)
+        let recentPercent = recentCorrectPercent(model.progress)
         let lastTest = model.progress.tests.first
         return ScrollView {
             VStack(alignment: .leading, spacing: 12) {
-                SummitCard {
-                    Text("This week").font(.system(size: 20, weight: .semibold)).foregroundColor(Palette.ink)
-                    Text("\(daysPracticedThisWeek(model.progress)) of 7 days practiced").padding(.top, 8)
-                    Text(todayAnswerLine(model.progress)).foregroundColor(Palette.muted).padding(.top, 6)
-                }
-                SummitCard {
-                    Text("Questions").font(.system(size: 20, weight: .semibold)).foregroundColor(Palette.ink)
-                    if model.progress.totalAnswered == 0 && dailyCountToday(model.progress) > 0 {
-                        Text("Answered and correct totals start with the next question.").foregroundColor(Palette.muted).padding(.top, 10)
-                    } else {
-                        TwoStats(leftLabel: "Answered", leftValue: "\(model.progress.totalAnswered)", rightLabel: "Correct", rightValue: "\(model.progress.totalCorrect)")
-                            .padding(.top, 10)
-                        Text("\(Int((correctPercent * 100).rounded()))% correct").padding(.top, 12)
-                        ProgressBar(value: correctPercent).padding(.top, 8)
-                    }
-                }
-                SummitCard {
-                    Text("Trend").font(.system(size: 20, weight: .semibold)).foregroundColor(Palette.ink)
-                    CorrectByDayChart(points: recentCorrectPercents(model.progress))
-                        .padding(.top, 10)
-                }
                 SummitCard {
                     Text("Lessons").font(.system(size: 20, weight: .semibold)).foregroundColor(Palette.ink)
                     TwoStats(leftLabel: "Lessons done", leftValue: "\(lessonsDone) / \(loaded.lessons.count)", rightLabel: "Lessons left", rightValue: "\(loaded.lessons.count - lessonsDone)")
                         .padding(.top, 10)
                     Text("\(Int((lessonCompletionPercent * 100).rounded()))% complete").padding(.top, 12)
                     ProgressBar(value: lessonCompletionPercent).padding(.top, 8)
+                }
+                SummitCard {
+                    Text("Last 100 Practice/Quiz/Test questions").font(.system(size: 20, weight: .semibold)).foregroundColor(Palette.ink)
+                    if let recentPercent {
+                        Text("\(Int((recentPercent * 100).rounded()))% correct").padding(.top, 10)
+                        ProgressBar(value: recentPercent).padding(.top, 8)
+                    } else {
+                        Text("No answers yet.").foregroundColor(Palette.muted).padding(.top, 10)
+                    }
                 }
                 SummitCard {
                     Text("Proficiency").font(.system(size: 20, weight: .semibold)).foregroundColor(Palette.ink)
@@ -193,18 +121,6 @@ struct ParentScreen: View {
                         Text(formatDate(lastTest.date)).foregroundColor(Palette.muted)
                     } else {
                         Text("No timed test yet.").foregroundColor(Palette.muted).padding(.top, 8)
-                    }
-                }
-                SummitCard {
-                    Text("Timed test scores").font(.system(size: 20, weight: .semibold)).foregroundColor(Palette.ink)
-                    if model.progress.tests.isEmpty {
-                        Text("No timed test yet.").foregroundColor(Palette.muted).padding(.top, 8)
-                    } else {
-                        CorrectByDayChart(points: model.progress.tests.reversed().enumerated().map { index, test in
-                            let percent = test.total > 0 ? Double(test.score) / Double(test.total) : 0
-                            return ("\(index + 1)", percent)
-                        })
-                        .padding(.top, 10)
                     }
                 }
                 let weakest = weakestLessons(lessons, model.progress)
@@ -335,95 +251,6 @@ struct ProfileScreen: View {
     }
 }
 
-private struct CorrectByDayChart: View {
-    var points: [(String, Double?)]
-
-    var body: some View {
-        if points.allSatisfy({ $0.1 == nil }) {
-            Text("No answers yet.").foregroundColor(Palette.muted)
-        } else {
-            VStack(spacing: 6) {
-                HStack(alignment: .center, spacing: 6) {
-                    VStack {
-                        Text("100%")
-                        Spacer()
-                        Text("50%")
-                        Spacer()
-                        Text("0%")
-                    }
-                    .font(.system(size: 11))
-                    .foregroundColor(Palette.muted)
-                    .frame(width: 36, height: 148)
-                    Canvas { context, size in
-                        let top: CGFloat = 8
-                        let bottom = size.height - 8
-                        func py(_ value: Double) -> CGFloat {
-                            bottom - CGFloat(min(max(value, 0), 1)) * (bottom - top)
-                        }
-                        func px(_ index: Int) -> CGFloat {
-                            let inset: CGFloat = 20
-                            if points.count <= 1 { return inset }
-                            return inset + CGFloat(index) / CGFloat(points.count - 1) * (size.width - 2 * inset)
-                        }
-                        for tick in [0.0, 0.5, 1.0] {
-                            var grid = Path()
-                            grid.move(to: CGPoint(x: 0, y: py(tick)))
-                            grid.addLine(to: CGPoint(x: size.width, y: py(tick)))
-                            context.stroke(grid, with: .color(Palette.line), lineWidth: 1)
-                        }
-                        var path = Path()
-                        var started = false
-                        for (index, point) in points.enumerated() {
-                            guard let percent = point.1 else {
-                                started = false
-                                continue
-                            }
-                            let position = CGPoint(x: px(index), y: py(percent))
-                            if started {
-                                path.addLine(to: position)
-                            } else {
-                                path.move(to: position)
-                                started = true
-                            }
-                        }
-                        context.stroke(path, with: .color(Palette.teal), style: StrokeStyle(lineWidth: 2.5, lineCap: .round))
-                        for (index, point) in points.enumerated() {
-                            guard let percent = point.1 else { continue }
-                            let position = CGPoint(x: px(index), y: py(percent))
-                            let dot = Path(ellipseIn: CGRect(x: position.x - 4, y: position.y - 4, width: 8, height: 8))
-                            context.fill(dot, with: .color(Palette.teal))
-                        }
-                    }
-                    .frame(height: 148)
-                }
-                HStack(spacing: 0) {
-                    Color.clear.frame(width: 42)
-                    GeometryReader { geo in
-                        ForEach(Array(points.enumerated()), id: \.offset) { index, point in
-                            let showLabel = points.count <= 8 || index == 0 || index == points.count - 1 || (index % 4 == 0 && index < points.count - 2)
-                            if showLabel {
-                                Text(point.0)
-                                    .font(.system(size: 11))
-                                    .foregroundColor(Palette.muted)
-                                    .lineLimit(1)
-                                    .position(
-                                        x: {
-                                            let inset: CGFloat = 20
-                                            if points.count <= 1 { return inset }
-                                            return inset + CGFloat(index) / CGFloat(points.count - 1) * (geo.size.width - 2 * inset)
-                                        }(),
-                                        y: 8
-                                    )
-                            }
-                        }
-                    }
-                    .frame(height: 16)
-                }
-            }
-        }
-    }
-}
-
 private func badgeLabel(_ unitId: String, _ title: String) -> String {
     switch unitId {
     case "fractions-decimals": return "Fractions"
@@ -432,15 +259,6 @@ private func badgeLabel(_ unitId: String, _ title: String) -> String {
     case "data-probability": return "Data"
     default: return title
     }
-}
-
-private func todayAnswerLine(_ progress: CourseProgress) -> String {
-    let answered = dailyCountToday(progress)
-    let correct = dailyCorrectToday(progress)
-    if answered > 0 && progress.totalAnswered == 0 {
-        return "Answered today: \(answered)"
-    }
-    return "Answered today: \(answered) · Correct today: \(correct)"
 }
 
 private func lessonMarks(_ progress: LessonProgress?) -> String {

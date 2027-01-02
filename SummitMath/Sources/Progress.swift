@@ -2,6 +2,7 @@ import Foundation
 
 let dailyGoal = 8
 let unitAnswerWindow = 20
+let recentAnswerWindow = 100
 
 struct LessonProgress: Codable {
     var theoryRead: Bool = false
@@ -51,7 +52,6 @@ struct CourseProgress: Codable {
     var totalAnswered: Int = 0
     var totalCorrect: Int = 0
     var freezeWeek: String? = nil
-    var parentPin: String? = nil
     var recoveredByLesson: [String: Int] = [:]
     var studentName: String = ""
     var avatarId: String = "star"
@@ -59,6 +59,7 @@ struct CourseProgress: Codable {
     var lastSets: [String: SetScore] = [:]
     var dailyHistory: [String: DayScore]? = nil
     var unitAnswers: [String: [Bool]]? = nil
+    var recentAnswers: [Bool]? = nil
 }
 
 final class ProgressStore {
@@ -155,6 +156,10 @@ final class ProgressStore {
                 answers[unitId] = unit
                 next.unitAnswers = answers
             }
+            var recent = seededRecentAnswers(current)
+            recent.append(correct)
+            if recent.count > recentAnswerWindow { recent = Array(recent.suffix(recentAnswerWindow)) }
+            next.recentAnswers = recent
             if usedFreeze { next.freezeWeek = week }
             return next
         }
@@ -188,14 +193,6 @@ final class ProgressStore {
         updateCourse(courseId) { current in
             var next = current
             next.tests = [TestAttempt(date: nowMs(), score: score, total: total, seconds: seconds)] + Array(current.tests.prefix(11))
-            return next
-        }
-    }
-
-    func setParentPin(courseId: String, pin: String) {
-        updateCourse(courseId) { current in
-            var next = current
-            next.parentPin = pin
             return next
         }
     }
@@ -335,6 +332,25 @@ func dailyCorrectToday(_ progress: CourseProgress) -> Int {
     progress.dailyDate == todayStamp() ? progress.dailyCorrect : 0
 }
 
+func seededRecentAnswers(_ progress: CourseProgress) -> [Bool] {
+    if let recent = progress.recentAnswers, !recent.isEmpty {
+        return Array(recent.suffix(recentAnswerWindow))
+    }
+    let fromUnits = (progress.unitAnswers ?? [:]).values.flatMap { $0 }
+    return Array(fromUnits.suffix(recentAnswerWindow))
+}
+
+func recentCorrectPercent(_ progress: CourseProgress) -> Double? {
+    let answers = seededRecentAnswers(progress)
+    if !answers.isEmpty {
+        return Double(answers.filter { $0 }.count) / Double(answers.count)
+    }
+    if progress.totalAnswered > 0 {
+        return Double(progress.totalCorrect) / Double(progress.totalAnswered)
+    }
+    return nil
+}
+
 func unitProficiency(_ progress: CourseProgress, _ unitId: String, lessonUnits: [String: String] = [:]) -> Double {
     let stored = progress.unitAnswers?[unitId] ?? []
     let answers = stored.isEmpty ? (reconstructedUnitAnswers(progress, lessonUnits)[unitId] ?? []) : stored
@@ -373,35 +389,6 @@ func reconstructedUnitAnswers(_ progress: CourseProgress, _ lessonUnits: [String
 private func normalizeExerciseId(_ lessonId: String, _ exerciseId: String) -> String {
     let prefix = "\(lessonId)-"
     return exerciseId.hasPrefix(prefix) ? String(exerciseId.dropFirst(prefix.count)) : exerciseId
-}
-
-func dailyScoreOn(_ progress: CourseProgress, _ date: String) -> DayScore? {
-    if let score = progress.dailyHistory?[date] { return score }
-    if progress.dailyDate == date && progress.dailyCount > 0 {
-        return DayScore(answered: progress.dailyCount, correct: progress.dailyCorrect)
-    }
-    return nil
-}
-
-func recentCorrectPercents(_ progress: CourseProgress, days: Int = 14) -> [(String, Double?)] {
-    let stamp = DateFormatter()
-    stamp.locale = Locale(identifier: "en_US_POSIX")
-    stamp.dateFormat = "yyyy-MM-dd"
-    let label = DateFormatter()
-    label.locale = Locale(identifier: "en_US_POSIX")
-    label.dateFormat = "M/d"
-    let points = (0..<days).reversed().map { offset in
-        let date = dayStamp(-offset)
-        let score = dailyScoreOn(progress, date)
-        let percent: Double? = {
-            guard let score, score.answered > 0 else { return nil }
-            return Double(score.correct) / Double(score.answered)
-        }()
-        let shown = stamp.date(from: date).map { label.string(from: $0) } ?? date
-        return (shown, percent)
-    }
-    guard let first = points.firstIndex(where: { $0.1 != nil }) else { return points }
-    return Array(points[first...])
 }
 
 func practicedOn(_ progress: CourseProgress, _ date: String) -> Bool {
