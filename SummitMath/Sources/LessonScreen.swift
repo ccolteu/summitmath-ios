@@ -377,9 +377,9 @@ struct ChoiceRow: View {
         let border = showCorrect ? Palette.good : showWrong ? Palette.bad : selected ? Palette.navy : Palette.line
         let background = showCorrect ? Palette.good.opacity(0.12) : showWrong ? Palette.bad.opacity(0.12) : selected ? Palette.softNavy : Palette.card
         Button(action: onClick) {
-            HStack(alignment: .top, spacing: 12) {
+            HStack(alignment: .center, spacing: 12) {
                 Text(letter).font(.system(size: 16, weight: .semibold)).foregroundColor(Palette.navy)
-                MathText(text: text)
+                MathText(text: text, centerVertically: true)
             }
             .padding(14)
             .frame(maxWidth: .infinity, alignment: .leading)

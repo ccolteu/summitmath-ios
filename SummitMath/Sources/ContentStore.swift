@@ -109,11 +109,12 @@ final class WeeklyTestStore {
     private let decoder = JSONDecoder()
 
     func load() async -> WeeklyTest? {
-        if let downloaded = await download() {
+        let local = newer(bundled(), cached())
+        if let downloaded = await download(), local == nil || downloaded.test.revision > (local?.revision ?? 0) {
             try? Data(downloaded.raw.utf8).write(to: cacheURL)
             return downloaded.test
         }
-        return cached()
+        return local
     }
 
     func cached() -> WeeklyTest? {
@@ -121,6 +122,24 @@ final class WeeklyTestStore {
               let test = try? decoder.decode(WeeklyTest.self, from: data) else { return nil }
         guard (try? validate(test)) != nil, test.weekId == currentWeekId() else { return nil }
         return test
+    }
+
+    private func bundled() -> WeeklyTest? {
+        let weekId = currentWeekId()
+        let url = Bundle.main.url(forResource: weekId, withExtension: "json", subdirectory: "content/tests")
+            ?? Bundle.main.resourceURL?.appendingPathComponent("content/tests/\(weekId).json")
+        guard let url, FileManager.default.fileExists(atPath: url.path),
+              let data = try? Data(contentsOf: url),
+              let test = try? decoder.decode(WeeklyTest.self, from: data),
+              (try? validate(test)) != nil,
+              test.weekId == weekId else { return nil }
+        return test
+    }
+
+    private func newer(_ first: WeeklyTest?, _ second: WeeklyTest?) -> WeeklyTest? {
+        guard let first else { return second }
+        guard let second else { return first }
+        return second.revision > first.revision ? second : first
     }
 
     private func download() async -> (test: WeeklyTest, raw: String)? {
@@ -143,6 +162,7 @@ final class WeeklyTestStore {
     private func validate(_ test: WeeklyTest) throws {
         guard !test.weekId.isEmpty else { throw ContentError.message("Weekly test is missing a week id.") }
         guard !test.questions.isEmpty else { throw ContentError.message("Weekly test has no questions.") }
+        guard test.revision >= 1 else { throw ContentError.message("Weekly test revision must be at least 1.") }
         if test.week != 0 || test.year != 0 {
             guard (1...53).contains(test.week) else { throw ContentError.message("Weekly test week must be between 1 and 53.") }
             guard (2000...2100).contains(test.year) else { throw ContentError.message("Weekly test year is missing.") }

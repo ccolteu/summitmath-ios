@@ -183,10 +183,11 @@ struct WeeklyTest: Codable {
     var week: Int
     var year: Int
     var minutes: Int
+    var revision: Int
     var questions: [WeeklyQuestion]
 
     enum CodingKeys: String, CodingKey {
-        case weekId, week, year, minutes, questions
+        case weekId, week, year, minutes, revision, questions
     }
 
     init(from decoder: Decoder) throws {
@@ -195,6 +196,7 @@ struct WeeklyTest: Codable {
         week = try c.decodeIfPresent(Int.self, forKey: .week) ?? 0
         year = try c.decodeIfPresent(Int.self, forKey: .year) ?? 0
         minutes = try c.decodeIfPresent(Int.self, forKey: .minutes) ?? 45
+        revision = try c.decodeIfPresent(Int.self, forKey: .revision) ?? 1
         questions = try c.decode([WeeklyQuestion].self, forKey: .questions)
     }
 

@@ -82,7 +82,8 @@ func wrapMathHtml(body: String, textSize: Int, textColor: String, fontWeight: In
     )
 }
 
-func wrapMathGroupHtml(blocks: [MathBlock], bodyIsHtml: Bool = false) -> String {
+func wrapMathGroupHtml(blocks: [MathBlock], bodyIsHtml: Bool = false, centerVertically: Bool = false) -> String {
+    let centerFlag = centerVertically ? "true" : "false"
     let items = blocks.enumerated().map { index, block -> String in
         let content = bodyIsHtml ? block.text : mathMarkupToHtml(block.text)
         let label = block.label.map { "<div class=\"label\" style=\"color:\(block.labelColor)\">\(escapeHtml($0))</div>" } ?? ""
@@ -100,19 +101,20 @@ func wrapMathGroupHtml(blocks: [MathBlock], bodyIsHtml: Bool = false) -> String 
       <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0"/>
       <style>
         html, body { margin: 0; padding: 0; background: transparent; height: auto; overflow: visible; }
-        body { line-height: 1.5; font-family: -apple-system, sans-serif; }
+        body { line-height: 1.7; font-family: -apple-system, sans-serif; }
         .item { margin: 0 0 0.55em 0; }
         .item:last-child { margin-bottom: 0; }
         .label { font-size: 14px; font-weight: 600; margin: 0.45em 0 0.15em 0; }
         p { margin: 0 0 0.7em 0; }
         p:last-child { margin-bottom: 0; }
         .display { margin: 0.4em 0 0.8em 0; overflow-x: auto; }
-        .katex { font-size: 1.08em; }
+        .katex { font-size: 1.21em; }
       </style>
     </head>
     <body>
       \(items)
       <script>
+        var centerVertically = \(centerFlag);
         function decodeTex(tex) {
           var box = document.createElement('textarea');
           box.innerHTML = tex;
@@ -126,14 +128,17 @@ func wrapMathGroupHtml(blocks: [MathBlock], bodyIsHtml: Bool = false) -> String 
               return katex.renderToString(decodeTex(tex), {displayMode: true, throwOnError: false});
             });
             html = html.replace(/\\\\\\(([\\s\\S]+?)\\\\\\)/g, function(_, tex) {
-              return katex.renderToString(decodeTex(tex), {displayMode: false, throwOnError: false});
+              var decoded = decodeTex(tex);
+              if (decoded.indexOf('\\\\frac') !== -1 && decoded.indexOf('\\\\displaystyle') === -1) {
+                decoded = '\\\\displaystyle ' + decoded;
+              }
+              return katex.renderToString(decoded, {displayMode: false, throwOnError: false});
             });
             node.innerHTML = html;
           });
         }
-        function reportHeight() {
+        function itemBounds() {
           var nodes = document.body.querySelectorAll('.item');
-          if (!nodes.length) return 0;
           var top = 1e9;
           var bottom = 0;
           nodes.forEach(function(node) {
@@ -142,11 +147,31 @@ func wrapMathGroupHtml(blocks: [MathBlock], bodyIsHtml: Bool = false) -> String 
             top = Math.min(top, rect.top);
             bottom = Math.max(bottom, rect.bottom);
           });
-          if (bottom <= top) return 0;
-          var height = Math.ceil(bottom - Math.min(top, 0));
+          return {top: top, bottom: bottom};
+        }
+        function centerContent() {
+          if (!centerVertically) return;
+          document.body.style.paddingTop = '0px';
+          var bounds = itemBounds();
+          if (bounds.bottom <= bounds.top) return;
+          var content = bounds.bottom - bounds.top;
+          var targetTop = Math.max(0, (window.innerHeight - content) / 2);
+          var delta = targetTop - bounds.top;
+          if (delta > 0.5) document.body.style.paddingTop = delta + 'px';
+        }
+        function reportHeight() {
+          var savedPad = document.body.style.paddingTop;
+          if (centerVertically) document.body.style.paddingTop = '0px';
+          var bounds = itemBounds();
+          if (centerVertically) document.body.style.paddingTop = savedPad;
+          if (bounds.bottom <= bounds.top) return 0;
+          var height = centerVertically
+            ? Math.ceil(bounds.bottom - bounds.top)
+            : Math.ceil(bounds.bottom - Math.min(bounds.top, 0));
           if (window.webkit && window.webkit.messageHandlers && window.webkit.messageHandlers.summitMath && height > 0) {
             window.webkit.messageHandlers.summitMath.postMessage(height);
           }
+          centerContent();
           return height;
         }
         renderAll();
@@ -156,6 +181,8 @@ func wrapMathGroupHtml(blocks: [MathBlock], bodyIsHtml: Bool = false) -> String 
         }
         setTimeout(reportHeight, 80);
         setTimeout(reportHeight, 240);
+        setTimeout(centerContent, 120);
+        setTimeout(centerContent, 280);
       </script>
     </body>
     </html>
@@ -211,7 +238,7 @@ enum MathHeightCache {
 func estimatedMathHeight(_ text: String, textSize: Int) -> CGFloat {
     let paragraphs = max(text.components(separatedBy: "\n\n").filter { !$0.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty }.count, 1)
     let lines = max(text.count / 34 + text.filter { $0 == "\n" }.count + paragraphs, 1)
-    return CGFloat(lines) * CGFloat(textSize) * 1.55 + 12
+    return CGFloat(lines) * CGFloat(textSize) * 1.7 + 12
 }
 
 func needsMathView(_ text: String) -> Bool {
@@ -223,21 +250,27 @@ struct MathText: View {
     var textSize: Int = 16
     var textColor: String = "#1C2434"
     var fontWeight: Int = 400
+    var centerVertically: Bool = false
 
     var body: some View {
-        MathGroup(blocks: [MathBlock(text: text, textSize: textSize, textColor: textColor, fontWeight: fontWeight)])
+        MathGroup(
+            blocks: [MathBlock(text: text, textSize: textSize, textColor: textColor, fontWeight: fontWeight)],
+            centerVertically: centerVertically
+        )
     }
 }
 
 struct MathGroup: View {
     var blocks: [MathBlock]
+    var centerVertically: Bool = false
     @State private var height: CGFloat
 
     @State private var rendered = false
 
-    init(blocks: [MathBlock]) {
+    init(blocks: [MathBlock], centerVertically: Bool = false) {
         self.blocks = blocks
-        let html = wrapMathGroupHtml(blocks: blocks)
+        self.centerVertically = centerVertically
+        let html = wrapMathGroupHtml(blocks: blocks, centerVertically: centerVertically)
         let estimated = blocks.reduce(CGFloat(0)) { $0 + estimatedMathHeight($1.text, textSize: $1.textSize) + ($1.label == nil ? 0 : 20) }
         _height = State(initialValue: MathHeightCache.get(html) ?? max(estimated, 28))
         _rendered = State(initialValue: MathHeightCache.get(html) != nil)
@@ -247,7 +280,7 @@ struct MathGroup: View {
         if blocks.allSatisfy({ !needsMathView($0.text) }) {
             nativeBlocks
         } else {
-            let html = wrapMathGroupHtml(blocks: blocks)
+            let html = wrapMathGroupHtml(blocks: blocks, centerVertically: centerVertically)
             ZStack(alignment: .topLeading) {
                 nativeBlocks
                     .opacity(rendered ? 0 : 1)

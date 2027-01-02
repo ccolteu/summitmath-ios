@@ -1,0 +1,960 @@
+{
+  "weekId": "2028-04-30",
+  "week": 19,
+  "year": 2028,
+  "minutes": 45,
+  "questions": [
+    {
+      "id": "integers-g79",
+      "lessonId": "integers",
+      "lessonTitle": "Integers",
+      "unitId": "integers",
+      "difficulty": "easy",
+      "prompt": "Which comparison is true for $-11$ and $-9$?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$-11 > -9$"
+        },
+        {
+          "id": "b",
+          "text": "$-11 < -9$"
+        },
+        {
+          "id": "c",
+          "text": "$11 < 9$"
+        },
+        {
+          "id": "d",
+          "text": "$-11 = -9$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "On a number line, the number farther left is smaller. The true comparison is $-11 < -9$."
+    },
+    {
+      "id": "mixed-numbers-g35",
+      "lessonId": "mixed-numbers",
+      "lessonTitle": "Mixed numbers",
+      "unitId": "fractions-decimals",
+      "difficulty": "easy",
+      "prompt": "Write $\\frac{58}{8}$ as a mixed number.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$7\\frac{3}{8}$"
+        },
+        {
+          "id": "b",
+          "text": "$8\\frac{2}{8}$"
+        },
+        {
+          "id": "c",
+          "text": "$7\\frac{1}{4}$"
+        },
+        {
+          "id": "d",
+          "text": "$6\\frac{2}{8}$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "$8 \\times 7 = 56$, and $58 - 56 = 2$, so the mixed number is $7\\frac{2}{8} = 7\\frac{1}{4}$."
+    },
+    {
+      "id": "surface-volume-g59",
+      "lessonId": "surface-volume",
+      "lessonTitle": "Surface Area and Volume",
+      "unitId": "geometry",
+      "difficulty": "easy",
+      "prompt": "A rectangular box has edges $61$, $7$, and $6$. What is the volume?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$427$"
+        },
+        {
+          "id": "b",
+          "text": "$1670$"
+        },
+        {
+          "id": "c",
+          "text": "$2562$"
+        },
+        {
+          "id": "d",
+          "text": "$74$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "Volume is $61 \\times 7 \\times 6 = 2562$."
+    },
+    {
+      "id": "functions-g22",
+      "lessonId": "functions",
+      "lessonTitle": "Functions",
+      "unitId": "algebra",
+      "difficulty": "easy",
+      "prompt": "If $f(x) = 4x + (0)$, what is $f(23)$?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$96$"
+        },
+        {
+          "id": "b",
+          "text": "$27$"
+        },
+        {
+          "id": "c",
+          "text": "$97$"
+        },
+        {
+          "id": "d",
+          "text": "$92$"
+        }
+      ],
+      "answerId": "d",
+      "explanation": "$f(23) = 4(23) + (0) = 92$."
+    },
+    {
+      "id": "perimeter-area-g17",
+      "lessonId": "perimeter-area",
+      "lessonTitle": "Perimeter and Area",
+      "unitId": "geometry",
+      "difficulty": "easy",
+      "prompt": "A rectangle is $21$ cm long and $11$ cm wide. What is its area?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$64$ cm$^2$"
+        },
+        {
+          "id": "b",
+          "text": "$32$ cm$^2$"
+        },
+        {
+          "id": "c",
+          "text": "$252$ cm$^2$"
+        },
+        {
+          "id": "d",
+          "text": "$231$ cm$^2$"
+        }
+      ],
+      "answerId": "d",
+      "explanation": "Area is length times width: $21 \\times 11 = 231$."
+    },
+    {
+      "id": "exponents-roots-g61",
+      "lessonId": "exponents-roots",
+      "lessonTitle": "Exponents and square roots",
+      "unitId": "exponents",
+      "difficulty": "easy",
+      "prompt": "Compute $63^3$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$250047$"
+        },
+        {
+          "id": "b",
+          "text": "$250110$"
+        },
+        {
+          "id": "c",
+          "text": "$3969$"
+        },
+        {
+          "id": "d",
+          "text": "$189$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "$63^3$ means $3$ factors of $63$, which equals $250047$."
+    },
+    {
+      "id": "properties-g11",
+      "lessonId": "properties",
+      "lessonTitle": "Properties of Addition and Multiplication",
+      "unitId": "number-sense",
+      "difficulty": "medium",
+      "prompt": "Which equation shows the distributive property for $6(8 + 12)$?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$6(8 + 12) = 6\\times8 + 6\\times12$"
+        },
+        {
+          "id": "b",
+          "text": "$6(8 + 12) = 6 + 8 + 12$"
+        },
+        {
+          "id": "c",
+          "text": "$6(8 + 12) = 6\\times8 + 12$"
+        },
+        {
+          "id": "d",
+          "text": "$6(8 + 12) = 6\\times8\\times12$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "The distributive property multiplies $6$ by each addend: $6\\times8 + 6\\times12$."
+    },
+    {
+      "id": "expressions-g47",
+      "lessonId": "expressions",
+      "lessonTitle": "Expressions",
+      "unitId": "algebra",
+      "difficulty": "easy",
+      "prompt": "Evaluate $7x + 8$ at $x = 49$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$64$"
+        },
+        {
+          "id": "b",
+          "text": "$399$"
+        },
+        {
+          "id": "c",
+          "text": "$351$"
+        },
+        {
+          "id": "d",
+          "text": "$343$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "$7(49) + 8 = 343 + 8 = 351$."
+    },
+    {
+      "id": "points-lines-angles-g40",
+      "lessonId": "points-lines-angles",
+      "lessonTitle": "Points, lines, and angles",
+      "unitId": "geometry",
+      "difficulty": "easy",
+      "prompt": "Two angles are complementary. One measures $51^\\circ$. What is the other angle?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$129^\\circ$"
+        },
+        {
+          "id": "b",
+          "text": "$39^\\circ$"
+        },
+        {
+          "id": "c",
+          "text": "$51^\\circ$"
+        },
+        {
+          "id": "d",
+          "text": "$141^\\circ$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Complementary angles add to $90^\\circ$, so the other angle is $90 - 51 = 39$."
+    },
+    {
+      "id": "simplifying-expressions-g84",
+      "lessonId": "simplifying-expressions",
+      "lessonTitle": "Simplifying expressions",
+      "unitId": "algebra",
+      "difficulty": "easy",
+      "prompt": "Simplify $86x + 2x + 1$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$89x$"
+        },
+        {
+          "id": "b",
+          "text": "$88x + 1$"
+        },
+        {
+          "id": "c",
+          "text": "$88x + 1x$"
+        },
+        {
+          "id": "d",
+          "text": "$86x + 3$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Combine like terms: $86x + 2x = 88x$, so the expression is $88x + 1$."
+    },
+    {
+      "id": "congruence-similarity-g103",
+      "lessonId": "congruence-similarity",
+      "lessonTitle": "Congruence, Similarity, and Moving a Figure",
+      "unitId": "geometry",
+      "difficulty": "medium",
+      "prompt": "Two similar figures have side ratio $3:4$. A side on the smaller figure is $12$. What is the corresponding side on the larger figure?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$16$"
+        },
+        {
+          "id": "b",
+          "text": "$12$"
+        },
+        {
+          "id": "c",
+          "text": "$20$"
+        },
+        {
+          "id": "d",
+          "text": "$28$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "The scale factor is $\\frac{4}{3}$, so the larger side is $12 \\times \\frac{4}{3} = 16$."
+    },
+    {
+      "id": "triangles-g34",
+      "lessonId": "triangles",
+      "lessonTitle": "Triangles and the Pythagorean theorem",
+      "unitId": "geometry",
+      "difficulty": "medium",
+      "prompt": "A right triangle has legs $48$ and $90$. What is the hypotenuse?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$108$"
+        },
+        {
+          "id": "b",
+          "text": "$102$"
+        },
+        {
+          "id": "c",
+          "text": "$42$"
+        },
+        {
+          "id": "d",
+          "text": "$138$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "By the Pythagorean theorem, $c = \\sqrt{48^2 + 90^2} = 102$."
+    },
+    {
+      "id": "decimals-g66",
+      "lessonId": "decimals",
+      "lessonTitle": "Decimals",
+      "unitId": "fractions-decimals",
+      "difficulty": "easy",
+      "prompt": "Compute $5.8 + 5.0$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$0.8$"
+        },
+        {
+          "id": "b",
+          "text": "$10.9$"
+        },
+        {
+          "id": "c",
+          "text": "$10.8$"
+        },
+        {
+          "id": "d",
+          "text": "$29$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "Line up the decimal points: $5.8 + 5.0 = 10.8$."
+    },
+    {
+      "id": "multiply-divide-integers-g50",
+      "lessonId": "multiply-divide-integers",
+      "lessonTitle": "Multiplying and dividing integers",
+      "unitId": "integers",
+      "difficulty": "easy",
+      "prompt": "Compute $(5) \\times (5)$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$-25$"
+        },
+        {
+          "id": "b",
+          "text": "$25$"
+        },
+        {
+          "id": "c",
+          "text": "$10$"
+        },
+        {
+          "id": "d",
+          "text": "$0$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "The product of $5$ and $5$ is $25$."
+    },
+    {
+      "id": "factors-primes-g130",
+      "lessonId": "factors-primes",
+      "lessonTitle": "Factors, Multiples, and Prime Numbers",
+      "unitId": "number-sense",
+      "difficulty": "medium",
+      "prompt": "Is $151$ prime or composite?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "composite"
+        },
+        {
+          "id": "b",
+          "text": "neither"
+        },
+        {
+          "id": "c",
+          "text": "both"
+        },
+        {
+          "id": "d",
+          "text": "prime"
+        }
+      ],
+      "answerId": "d",
+      "explanation": "$151$ has exactly two factors, $1$ and $151$, so it is prime."
+    },
+    {
+      "id": "probability-g5",
+      "lessonId": "probability",
+      "lessonTitle": "Probability",
+      "unitId": "data-probability",
+      "difficulty": "easy",
+      "prompt": "A bag has $7$ red marbles and $8$ blue marbles. One marble is drawn. What is the probability that it is red?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$\\frac{1}{15}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{7}{8}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{7}{15}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{8}{15}$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "There are $15$ marbles, and $7$ are red, so the probability is $\\frac{7}{15}$."
+    },
+    {
+      "id": "inequalities-g36",
+      "lessonId": "inequalities",
+      "lessonTitle": "Inequalities",
+      "unitId": "algebra",
+      "difficulty": "easy",
+      "prompt": "Solve $x + 1 > 40$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$x > 40$"
+        },
+        {
+          "id": "b",
+          "text": "$x = 39$"
+        },
+        {
+          "id": "c",
+          "text": "$x > 39$"
+        },
+        {
+          "id": "d",
+          "text": "$x < 39$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "Subtract $1$ from both sides: $x > 39$."
+    },
+    {
+      "id": "ratios-proportions-g2",
+      "lessonId": "ratios-proportions",
+      "lessonTitle": "Ratios, rates, and proportions",
+      "unitId": "ratios-percent",
+      "difficulty": "easy",
+      "prompt": "Write the ratio $12$ to $12$ in simplest form.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$3:12$"
+        },
+        {
+          "id": "b",
+          "text": "$12:12$"
+        },
+        {
+          "id": "c",
+          "text": "$1:1$"
+        },
+        {
+          "id": "d",
+          "text": "$2:1$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "Divide both parts by $12$ to get $1:1$."
+    },
+    {
+      "id": "units-conversions-g27",
+      "lessonId": "units-conversions",
+      "lessonTitle": "Units of measure and conversions",
+      "unitId": "ratios-percent",
+      "difficulty": "easy",
+      "prompt": "How many centimeters are in $29$ meters?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$29000$"
+        },
+        {
+          "id": "b",
+          "text": "$290$"
+        },
+        {
+          "id": "c",
+          "text": "$2900$"
+        },
+        {
+          "id": "d",
+          "text": "$129$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "$1$ meter is $100$ centimeters, so $29$ meters is $2900$ centimeters."
+    },
+    {
+      "id": "place-value-g58",
+      "lessonId": "place-value",
+      "lessonTitle": "Digits, Place Value, and the Equal Sign",
+      "unitId": "number-sense",
+      "difficulty": "medium",
+      "prompt": "In the number $81,982$, what is the value of the digit $8$ in the tens place?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$800$"
+        },
+        {
+          "id": "b",
+          "text": "$8$"
+        },
+        {
+          "id": "c",
+          "text": "$84$"
+        },
+        {
+          "id": "d",
+          "text": "$80$"
+        }
+      ],
+      "answerId": "d",
+      "explanation": "The tens place is worth $10$, so the value is $8 \\times 10 = 80$."
+    },
+    {
+      "id": "gcf-lcm-g7",
+      "lessonId": "gcf-lcm",
+      "lessonTitle": "Greatest Common Factor and Least Common Multiple",
+      "unitId": "number-sense",
+      "difficulty": "medium",
+      "prompt": "What is the greatest common factor of $26$ and $26$?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$27$"
+        },
+        {
+          "id": "b",
+          "text": "$30$"
+        },
+        {
+          "id": "c",
+          "text": "$31$"
+        },
+        {
+          "id": "d",
+          "text": "$26$"
+        }
+      ],
+      "answerId": "d",
+      "explanation": "The greatest common factor of $26$ and $26$ is $26$."
+    },
+    {
+      "id": "systems-g60",
+      "lessonId": "systems",
+      "lessonTitle": "Two equations at once",
+      "unitId": "algebra",
+      "difficulty": "medium",
+      "prompt": "Solve the system $x + y = 66$ and $x - y = 56$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$(5, 61)$"
+        },
+        {
+          "id": "b",
+          "text": "$(62, 5)$"
+        },
+        {
+          "id": "c",
+          "text": "$(61, 5)$"
+        },
+        {
+          "id": "d",
+          "text": "$(66, 56)$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "Add the equations: $2x = 122$, so $x = 61$. Then $y = 5$."
+    },
+    {
+      "id": "polygons-g85",
+      "lessonId": "polygons",
+      "lessonTitle": "Polygons and Quadrilaterals",
+      "unitId": "geometry",
+      "difficulty": "medium",
+      "prompt": "What is the interior angle sum of a convex polygon with $89$ sides?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$360^\\circ$"
+        },
+        {
+          "id": "b",
+          "text": "$15840^\\circ$"
+        },
+        {
+          "id": "c",
+          "text": "$16020^\\circ$"
+        },
+        {
+          "id": "d",
+          "text": "$15660^\\circ$"
+        }
+      ],
+      "answerId": "d",
+      "explanation": "The sum is $(n-2)\\times 180^\\circ = (89-2)\\times 180^\\circ = 15660^\\circ$."
+    },
+    {
+      "id": "graphs-g83",
+      "lessonId": "graphs",
+      "lessonTitle": "Graphs",
+      "unitId": "data-probability",
+      "difficulty": "easy",
+      "prompt": "A bar graph shows $85$ books on Monday, $6$ books on Tuesday, and $9$ books on Wednesday. How many books are shown in all?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$85$"
+        },
+        {
+          "id": "b",
+          "text": "$100$"
+        },
+        {
+          "id": "c",
+          "text": "$91$"
+        },
+        {
+          "id": "d",
+          "text": "$510$"
+        }
+      ],
+      "answerId": "b",
+      "explanation": "Add the three bar values: $85 + 6 + 9 = 100$."
+    },
+    {
+      "id": "fractions-g62",
+      "lessonId": "fractions",
+      "lessonTitle": "Fractions",
+      "unitId": "fractions-decimals",
+      "difficulty": "medium",
+      "prompt": "Simplify $\\frac{20}{48}$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$\\frac{5}{12}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{5}{3}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{5}{48}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{1}{2}$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "Divide the numerator and denominator by $4$: $\\frac{20}{48} = \\frac{5}{12}$."
+    },
+    {
+      "id": "add-subtract-fractions-g46",
+      "lessonId": "add-subtract-fractions",
+      "lessonTitle": "Adding and Subtracting Fractions",
+      "unitId": "fractions-decimals",
+      "difficulty": "easy",
+      "prompt": "Compute $\\frac{1}{12} + \\frac{9}{12}$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$\\frac{5}{6}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{2}{3}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{5}{12}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{3}{4}$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "Add the numerators and keep the denominator: $\\frac{1+9}{12} = \\frac{5}{6}$."
+    },
+    {
+      "id": "parallel-lines-g35",
+      "lessonId": "parallel-lines",
+      "lessonTitle": "Parallel lines",
+      "unitId": "geometry",
+      "difficulty": "easy",
+      "prompt": "Two parallel lines are cut by a transversal. One interior angle measures $55^\\circ$. What is the measure of its alternate interior angle?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$125^\\circ$"
+        },
+        {
+          "id": "b",
+          "text": "$65^\\circ$"
+        },
+        {
+          "id": "c",
+          "text": "$55^\\circ$"
+        },
+        {
+          "id": "d",
+          "text": "$35^\\circ$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "Alternate interior angles are equal, so the angle measures $55^\\circ$."
+    },
+    {
+      "id": "order-of-operations-g44",
+      "lessonId": "order-of-operations",
+      "lessonTitle": "The Order of Operations",
+      "unitId": "number-sense",
+      "difficulty": "easy",
+      "prompt": "Compute $13 + 3 \\times 5$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$80$"
+        },
+        {
+          "id": "b",
+          "text": "$44$"
+        },
+        {
+          "id": "c",
+          "text": "$21$"
+        },
+        {
+          "id": "d",
+          "text": "$28$"
+        }
+      ],
+      "answerId": "d",
+      "explanation": "Multiply first: $3 \\times 5 = 15$. Then $13 + 15 = 28$."
+    },
+    {
+      "id": "four-operations-g17",
+      "lessonId": "four-operations",
+      "lessonTitle": "The Four Operations and Their Names",
+      "unitId": "number-sense",
+      "difficulty": "easy",
+      "prompt": "Compute $55 \\times 5$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$279$"
+        },
+        {
+          "id": "b",
+          "text": "$330$"
+        },
+        {
+          "id": "c",
+          "text": "$275$"
+        },
+        {
+          "id": "d",
+          "text": "$60$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "$55 \\times 5 = 275$."
+    },
+    {
+      "id": "add-subtract-integers-g14",
+      "lessonId": "add-subtract-integers",
+      "lessonTitle": "Adding and subtracting integers",
+      "unitId": "integers",
+      "difficulty": "medium",
+      "prompt": "Compute $13 + (-7)$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$20$"
+        },
+        {
+          "id": "b",
+          "text": "$10$"
+        },
+        {
+          "id": "c",
+          "text": "$6$"
+        },
+        {
+          "id": "d",
+          "text": "$-20$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "$13 + (-7) = 6$."
+    },
+    {
+      "id": "circles-g12",
+      "lessonId": "circles",
+      "lessonTitle": "Circles",
+      "unitId": "geometry",
+      "difficulty": "easy",
+      "prompt": "A circle has radius $14$. What is its diameter?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$196$"
+        },
+        {
+          "id": "b",
+          "text": "$29$"
+        },
+        {
+          "id": "c",
+          "text": "$28$"
+        },
+        {
+          "id": "d",
+          "text": "$14$"
+        }
+      ],
+      "answerId": "c",
+      "explanation": "The diameter is twice the radius: $2 \\times 14 = 28$."
+    },
+    {
+      "id": "mean-median-mode-g16",
+      "lessonId": "mean-median-mode",
+      "lessonTitle": "Mean, Median, Mode, and Range",
+      "unitId": "data-probability",
+      "difficulty": "easy",
+      "prompt": "What is the mean of $9$, $5$, $10$, $4$?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$7$"
+        },
+        {
+          "id": "b",
+          "text": "$8$"
+        },
+        {
+          "id": "c",
+          "text": "$28$"
+        },
+        {
+          "id": "d",
+          "text": "$10$"
+        }
+      ],
+      "answerId": "a",
+      "explanation": "Add the values and divide by $4$: $28 \\div 4 = 7$."
+    },
+    {
+      "id": "coordinate-plane-g26",
+      "lessonId": "coordinate-plane",
+      "lessonTitle": "The coordinate plane, slope, and lines",
+      "unitId": "algebra",
+      "difficulty": "medium",
+      "prompt": "What is the slope of the line through $(2, -2)$ and $(4, -1)$?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$2$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{3}{2}$"
+        },
+        {
+          "id": "c",
+          "text": "$-\\frac{1}{2}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{1}{2}$"
+        }
+      ],
+      "answerId": "d",
+      "explanation": "Slope is rise over run: $\\frac{-1-(-2)}{4-2} = \\frac{1}{2}$."
+    },
+    {
+      "id": "equations-g26",
+      "lessonId": "equations",
+      "lessonTitle": "Equations",
+      "unitId": "algebra",
+      "difficulty": "medium",
+      "prompt": "Solve $4x + 3 = 115$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$x = 27$"
+        },
+        {
+          "id": "b",
+          "text": "$x = 29$"
+        },
+        {
+          "id": "c",
+          "text": "$x = 115$"
+        },
+        {
+          "id": "d",
+          "text": "$x = 28$"
+        }
+      ],
+      "answerId": "d",
+      "explanation": "Subtract $3$: $4x = 112$. Divide by $4$: $x = 28$."
+    }
+  ]
+}
