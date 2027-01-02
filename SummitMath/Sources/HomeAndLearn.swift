@@ -330,6 +330,17 @@ struct AboutScreen: View {
                             .font(.system(size: 24, weight: .bold))
                             .foregroundColor(Palette.ink)
                     }
+                    ForEach(Array(about.highlights.enumerated()), id: \.offset) { _, highlight in
+                        HStack(alignment: .top, spacing: 10) {
+                            Circle()
+                                .fill(Palette.navy)
+                                .frame(width: 8, height: 8)
+                                .padding(.top, 7)
+                            Text(highlight)
+                                .font(.system(size: 18, weight: .bold))
+                                .foregroundColor(Palette.ink)
+                        }
+                    }
                     ForEach(Array(about.intro.dropFirst().enumerated()), id: \.offset) { _, paragraph in
                         Text(paragraph)
                             .font(.system(size: 16))
@@ -484,6 +495,7 @@ private struct AboutContent {
     var lessonsHeading: String = ""
     var units: [AboutUnit] = []
     var footer: [String] = []
+    var highlights: [String] = []
 }
 
 private func parseAbout(_ text: String) -> AboutContent {
@@ -536,6 +548,9 @@ private func parseAbout(_ text: String) -> AboutContent {
             if inLessons { about.lessonsHeading = aboutTitle(line) }
         } else if heading == nil && line.isEmpty {
             flushIntro()
+        } else if heading == nil && line.hasPrefix("- ") {
+            flushIntro()
+            about.highlights.append(String(line.dropFirst(2)).trimmingCharacters(in: .whitespaces))
         } else if heading == nil {
             introBuf += introBuf.isEmpty ? line : " \(line)"
         } else if inLessons && line.isEmpty {
