@@ -555,7 +555,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Adjacent angles at a crossing form a linear pair, so they are supplementary: $180 - 112 = 68^\\circ$. The vertical angle opposite $112^\\circ$ is also $112^\\circ$, but an adjacent angle is not the vertical angle. The measure $78^\\circ$ comes from $180 - 112$ computed as $190 - 112$ or from subtracting from $90$ incorrectly as $90 - 12$."
+      "explanation": "Adjacent angles at a crossing form a linear pair, so they are supplementary: $180 - 112 = 68^\\circ$. The vertical angle opposite $112^\\circ$ is also $112^\\circ$, but an adjacent angle is not the vertical angle. The measure $78^\\circ$ comes from $180 - 112$ computed as $190 - 112$, or from $90 - 12$. The measure $22^\\circ$ subtracts from $90^\\circ$: $112 - 90 = 22$."
     },
     {
       "id": "q5",
@@ -671,7 +671,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Vertical angles are equal, so $3x + 10 = 5x - 20$. Subtract $3x$: $10 = 2x - 20$. Add $20$: $30 = 2x$. Divide by $2$: $x = 15$. Check: $3(15) + 10 = 55$ and $5(15) - 20 = 55$. If the angles were treated as supplementary, you would solve $3x + 10 + 5x - 20 = 180$, which gives $x = 23.75$, not one of the choices that match vertical angles."
+      "explanation": "Vertical angles are equal, so $3x + 10 = 5x - 20$. Subtract $3x$: $10 = 2x - 20$. Add $20$: $30 = 2x$. Divide by $2$: $x = 15$. Check: $3(15) + 10 = 55$ and $5(15) - 20 = 55$. If the angles were treated as supplementary, you would solve $3x + 10 + 5x - 20 = 180$, which gives $x = 23.75$. That value is not among the choices."
     },
     {
       "id": "q8",

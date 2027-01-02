@@ -178,7 +178,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "The zero product property says $a \\times 0 = 0$. A number of empty groups is empty, so $14 \\times 0 = 0$. Choice $a$ uses the identity property as if the factor were $1$. Choice $b$ confuses the product with the multiplicative identity. Choice $d$ treats the $0$ as if it were a placeholder that does not change the $14$."
+      "explanation": "The zero product property says $a \\times 0 = 0$. A number of empty groups is empty, so $14 \\times 0 = 0$. Choice $a$ uses the identity property as if the factor were $1$. Choice $b$ confuses the product with the multiplicative identity. Choice $d$ treats multiplying by $0$ like multiplying by $10$: $14 \\times 10 = 140$."
     },
     {
       "id": "q3",
@@ -410,7 +410,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "The distributive property also says $a(b - c) = ab - ac$ when $b - c$ makes sense. So $9 \\times (50 - 2) = 9 \\times 50 - 9 \\times 2 = 450 - 18 = 432$. Check: $50 - 2 = 48$, and $9 \\times 48 = 432$. Choice $a$ subtracts $2$ without multiplying it by $9$. Choice $c$ adds the second product, which would match $9 \\times (50 + 2)$. Choice $d$ subtracts correctly but then adds the results."
+      "explanation": "The distributive property also says $a(b - c) = ab - ac$ when $b - c$ makes sense. So $9 \\times (50 - 2) = 9 \\times 50 - 9 \\times 2 = 450 - 18 = 432$. Check: $50 - 2 = 48$, and $9 \\times 48 = 432$. Choice $a$ subtracts $2$ without multiplying it by $9$. Choice $c$ adds the second product, which would match $9 \\times (50 + 2)$. Choice $d$ writes $450 - 18 = 468$, but $450 - 18 = 432$. The value $468$ is $450 + 18$."
     },
     {
       "id": "q11",
@@ -439,7 +439,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Break $48$ into $50 - 2$. The distributive property says $7 \\times (50 - 2) = 7 \\times 50 - 7 \\times 2 = 350 - 14 = 336$. Check: $7 \\times 48 = 7 \\times 40 + 7 \\times 8 = 280 + 56 = 336$. The choice $384$ forgets to subtract and instead adds $350 + 14$."
+      "explanation": "Break $48$ into $50 - 2$. The distributive property says $7 \\times (50 - 2) = 7 \\times 50 - 7 \\times 2 = 350 - 14 = 336$. Check: $7 \\times 48 = 7 \\times 40 + 7 \\times 8 = 280 + 56 = 336$. The choice $384$ is $8 \\times 48$, which uses $8$ instead of $7$. The choice $286$ adds $6$ instead of $56$: $280 + 6 = 286$. The choice $56$ stops after $7 \\times 8$."
     },
     {
       "id": "q12",

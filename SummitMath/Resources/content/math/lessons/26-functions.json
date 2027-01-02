@@ -345,7 +345,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Compute $g(2) = 3 \\times 2 - 4 = 6 - 4 = 2$. The point is (input, output) $= (2, 2)$. The point $(2, 3)$ uses $3 \\times 2 - 3$. The point $(3, 2)$ swaps input and output. The point $(0, 4)$ would require $g(0) = 4$, but $g(0) = -4$."
+      "explanation": "Compute $g(2) = 3 \\times 2 - 4 = 6 - 4 = 2$. The point is (input, output) $= (2, 2)$. The point $(2, 3)$ uses $3 \\times 2 - 3 = 3$. The point $(3, 2)$ swaps the coordinates of that mistaken point $(2, 3)$. Swapping the correct point $(2, 2)$ still gives $(2, 2)$. The point $(0, 4)$ would require $g(0) = 4$, but $g(0) = -4$."
     },
     {
       "id": "q5",

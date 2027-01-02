@@ -335,7 +335,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "In $y = mx + b$, the $y$-intercept is $b$. Here $b = 5$, so the line crosses the $y$-axis at $(0, 5)$. When $x = 0$, $y = -3(0) + 5 = 5$. The point $(5, 0)$ would be an $x$-intercept, not the $y$-intercept."
+      "explanation": "In $y = mx + b$, the $y$-intercept is $b$. Here $b = 5$, so the line crosses the $y$-axis at $(0, 5)$. When $x = 0$, $y = -3(0) + 5 = 5$. The point $(5, 0)$ is not the $y$-intercept. It is also not the $x$-intercept of this line: setting $y = 0$ gives $x = \\frac{5}{3}$, so the $x$-intercept is $\\left(\\frac{5}{3}, 0\\right)$."
     },
     {
       "id": "q9",

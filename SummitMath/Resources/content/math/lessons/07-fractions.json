@@ -197,7 +197,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "A fraction is also a division. The denominator is the divisor. Section 2 showed that dividing by $0$ has no answer, so the denominator is never $0$. A numerator of $0$ is allowed: $\\frac{0}{5} = 0$. A whole can be cut into equal pieces; that is what the denominator counts. An improper fraction can be greater than $1$."
+      "explanation": "A fraction is also a division. The denominator is the divisor. Dividing by $0$ has no answer, so the denominator is never $0$. A numerator of $0$ is allowed: $\\frac{0}{5} = 0$. A whole can be cut into equal pieces; that is what the denominator counts. An improper fraction can be greater than $1$."
     },
     {
       "id": "q9",

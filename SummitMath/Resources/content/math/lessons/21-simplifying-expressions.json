@@ -302,7 +302,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "Distribute: $2(x + 4) = 2x + 8$, and $2(3) = 6$. Then $2x + 8 + 6 = 2x + 14$. The choice $2x + 10$ forgets to distribute $2$ onto the $4$ and then adds $6$. The choice $2x + 4$ distributes incorrectly as $2x + 4$."
+      "explanation": "Distribute: $2(x + 4) = 2x + 8$, and $2(3) = 6$. Then $2x + 8 + 6 = 2x + 14$. The choice $2x + 10$ forgets to distribute $2$ onto the $4$ and then adds $6$. The choice $2x + 4$ distributes $2(x + 4)$ incorrectly as $2x + 4$ and drops the width terms $2(3)$."
     },
     {
       "id": "q10",
@@ -332,7 +332,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Distribute: $3(2x - 4) = 6x - 12$. Then add $5$: $6x - 12 + 5 = 6x - 7$. The choice $6x - 12$ forgets to add $5$. Distributing $3$ only to $2x$ would give $6x - 4$."
+      "explanation": "Distribute: $3(2x - 4) = 6x - 12$. Then add $5$: $6x - 12 + 5 = 6x - 7$. The choice $6x - 12$ forgets to add $5$. The choice $6x + 1$ distributes $3$ only onto $2x$ and then adds $5$: $6x - 4 + 5 = 6x + 1$. The choice $5x - 7$ adds the coefficients instead of multiplying: $2x + 3x = 5x$, then $5x - 12 + 5 = 5x - 7$."
     },
     {
       "id": "q7",
@@ -362,7 +362,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Distribute: $4(3x - 1) = 12x - 4$, and $-2(x + 5) = -2x - 10$. Combine: $12x - 2x = 10x$, and $-4 - 10 = -14$. The simplified expression is $10x - 14$. The choice $10x + 6$ treats $-2(x + 5)$ as $-2x + 10$. The choice $12x - 6$ forgets to distribute the $2$ onto $x$."
+      "explanation": "Distribute: $4(3x - 1) = 12x - 4$, and $-2(x + 5) = -2x - 10$. Combine: $12x - 2x = 10x$, and $-4 - 10 = -14$. The simplified expression is $10x - 14$. The choice $10x + 6$ treats $-2(x + 5)$ as $-2x + 10$. The choice $12x - 6$ keeps $12x$, drops the $-2x$ term, and combines the constants $-1 - 5 = -6$. The choice $10x - 6$ forgets to distribute $4$ onto $-1$ and $-2$ onto $5$: $12x - 1 - 2x - 5 = 10x - 6$."
     },
     {
       "id": "q8",

@@ -360,7 +360,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "The mean is the sum divided by 4, so the sum of all four numbers is $12 \\times 4 = 48$. The three known numbers add to $9 + 14 + 11 = 34$. The fourth number is $48 - 34 = 14$. The choice 12 repeats the mean. The choice 48 is the total sum. The choice 13 is a nearby miss from subtracting incorrectly."
+      "explanation": "The mean is the sum divided by 4, so the sum of all four numbers is $12 \\times 4 = 48$. The three known numbers add to $9 + 14 + 11 = 34$. The fourth number is $48 - 34 = 14$. The choice 12 repeats the mean. The choice 48 is the total sum. The choice 13 uses $48 - 35 = 13$, which counts the $11$ as $12$."
     },
     {
       "id": "q8",

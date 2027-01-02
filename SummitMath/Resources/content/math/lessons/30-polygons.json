@@ -1033,7 +1033,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "The interior sum is $(n - 2) \\times 180^\\circ = 1620^\\circ$. Divide: $n - 2 = \\frac{1620}{180} = 9$, so $n = 11$. From one vertex, the diagonals cut the polygon into $n - 2$ triangles, which is 9 triangles. The question asks for the number of triangles, which is $n - 2 = 9$, not the number of sides. The choice 11 is the number of sides. The choice 8 forgets that a triangle already counts as one piece after the last diagonal. The choice 7 uses $n - 4$."
+      "explanation": "The interior sum is $(n - 2) \\times 180^\\circ = 1620^\\circ$. Divide: $n - 2 = \\frac{1620}{180} = 9$, so $n = 11$. From one vertex, the diagonals cut the polygon into $n - 2$ triangles, which is 9 triangles. The question asks for the number of triangles, which is $n - 2 = 9$, not the number of sides. The choice 11 is the number of sides. The choice 8 uses $n - 3 = 8$. The choice 7 uses $n - 4$."
     },
     {
       "id": "q11",
@@ -1063,7 +1063,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "The exterior angles of a polygon add to $360^\\circ$. A regular polygon has equal exterior angles, so the number of sides is $\\frac{360}{24} = 15$. The choice $12$ uses $\\frac{360}{30}$ or confuses this with a different angle. $24$ is the angle measure, not the number of sides."
+      "explanation": "The exterior angles of a polygon add to $360^\\circ$. A regular polygon has equal exterior angles, so the number of sides is $\\frac{360}{24} = 15$. The choice $12$ halves the given angle: $24 \\div 2 = 12$. The choice $18$ subtracts $6$ from the given angle: $24 - 6 = 18$. The choice $24$ copies the angle measure, not the number of sides."
     },
     {
       "id": "q12",

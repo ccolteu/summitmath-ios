@@ -277,7 +277,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Factor the denominators: $8 = 2 \\times 2 \\times 2$ and $6 = 2 \\times 3$. The LCM is $2 \\times 2 \\times 2 \\times 3 = 24$. Rewrite: $\\frac{5}{8} = \\frac{15}{24}$ and $\\frac{1}{6} = \\frac{4}{24}$. Subtract: $\\frac{15}{24} - \\frac{4}{24} = \\frac{11}{24}$. The number $11$ is prime and $24 = 2 \\times 2 \\times 2 \\times 3$, so $\\frac{11}{24}$ is already in lowest terms. Choice $a$ subtracts numerators and subtracts denominators. Choice $c$ rewrites only $\\frac{1}{6}$ and then subtracts $5 - 1$. Choice $d$ uses $15 - 8$ by a rewriting error."
+      "explanation": "Factor the denominators: $8 = 2 \\times 2 \\times 2$ and $6 = 2 \\times 3$. The LCM is $2 \\times 2 \\times 2 \\times 3 = 24$. Rewrite: $\\frac{5}{8} = \\frac{15}{24}$ and $\\frac{1}{6} = \\frac{4}{24}$. Subtract: $\\frac{15}{24} - \\frac{4}{24} = \\frac{11}{24}$. The number $11$ is prime and $24 = 2 \\times 2 \\times 2 \\times 3$, so $\\frac{11}{24}$ is already in lowest terms. Choice $a$ subtracts numerators and subtracts denominators. Choice $c$ subtracts the original numerators and uses $24$ as the denominator: $\\frac{5 - 1}{24} = \\frac{4}{24}$. Choice $d$ rewrites $\\frac{1}{6}$ as $\\frac{8}{24}$ instead of $\\frac{4}{24}$, then subtracts $\\frac{15}{24} - \\frac{8}{24} = \\frac{7}{24}$."
     },
     {
       "id": "q6",
@@ -306,7 +306,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Add $\\frac{2}{5} + \\frac{1}{4}$. The least common denominator of $5$ and $4$ is $20$. Rewrite: $\\frac{2}{5} = \\frac{8}{20}$ and $\\frac{1}{4} = \\frac{5}{20}$. Add: $\\frac{8}{20} + \\frac{5}{20} = \\frac{13}{20}$. Choice $a$ adds numerators and adds denominators. Choice $b$ multiplies the fractions. Choice $d$ rewrites with a common denominator of $20$ incorrectly as $\\frac{8}{9}$."
+      "explanation": "Add $\\frac{2}{5} + \\frac{1}{4}$. The least common denominator of $5$ and $4$ is $20$. Rewrite: $\\frac{2}{5} = \\frac{8}{20}$ and $\\frac{1}{4} = \\frac{5}{20}$. Add: $\\frac{8}{20} + \\frac{5}{20} = \\frac{13}{20}$. Choice $a$ adds numerators and adds denominators. Choice $b$ ($\\frac{3}{20}$) adds the numerators and multiplies the denominators. Multiplying the fractions gives $\\frac{2}{5} \\times \\frac{1}{4} = \\frac{1}{10}$, not $\\frac{3}{20}$. Choice $d$ multiplies the first numerator by the second denominator and adds the denominators: $\\frac{2 \\times 4}{5 + 4} = \\frac{8}{9}$."
     },
     {
       "id": "q10",
@@ -335,7 +335,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "The least common denominator of $3$ and $6$ is $6$. Rewrite $\\frac{2}{3} = \\frac{4}{6}$. Then $\\frac{4}{6} + \\frac{1}{6} = \\frac{5}{6}$. Adding numerators and denominators would give $\\frac{3}{9}$, which is not the sum. $\\frac{5}{6}$ is already in lowest terms, so it is not equal to $\\frac{1}{2}$."
+      "explanation": "The least common denominator of $3$ and $6$ is $6$. Rewrite $\\frac{2}{3} = \\frac{4}{6}$. Then $\\frac{4}{6} + \\frac{1}{6} = \\frac{5}{6}$. Adding numerators and denominators would give $\\frac{3}{9}$, which is not the sum. The choice $\\frac{3}{6}$ adds the numerators and keeps the denominator $6$: $\\frac{2+1}{6} = \\frac{3}{6}$. The choice $\\frac{1}{2}$ simplifies that mistaken sum: $\\frac{3}{6} = \\frac{1}{2}$. $\\frac{5}{6}$ is already in lowest terms, so it is not equal to $\\frac{1}{2}$."
     },
     {
       "id": "q7",
@@ -393,7 +393,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Subtract $\\frac{3}{4} - \\frac{2}{5}$. The least common denominator of $4$ and $5$ is $20$. Rewrite: $\\frac{3}{4} = \\frac{15}{20}$ and $\\frac{2}{5} = \\frac{8}{20}$. Subtract: $\\frac{15}{20} - \\frac{8}{20} = \\frac{7}{20}$. Check: $\\frac{7}{20} + \\frac{2}{5} = \\frac{7}{20} + \\frac{8}{20} = \\frac{15}{20} = \\frac{3}{4}$. Choice $a$ subtracts numerators and subtracts denominators. Choice $c$ adds the fractions. Choice $d$ rewrites $\\frac{3}{4}$ as $\\frac{9}{20}$ by multiplying only the denominator’s partner incorrectly, then subtracts $9 - 8$."
+      "explanation": "Subtract $\\frac{3}{4} - \\frac{2}{5}$. The least common denominator of $4$ and $5$ is $20$. Rewrite: $\\frac{3}{4} = \\frac{15}{20}$ and $\\frac{2}{5} = \\frac{8}{20}$. Subtract: $\\frac{15}{20} - \\frac{8}{20} = \\frac{7}{20}$. Check: $\\frac{7}{20} + \\frac{2}{5} = \\frac{7}{20} + \\frac{8}{20} = \\frac{15}{20} = \\frac{3}{4}$. Choice $a$ ($\\frac{1}{1}$) subtracts the numerators and subtracts the denominators in reverse order: $\\frac{3-2}{5-4} = \\frac{1}{1}$. Subtracting the denominators in the written order gives $\\frac{3-2}{4-5} = -1$. Choice $c$ adds the fractions. Choice $d$ rewrites $\\frac{3}{4}$ as $\\frac{9}{20}$ instead of $\\frac{15}{20}$, then subtracts $\\frac{9}{20} - \\frac{8}{20} = \\frac{1}{20}$."
     },
     {
       "id": "q11",
@@ -422,7 +422,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "The least common denominator of $6$ and $8$ is $24$. Rewrite $\\frac{5}{6} = \\frac{20}{24}$ and $\\frac{3}{8} = \\frac{9}{24}$. Then $\\frac{20}{24} - \\frac{9}{24} = \\frac{11}{24}$. Subtracting numerators and denominators would give $\\frac{2}{2} = 1$, which is not the difference. $\\frac{11}{24}$ is already in lowest terms."
+      "explanation": "The least common denominator of $6$ and $8$ is $24$. Rewrite $\\frac{5}{6} = \\frac{20}{24}$ and $\\frac{3}{8} = \\frac{9}{24}$. Then $\\frac{20}{24} - \\frac{9}{24} = \\frac{11}{24}$. Subtracting numerators and denominators would give $\\frac{2}{2} = 1$, which is not the difference. The choice $\\frac{2}{24}$ subtracts the numerators and uses $24$ as the denominator: $\\frac{5 - 3}{24} = \\frac{2}{24}$. The choice $\\frac{8}{14}$ adds the numerators and adds the denominators: $\\frac{5 + 3}{6 + 8} = \\frac{8}{14}$. $\\frac{11}{24}$ is already in lowest terms."
     },
     {
       "id": "q12",
@@ -451,7 +451,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "The question asks for a difference: $\\frac{3}{5} - \\frac{1}{4}$. The least common denominator is $20$. Rewrite $\\frac{3}{5} = \\frac{12}{20}$ and $\\frac{1}{4} = \\frac{5}{20}$. Then $\\frac{12}{20} - \\frac{5}{20} = \\frac{7}{20}$. The sum $\\frac{17}{20}$ answers how far he went in all, not how much farther he ran. Subtracting numerators and denominators would give $\\frac{2}{1}$."
+      "explanation": "The question asks for a difference: $\\frac{3}{5} - \\frac{1}{4}$. The least common denominator is $20$. Rewrite $\\frac{3}{5} = \\frac{12}{20}$ and $\\frac{1}{4} = \\frac{5}{20}$. Then $\\frac{12}{20} - \\frac{5}{20} = \\frac{7}{20}$. The sum $\\frac{17}{20}$ answers how far he went in all, not how much farther he ran. Subtracting numerators and denominators would give $\\frac{2}{1}$. The choice $\\frac{2}{9}$ subtracts the numerators and adds the denominators: $\\frac{3 - 1}{5 + 4} = \\frac{2}{9}$."
     }
   ]
 }

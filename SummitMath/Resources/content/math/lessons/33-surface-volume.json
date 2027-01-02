@@ -66,7 +66,7 @@
     {
       "kind": "property",
       "title": "Volume formulas",
-      "body": "Volume of a prism or a cylinder $= ($area of the base$) \\times$ height.\n\nVolume of a pyramid or a cone $= \\frac{1}{3} \\times ($area of the base$) \\times$ height.\n\nVolume of a sphere $= \\frac{4}{3}\\pi r^3$. Surface area of a sphere $= 4\\pi r^2$.\n\nThe one-third and the sphere formulas are stated here rather than proved. Their proofs use methods past this course. What you can see now is that a pyramid is thinner than the prism with the same base and the same height, so its volume is less than the prism’s volume. The exact factor is $\\frac{1}{3}$.",
+      "body": "Volume of a prism or a cylinder is the area of the base times the height.\n\nVolume of a pyramid or a cone is $\\frac{1}{3}$ times the area of the base times the height.\n\nVolume of a sphere $= \\frac{4}{3}\\pi r^3$. Surface area of a sphere $= 4\\pi r^2$.\n\nThe one-third and the sphere formulas are stated here rather than proved. Their proofs use methods past this course. What you can see now is that a pyramid is thinner than the prism with the same base and the same height, so its volume is less than the prism’s volume. The exact factor is $\\frac{1}{3}$.",
       "figure": {
         "type": "geometry",
         "caption": "A pyramid tapers to a point. A sphere is the set of points at a fixed distance from a center.",
@@ -158,7 +158,7 @@
       "prompt": "A cone has radius 3 and height 4. Find the volume.",
       "steps": [
         "The base is a circle of radius 3. Its area is $\\pi r^2 = \\pi \\times 9 = 9\\pi$.",
-        "The volume of a cone is $\\frac{1}{3} \\times ($area of the base$) \\times$ height. The height is 4.",
+        "The volume of a cone is $\\frac{1}{3}$ times the area of the base times the height. The height is 4.",
         "$\\frac{1}{3} \\times 9\\pi \\times 4 = \\frac{1}{3} \\times 36\\pi = 12\\pi$."
       ],
       "answer": "$12\\pi$",
@@ -369,7 +369,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Volume of a cylinder $= ($area of the base$) \\times$ height. The base area is $\\pi r^2 = \\pi \\times 4 = 4\\pi$. Then $4\\pi \\times 7 = 28\\pi$. The choice $14\\pi$ uses $\\pi r h = \\pi \\times 2 \\times 7$, which is not the volume. The choice $4\\pi$ stops at the base area. The choice $49\\pi$ squares the height."
+      "explanation": "Volume of a cylinder is the area of the base times the height. The base area is $\\pi r^2 = \\pi \\times 4 = 4\\pi$. Then $4\\pi \\times 7 = 28\\pi$. The choice $14\\pi$ uses $\\pi r h = \\pi \\times 2 \\times 7$, which is not the volume. The choice $4\\pi$ stops at the base area. The choice $49\\pi$ squares the height."
     },
     {
       "id": "q9",
@@ -428,7 +428,7 @@
         }
       ],
       "answerId": "d",
-      "explanation": "The base is a square of area $6 \\times 6 = 36$. Volume of a pyramid $= \\frac{1}{3} \\times ($area of the base$) \\times$ height $= \\frac{1}{3} \\times 36 \\times 5 = 60$. The choice $180$ is the prism volume $36 \\times 5$, without the $\\frac{1}{3}$. The choice $90$ uses $\\frac{1}{2}$ instead of $\\frac{1}{3}$. The choice $30$ halves the correct volume."
+      "explanation": "The base is a square of area $6 \\times 6 = 36$. Volume of a pyramid is $\\frac{1}{3}$ times the area of the base times the height: $\\frac{1}{3} \\times 36 \\times 5 = 60$. The choice $180$ is the prism volume $36 \\times 5$, without the $\\frac{1}{3}$. The choice $90$ uses $\\frac{1}{2}$ instead of $\\frac{1}{3}$. The choice $30$ halves the correct volume."
     },
     {
       "id": "q5",
@@ -573,7 +573,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "The volume of a cone is $\\frac{1}{3}\\pi r^2 h = \\frac{1}{3}\\pi \\times 9 \\times 4 = 12\\pi$. Forgetting the $\\frac{1}{3}$ would give the cylinder volume $36\\pi$."
+      "explanation": "The volume of a cone is $\\frac{1}{3}\\pi r^2 h = \\frac{1}{3}\\pi \\times 9 \\times 4 = 12\\pi$. Forgetting the $\\frac{1}{3}$ would give the cylinder volume $36\\pi$. The choice $16\\pi$ uses $\\pi \\times 4^2$ and ignores the radius $3$. The choice $9\\pi$ stops at the base area $\\pi r^2 = 9\\pi$."
     },
     {
       "id": "q11",
@@ -603,7 +603,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "The volume of a pyramid is $\\frac{1}{3} \\times \\text{base area} \\times \\text{height}$. The base area is $5 \\times 5 = 25$. Then $\\frac{1}{3} \\times 25 \\times 9 = 75$. Forgetting the $\\frac{1}{3}$ would give $225$, the volume of a prism with the same base and height."
+      "explanation": "The volume of a pyramid is $\\frac{1}{3} \\times \\text{base area} \\times \\text{height}$. The base area is $5 \\times 5 = 25$. Then $\\frac{1}{3} \\times 25 \\times 9 = 75$. Forgetting the $\\frac{1}{3}$ would give $225$, the volume of a prism with the same base and height. The choice $45$ multiplies the base edge by the height: $5 \\times 9 = 45$. The choice $15$ uses $\\frac{1}{3} \\times 5 \\times 9 = 15$ and never squares the base edge."
     },
     {
       "id": "q12",
@@ -632,7 +632,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "The surface area of a sphere is $4\\pi r^2 = 4\\pi \\times 36 = 144\\pi$. The volume is $\\frac{4}{3}\\pi r^3$, which is a different formula. Using $2\\pi r$ would give a circle circumference, not a sphere surface."
+      "explanation": "The surface area of a sphere is $4\\pi r^2 = 4\\pi \\times 36 = 144\\pi$. The choice $36\\pi$ is $\\pi r^2$, the area of a circle with the same radius. The choice $288\\pi$ is the volume number, $\\frac{4}{3}\\pi r^3 = \\frac{4}{3}\\pi \\times 216 = 288\\pi$. The choice $48\\pi$ uses $8\\pi r = 8\\pi \\times 6$."
     }
   ]
 }

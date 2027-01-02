@@ -515,7 +515,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Set the right-hand sides equal: $3x - 4 = -x + 8$. Add $x$: $4x - 4 = 8$. Add $4$: $4x = 12$. Divide by $4$: $x = 3$. Then $y = 3(3) - 4 = 5$. Check the second equation: $-3 + 8 = 5$. The pair is $(3, 5)$. The pair $(3, 4)$ forgets to subtract $4$ when finding $y$."
+      "explanation": "Set the right-hand sides equal: $3x - 4 = -x + 8$. Add $x$: $4x - 4 = 8$. Add $4$: $4x = 12$. Divide by $4$: $x = 3$. Then $y = 3(3) - 4 = 5$. Check the second equation: $-3 + 8 = 5$. The pair is $(3, 5)$. The pair $(3, 4)$ uses the constant $4$ from $y = 3x - 4$ as the $y$-value. Forgetting to subtract $4$ at $x = 3$ would give $y = 9$, not $4$."
     },
     {
       "id": "q8",

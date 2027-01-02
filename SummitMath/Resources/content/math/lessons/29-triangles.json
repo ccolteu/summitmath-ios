@@ -517,7 +517,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "The three interior angles add to $180^\\circ$. So the third angle is $180 - 40 - 65 = 75^\\circ$. Choice $b$ subtracts only $65$ from $150$. Choice $c$ subtracts from $210$. Choice $d$ subtracts from $220$."
+      "explanation": "The three interior angles add to $180^\\circ$. So the third angle is $180 - 40 - 65 = 75^\\circ$. Choice $b$ is $85^\\circ$, which is $10^\\circ$ more than $75^\\circ$. Choice $c$ adds the two given angles: $40 + 65 = 105$. Choice $d$ subtracts only $65^\\circ$ from $180^\\circ$: $180 - 65 = 115$."
     },
     {
       "id": "q2",
@@ -604,7 +604,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "The interior angles of a triangle add to $180^\\circ$. The third angle is $180^\\circ - 50^\\circ - 60^\\circ = 70^\\circ$. The choice $110^\\circ$ subtracts only $50^\\circ$ from $160^\\circ$ or otherwise misses one angle."
+      "explanation": "The interior angles of a triangle add to $180^\\circ$. The third angle is $180^\\circ - 50^\\circ - 60^\\circ = 70^\\circ$. The choice $110^\\circ$ adds the two given angles: $50^\\circ + 60^\\circ = 110^\\circ$. The choice $120^\\circ$ subtracts only $60^\\circ$ from $180^\\circ$."
     },
     {
       "id": "q4",
@@ -633,7 +633,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "The Pythagorean theorem says $5^2 + 12^2 = c^2$. $25 + 144 = 169$, and $\\sqrt{169} = 13$. This is the $5$-$12$-$13$ triple. Choice $b$ adds the legs. Choice $c$ takes a square root too early. Choice $d$ multiplies the legs."
+      "explanation": "The Pythagorean theorem says $5^2 + 12^2 = c^2$. $25 + 144 = 169$, and $\\sqrt{169} = 13$. This is the $5$-$12$-$13$ triple. Choice $b$ adds the legs. Choice $c$ adds the legs under a square root: $\\sqrt{5 + 12} = \\sqrt{17}$. Choice $d$ multiplies the legs."
     },
     {
       "id": "q5",
@@ -662,7 +662,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "The exterior angle equals the sum of the two remote interior angles: $48 + 67 = 115^\\circ$. Check: the third interior angle is $180 - 48 - 67 = 65^\\circ$, and the exterior angle is $180 - 65 = 115^\\circ$. Choice $a$ is the third interior angle. Choice $c$ adds $10$ extra degrees. Choice $d$ is a straight angle, not this exterior angle."
+      "explanation": "The exterior angle equals the sum of the two remote interior angles: $48 + 67 = 115^\\circ$. Check: the third interior angle is $180 - 48 - 67 = 65^\\circ$, and the exterior angle is $180 - 65 = 115^\\circ$. Choice $a$ is the third interior angle. Choice $c$ is $125^\\circ$, which is $10^\\circ$ more than $115^\\circ$. Choice $d$ is a straight angle, not this exterior angle."
     },
     {
       "id": "q6",
@@ -720,7 +720,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "The Pythagorean theorem says $a^2 + b^2 = c^2$ for a right triangle. $6^2 + 8^2 = 36 + 64 = 100$, and $\\sqrt{100} = 10$. The hypotenuse is $10$. Adding the legs gives $14$, which is not the hypotenuse."
+      "explanation": "The Pythagorean theorem says $a^2 + b^2 = c^2$ for a right triangle. $6^2 + 8^2 = 36 + 64 = 100$, and $\\sqrt{100} = 10$. The hypotenuse is $10$. Adding the legs gives $14$, which is not the hypotenuse. The choice $\\sqrt{14}$ adds the legs under a square root: $\\sqrt{6+8} = \\sqrt{14}$. The choice $48$ multiplies the legs: $6 \\times 8 = 48$."
     },
     {
       "id": "q7",
@@ -836,7 +836,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "First check the triangle inequality: $5 + 12 = 17 > 13$, so the sides can form a triangle. Then $5^2 + 12^2 = 25 + 144 = 169$ and $13^2 = 169$. The converse of the Pythagorean theorem says the triangle is right. The last choice swaps the squares of $13$ and a wrong total."
+      "explanation": "First check the triangle inequality: $5 + 12 = 17 > 13$, so the sides can form a triangle. Then $5^2 + 12^2 = 25 + 144 = 169$ and $13^2 = 169$. The converse of the Pythagorean theorem says the triangle is right. The last choice writes $13^2 = 144$, but $144 = 12^2$ and $13^2 = 169$."
     }
   ]
 }

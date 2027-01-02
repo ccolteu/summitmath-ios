@@ -328,7 +328,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "The next time they leave together is the least common multiple of $8$ and $12$. As in the previous method, $\\mathrm{LCM}(8, 12) = 24$. Check: $24$ is a multiple of both $8$ and $12$, and no smaller positive number is. Choice $a$ is the GCF, which answers a sharing question, not a “when do they meet again” question. Choice $b$ is $8 + 12$. Choice $d$ is $8 \\times 12$."
+      "explanation": "The next time they leave together is the least common multiple of $8$ and $12$. $\\mathrm{LCM}(8, 12) = 24$. Check: $24$ is a multiple of both $8$ and $12$, and no smaller positive number is. Choice $a$ is the GCF, which answers a sharing question, not a “when do they meet again” question. Choice $b$ is $8 + 12$. Choice $d$ is $8 \\times 12$."
     },
     {
       "id": "q7",
@@ -386,7 +386,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "The number of identical kits with nothing left over is a common factor of $42$ and $56$. The greatest such number is the GCF. Factor: $42 = 2 \\times 3 \\times 7$ and $56 = 2 \\times 2 \\times 2 \\times 7$. The GCF is $2 \\times 7 = 14$. So she can make $14$ kits. Each kit gets $\\frac{42}{14} = 3$ pencils and $\\frac{56}{14} = 4$ erasers. Choice $a$ uses a common factor that is not the greatest. Choice $c$ swaps the pencil and eraser counts. Choice $d$ uses $28$, which divides $56$ but not $42$."
+      "explanation": "The number of identical kits with nothing left over is a common factor of $42$ and $56$. The greatest such number is the GCF. Factor: $42 = 2 \\times 3 \\times 7$ and $56 = 2 \\times 2 \\times 2 \\times 7$. The GCF is $2 \\times 7 = 14$. So she can make $14$ kits. Each kit gets $\\frac{42}{14} = 3$ pencils and $\\frac{56}{14} = 4$ erasers. Choice $a$ uses the common factor $7$: $\\frac{42}{7} = 6$ pencils in each kit, but $7$ is not the greatest common factor. Choice $c$ swaps the pencil and eraser counts. Choice $d$ uses $28$, which divides $56$ but not $42$."
     },
     {
       "id": "q11",
@@ -415,7 +415,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Factor: $18 = 2 \\times 3 \\times 3$ and $24 = 2 \\times 2 \\times 2 \\times 3$. The LCM takes each prime the greater number of times: three $2$s and two $3$s. So $\\mathrm{LCM}(18, 24) = 2 \\times 2 \\times 2 \\times 3 \\times 3 = 72$. Check: $72 \\div 18 = 4$ and $72 \\div 24 = 3$. The choice $6$ is the GCF, and $432 = 18 \\times 24$ is a common multiple but not the least."
+      "explanation": "Factor: $18 = 2 \\times 3 \\times 3$ and $24 = 2 \\times 2 \\times 2 \\times 3$. The LCM takes each prime the greater number of times: three $2$s and two $3$s. So $\\mathrm{LCM}(18, 24) = 2 \\times 2 \\times 2 \\times 3 \\times 3 = 72$. Check: $72 \\div 18 = 4$ and $72 \\div 24 = 3$. The choice $6$ is the GCF. The choice $36$ is a multiple of $18$, but $\\frac{36}{24} = 1.5$, so $36$ is not a multiple of $24$. The choice $432 = 18 \\times 24$ is a common multiple but not the least."
     },
     {
       "id": "q12",

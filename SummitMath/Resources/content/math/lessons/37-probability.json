@@ -338,7 +338,7 @@
         { "id": "d", "text": "$\\frac{3}{8}$" }
       ],
       "answerId": "b",
-      "explanation": "The first green probability is $\\frac{4}{8} = \\frac{1}{2}$. After one green is drawn, $3$ green marbles remain out of $7$, so the second probability is $\\frac{3}{7}$. Multiply: $\\frac{1}{2} \\times \\frac{3}{7} = \\frac{3}{14}$. The choice $\\frac{1}{2}$ stops after the first draw. The choice $\\frac{3}{8}$ uses $3$ remaining green marbles over the original $8$."
+      "explanation": "The first green probability is $\\frac{4}{8} = \\frac{1}{2}$. After one green is drawn, $3$ green marbles remain out of $7$, so the second probability is $\\frac{3}{7}$. Multiply: $\\frac{1}{2} \\times \\frac{3}{7} = \\frac{3}{14}$. The choice $\\frac{1}{2}$ stops after the first draw. The choice $\\frac{1}{4}$ treats the draws as independent with replacement: $\\frac{1}{2} \\times \\frac{1}{2} = \\frac{1}{4}$. The choice $\\frac{3}{8}$ uses $3$ remaining green marbles over the original $8$."
     }
   ]
 }

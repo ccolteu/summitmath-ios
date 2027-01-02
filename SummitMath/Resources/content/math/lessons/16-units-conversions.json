@@ -204,7 +204,7 @@
         { "id": "d", "text": "$36$ inches" }
       ],
       "answerId": "b",
-      "explanation": "The fact is $12$ inches $= 1$ foot. Multiply: $4\\text{ feet} \\times \\frac{12\\text{ inches}}{1\\text{ foot}} = 48$ inches. Using $3$ feet $= 1$ yard would convert to yards, not inches. Using $16$ would mix in the ounce-pound fact."
+      "explanation": "The fact is $12$ inches $= 1$ foot. Multiply: $4\\text{ feet} \\times \\frac{12\\text{ inches}}{1\\text{ foot}} = 48$ inches. The choice $16$ inches adds instead of multiplying: $4 + 12 = 16$. The choice $12$ inches repeats the conversion factor and ignores the $4$ feet. The choice $36$ inches uses $3 \\times 12$, as if the length were $3$ feet."
     },
     {
       "id": "q2",
@@ -249,7 +249,7 @@
         { "id": "d", "text": "$0.03$ centimeters" }
       ],
       "answerId": "b",
-      "explanation": "The fact is $100$ centimeters $= 1$ meter. Then $3\\text{ meters} \\times \\frac{100\\text{ centimeters}}{1\\text{ meter}} = 300$ centimeters. Multiplying by $10$ would convert meters to decimeters, not centimeters."
+      "explanation": "The fact is $100$ centimeters $= 1$ meter. Then $3\\text{ meters} \\times \\frac{100\\text{ centimeters}}{1\\text{ meter}} = 300$ centimeters. The choice $30$ centimeters multiplies by $10$: $3 \\times 10 = 30$. The choice $3{,}000$ centimeters multiplies by $1{,}000$. The choice $0.03$ centimeters divides by $100$ instead of multiplying."
     },
     {
       "id": "q4",
@@ -264,7 +264,7 @@
         { "id": "d", "text": "$144$ inches" }
       ],
       "answerId": "d",
-      "explanation": "Go by way of feet. First $4\\text{ yards} \\times \\frac{3\\text{ feet}}{1\\text{ yard}} = 12$ feet. Then $12\\text{ feet} \\times \\frac{12\\text{ inches}}{1\\text{ foot}} = 144$ inches. Check: $4 \\times 3 \\times 12 = 144$. Stopping at $12$ feet, or multiplying by $12$ only once, misses the second conversion."
+      "explanation": "Go by way of feet. First $4\\text{ yards} \\times \\frac{3\\text{ feet}}{1\\text{ yard}} = 12$ feet. Then $12\\text{ feet} \\times \\frac{12\\text{ inches}}{1\\text{ foot}} = 144$ inches. Check: $4 \\times 3 \\times 12 = 144$. The choice $12$ inches stops after converting to feet and then writes that number as inches. The choice $48$ inches multiplies by $12$ only once: $4 \\times 12 = 48$. The choice $36$ inches uses $4 \\times 3 \\times 3 = 36$."
     },
     {
       "id": "q5",
@@ -294,7 +294,7 @@
         { "id": "d", "text": "$16$ quarts" }
       ],
       "answerId": "c",
-      "explanation": "The fact is $4$ quarts $= 1$ gallon. Then $2\\text{ gallons} \\times \\frac{4\\text{ quarts}}{1\\text{ gallon}} = 8$ quarts. Using $2$ pints $= 1$ quart would be the wrong fact for gallons to quarts."
+      "explanation": "The fact is $4$ quarts $= 1$ gallon. Then $2\\text{ gallons} \\times \\frac{4\\text{ quarts}}{1\\text{ gallon}} = 8$ quarts. The choice $4$ quarts uses $2$ instead of $4$: $2 \\times 2 = 4$. The choice $6$ quarts adds $2 + 4$. The choice $16$ quarts doubles the correct amount."
     },
     {
       "id": "q8",
@@ -324,7 +324,7 @@
         { "id": "d", "text": "$1,728$ square inches" }
       ],
       "answerId": "c",
-      "explanation": "Area uses the length factor twice. $1$ square foot $= 144$ square inches, because $12 \\times 12 = 144$. Then $2 \\times 144 = 288$ square inches. Multiplying by $12$ only once would treat area like length. $1,728$ would be $12 \\times 144$, which converts $1$ cubic foot, not $2$ square feet."
+      "explanation": "Area uses the length factor twice. $1$ square foot $= 144$ square inches, because $12 \\times 12 = 144$. Then $2 \\times 144 = 288$ square inches. The choice $24$ square inches multiplies by $12$ only once: $2 \\times 12 = 24$. The choice $144$ square inches converts $1$ square foot and ignores the $2$. The choice $1{,}728$ square inches uses $12 \\times 144$, which converts $1$ cubic foot, not $2$ square feet."
     },
     {
       "id": "q10",

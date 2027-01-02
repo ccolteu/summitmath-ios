@@ -333,7 +333,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Replace $x$ by $4$: $5 \\times 4 - 3 = 20 - 3 = 17$. The choice $23$ adds $3$ instead of subtracting. The choice $12$ computes $5 + 4 + 3$ or $5 \\times 4 - 8$ incorrectly."
+      "explanation": "Replace $x$ by $4$: $5 \\times 4 - 3 = 20 - 3 = 17$. The choice $23$ adds $3$ instead of subtracting. The choice $12$ adds instead of multiplying: $5 + 4 + 3 = 12$. The choice $2$ subtracts $5 - 3$ and ignores the $4$."
     },
     {
       "id": "q7",

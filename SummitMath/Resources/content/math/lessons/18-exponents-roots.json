@@ -285,7 +285,7 @@
         { "id": "d", "text": "$7$" }
       ],
       "answerId": "c",
-      "explanation": "$2^5$ means $5$ factors of $2$: $2 \\times 2 \\times 2 \\times 2 \\times 2$. $2 \\times 2 = 4$, then $4 \\times 2 = 8$, then $8 \\times 2 = 16$, then $16 \\times 2 = 32$. Multiplying $2 \\times 5$ would give $10$, which is not a power."
+      "explanation": "$2^5$ means $5$ factors of $2$: $2 \\times 2 \\times 2 \\times 2 \\times 2$. $2 \\times 2 = 4$, then $4 \\times 2 = 8$, then $8 \\times 2 = 16$, then $16 \\times 2 = 32$. Multiplying $2 \\times 5$ would give $10$, which is not $2^5$."
     },
     {
       "id": "q4",
@@ -315,7 +315,7 @@
         { "id": "d", "text": "$10^3$" }
       ],
       "answerId": "b",
-      "explanation": "A power of a power multiplies the exponents: $(5^2)^3 = 5^{2 \\times 3} = 5^6$. Adding the exponents would give $5^5$, which is the product rule, not the power-of-a-power rule. Multiplying the base by the outer exponent would give $10^3$, which is a different computation."
+      "explanation": "A power of a power multiplies the exponents: $(5^2)^3 = 5^{2 \\times 3} = 5^6$. Adding the exponents would give $5^5$, which is the product rule, not the power-of-a-power rule. Multiplying the base by the inner exponent gives $5 \\times 2 = 10$, and then $10^3$, which is a different computation."
     },
     {
       "id": "q6",
@@ -405,7 +405,7 @@
         { "id": "d", "text": "$4^2$" }
       ],
       "answerId": "a",
-      "explanation": "A power of a power multiplies the exponents: $(2^3)^2 = 2^{6}$. Then multiply powers with the same base by adding exponents: $2^6 \\times 2^{-4} = 2^{6 + (-4)} = 2^2$. Adding $3 + 2$ instead of multiplying would give the wrong first exponent. The choice $4^2$ changes the base and squares $4$."
+      "explanation": "A power of a power multiplies the exponents: $(2^3)^2 = 2^{6}$. Then multiply powers with the same base by adding exponents: $2^6 \\times 2^{-4} = 2^{6 + (-4)} = 2^2$. The choice $2^{10}$ adds $6 + 4$ and drops the negative sign on the second exponent. The choice $2^{-2}$ uses $2 + (-4) = -2$ and skips the power-of-a-power step. The choice $4^2$ multiplies the bases $2 \\times 2 = 4$ and then squares that product."
     }
   ]
 }

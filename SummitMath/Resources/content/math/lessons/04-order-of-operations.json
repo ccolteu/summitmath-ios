@@ -179,7 +179,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Multiplication and division are partners, done left to right. First $\\frac{24}{4} = 6$. Then $6 \\times 3 = 18$. Choice $a$ does $4 \\times 3$ first and then $\\frac{24}{12}$. Choice $c$ stops after the division. Choice $d$ adds $24 + 3$."
+      "explanation": "Multiplication and division are partners, done left to right. First $\\frac{24}{4} = 6$. Then $6 \\times 3 = 18$. Choice $a$ does $4 \\times 3$ first and then $\\frac{24}{12}$. Choice $c$ divides $24$ by $3$: $\\frac{24}{3} = 8$. Stopping after the first division would give $6$, not $8$. Choice $d$ adds $24 + 3$."
     },
     {
       "id": "q9",
@@ -295,7 +295,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Do multiplication and division from left to right. First $\\frac{18}{3} = 6$, so the expression is $30 - 6 + 4 \\times 2$. Next $4 \\times 2 = 8$, so the expression is $30 - 6 + 8$. Then addition and subtraction from left to right: $30 - 6 = 24$, then $24 + 8 = 32$. Choice $b$ does $6 + 8$ first and then $30 - 10$. Choice $c$ computes $30 - 6 + 4$ and forgets to multiply $4 \\times 2$. Choice $d$ does $30 - 6 - 8$."
+      "explanation": "Do multiplication and division from left to right. First $\\frac{18}{3} = 6$, so the expression is $30 - 6 + 4 \\times 2$. Next $4 \\times 2 = 8$, so the expression is $30 - 6 + 8$. Then addition and subtraction from left to right: $30 - 6 = 24$, then $24 + 8 = 32$. Choice $b$ subtracts $6$ and $4$ from $30$ and forgets to multiply $4 \\times 2$: $30 - 6 - 4 = 20$. Choice $c$ computes $30 - 6 + 4$ and forgets to multiply $4 \\times 2$. Choice $d$ does $30 - 6 - 8$."
     },
     {
       "id": "q10",
@@ -324,7 +324,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Work inside the parentheses first: $3 + 1 = 4$. The expression is now $4 + 6 \\times 4$. Multiply before adding: $6 \\times 4 = 24$. Then $4 + 24 = 28$. The choice $40$ adds $4 + 6$ first and then multiplies by $4$."
+      "explanation": "Work inside the parentheses first: $3 + 1 = 4$. The expression is now $4 + 6 \\times 4$. Multiply before adding: $6 \\times 4 = 24$. Then $4 + 24 = 28$. The choice $40$ adds $4 + 6$ first and then multiplies by $4$. The choice $22$ ignores the $+1$ inside the parentheses: $4 + 6 \\times 3 = 22$. The choice $13$ adds without multiplying and drops the $+1$: $4 + 6 + 3 = 13$."
     },
     {
       "id": "q7",
@@ -353,7 +353,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Parentheses first: $8 - 5 = 3$. The expression is $40 - \\frac{24}{6} \\times 3 + 3$. Division and multiplication, left to right: $\\frac{24}{6} = 4$, so $40 - 4 \\times 3 + 3$. Then $4 \\times 3 = 12$, so $40 - 12 + 3$. Then left to right: $40 - 12 = 28$, then $28 + 3 = 31$. Choice $b$ does $12 + 3$ first and gets $40 - 15 = 25$. Choice $c$ does $40 - 12 - 3$. Choice $d$ computes $40 - 4 + 3$ and forgets to multiply by $3$."
+      "explanation": "Parentheses first: $8 - 5 = 3$. The expression is $40 - \\frac{24}{6} \\times 3 + 3$. Division and multiplication, left to right: $\\frac{24}{6} = 4$, so $40 - 4 \\times 3 + 3$. Then $4 \\times 3 = 12$, so $40 - 12 + 3$. Then left to right: $40 - 12 = 28$, then $28 + 3 = 31$. Choice $b$ does $12 + 3$ first and gets $40 - 15 = 25$. Choice $c$ ($15$) matches $12 + 3$, the product plus the parentheses result, instead of $40 - 12 + 3$. Choice $d$ computes $40 - 4 + 3$ and forgets to multiply by $3$."
     },
     {
       "id": "q8",
@@ -382,7 +382,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "In $2 + 4 \\times 3 - 4$, multiply first: $4 \\times 3 = 12$. Then left to right: $2 + 12 = 14$, and $14 - 4 = 10$. Choice $b$ is $(6) \\times 3 - 4 = 18 - 4 = 14$. Choice $c$ is $2 + 4 \\times (-1)$, which is not $10$ among the whole-number work of this lesson; even reading it as $3 - 4$ making a smaller amount, the value is not $10$. Choice $d$ is $2 + 12 + 4 = 18$."
+      "explanation": "In $2 + 4 \\times 3 - 4$, multiply first: $4 \\times 3 = 12$. Then left to right: $2 + 12 = 14$, and $14 - 4 = 10$. Choice $b$ is $(6) \\times 3 - 4 = 18 - 4 = 14$. Choice $c$ is $2 + 4 \\times (3 - 4) = 2 + 4 \\times (-1) = 2 - 4 = -2$, which is not $10$. Choice $d$ is $2 + 12 + 4 = 18$."
     },
     {
       "id": "q11",
@@ -411,7 +411,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Parentheses first: $7 - 4 = 3$. The expression is $18 - \\frac{12}{3} \\times 2 + 3$. Division and multiplication left to right: $\\frac{12}{3} = 4$, then $4 \\times 2 = 8$. Now $18 - 8 + 3$. Left to right: $18 - 8 = 10$, then $10 + 3 = 13$. The choice $7$ multiplies $2 + 3$ or otherwise changes the order after the division."
+      "explanation": "Parentheses first: $7 - 4 = 3$. The expression is $18 - \\frac{12}{3} \\times 2 + 3$. Division and multiplication left to right: $\\frac{12}{3} = 4$, then $4 \\times 2 = 8$. Now $18 - 8 + 3$. Left to right: $18 - 8 = 10$, then $10 + 3 = 13$. The choice $7$ subtracts the parentheses result: $18 - 8 - 3 = 7$."
     },
     {
       "id": "q12",

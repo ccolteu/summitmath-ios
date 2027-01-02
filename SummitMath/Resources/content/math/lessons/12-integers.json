@@ -525,7 +525,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "The opposite of $-11$ is $11$. The opposite of $11$ is $-11$. So the opposite of the opposite of a number is the number itself. The choice $11$ stops after taking one opposite."
+      "explanation": "The opposite of $-11$ is $11$. The opposite of $11$ is $-11$. So the opposite of the opposite of a number is the number itself. The choice $11$ stops after taking one opposite. The choice $|-11|$ equals $11$, so it is the same value as that one-opposite mistake."
     },
     {
       "id": "q12",

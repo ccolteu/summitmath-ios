@@ -386,7 +386,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Divide the factors and subtract the exponents: $\\frac{8}{2} = 4$ and $10^{6-2} = 10^4$. The quotient is $4 \\times 10^4$. Subtracting $6 - 2$ is correct; adding the exponents would be for a product. $4$ is already between $1$ and $10$, so no extra rewrite is needed."
+      "explanation": "Divide the factors and subtract the exponents: $\\frac{8}{2} = 4$ and $10^{6-2} = 10^4$. The quotient is $4 \\times 10^4$. The choice $4 \\times 10^8$ adds the exponents: $6 + 2 = 8$. The choice $4 \\times 10^3$ subtracts $6 - 2$ and then subtracts $1$ more. The choice $6 \\times 10^4$ subtracts the coefficients, $8 - 2 = 6$, instead of dividing them. $4$ is already between $1$ and $10$, so no extra rewrite is needed."
     },
     {
       "id": "q11",

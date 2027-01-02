@@ -183,7 +183,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Line up the decimal points. Write $5.6$ as $5.60$ so both numbers have hundredths. Then add as whole numbers: $560 + 247 = 807$. The sum has two decimal places, so $5.60 + 2.47 = 8.07$. Adding $5.6 + 2.47$ as if they were $56 + 247$ without lining up the points would give a wrong place value."
+      "explanation": "Line up the decimal points. Write $5.6$ as $5.60$ so both numbers have hundredths. Then add as whole numbers: $560 + 247 = 807$. The sum has two decimal places, so $5.60 + 2.47 = 8.07$. The choice $7.07$ adds $5.60 + 1.47$. The choice $7.53$ adds $5.06 + 2.47$. The choice $8.03$ adds $5.60 + 2.43$."
     },
     {
       "id": "q7",
@@ -357,7 +357,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Multiply as whole numbers: $408 \\times 25$. $408 \\times 20 = 8{,}160$ and $408 \\times 5 = 2{,}040$. Add: $8{,}160 + 2{,}040 = 10{,}200$. The factors have $2$ decimal places and $1$ decimal place, so the product has $3$ decimal places: $10.200$, which is $10.2$. The choice $1.02$ puts the decimal point in the wrong place."
+      "explanation": "Multiply as whole numbers: $408 \\times 25$. $408 \\times 20 = 8{,}160$ and $408 \\times 5 = 2{,}040$. Add: $8{,}160 + 2{,}040 = 10{,}200$. The factors have $2$ decimal places and $1$ decimal place, so the product has $3$ decimal places: $10.200$, which is $10.2$. The choice $1.02$ counts $4$ decimal places in $10{,}200$, which puts the decimal point one place too far left. The choice $6.58$ adds instead of multiplying: $4.08 + 2.5 = 6.58$. The choice $102$ uses the whole-number product $10{,}200$ with only two decimal places."
     },
     {
       "id": "q10",
@@ -386,7 +386,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "The divisor $0.07$ is not a whole number. Multiply the dividend and the divisor by $100$: $6.3 \\times 100 = 630$ and $0.07 \\times 100 = 7$. Then $\\frac{630}{7} = 90$. Check: $0.07 \\times 90 = 6.3$. The choice $9$ multiplies by $10$ only once."
+      "explanation": "The divisor $0.07$ is not a whole number. Multiply the dividend and the divisor by $100$: $6.3 \\times 100 = 630$ and $0.07 \\times 100 = 7$. Then $\\frac{630}{7} = 90$. Check: $0.07 \\times 90 = 6.3$. The choice $9$ moves the decimal point in only one of the two numbers, for example $\\frac{6.3}{0.7} = 9$. Multiplying both the dividend and the divisor by $10$ still gives $\\frac{63}{0.7} = 90$."
     },
     {
       "id": "q11",

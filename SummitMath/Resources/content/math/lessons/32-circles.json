@@ -459,7 +459,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "The circumference is $2\\pi \\times 9 = 18\\pi$. The arc is $\\frac{40}{360} = \\frac{1}{9}$ of the circumference, so the arc length is $\\frac{1}{9} \\times 18\\pi = 2\\pi$. The choice $9\\pi$ uses the radius as if it were the arc. The choice $4\\pi$ doubles that mistaken value. The choice $18\\pi$ is the full circumference."
+      "explanation": "The circumference is $2\\pi \\times 9 = 18\\pi$. The arc is $\\frac{40}{360} = \\frac{1}{9}$ of the circumference, so the arc length is $\\frac{1}{9} \\times 18\\pi = 2\\pi$. The choice $9\\pi$ uses the radius as if it were the arc. The choice $4\\pi$ doubles the correct arc length: $2 \\times 2\\pi = 4\\pi$. The choice $18\\pi$ is the full circumference."
     },
     {
       "id": "q10",
@@ -488,7 +488,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "A $180^\\circ$ sector is half the circle. The whole area is $\\pi r^2 = 25\\pi$. Half of that is $\\frac{25}{2}\\pi$. The choice $25\\pi$ is the whole circle, not the semicircle sector."
+      "explanation": "A $180^\\circ$ sector is half the circle. The whole area is $\\pi r^2 = 25\\pi$. Half of that is $\\frac{25}{2}\\pi$. The choice $25\\pi$ is the whole circle, not the semicircle sector. The choice $10\\pi$ is the circumference, $2\\pi r = 10\\pi$. The choice $5\\pi$ multiplies $\\pi$ by the radius."
     },
     {
       "id": "q7",
@@ -604,7 +604,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "The whole area is $\\pi \\times 10^2 = 100\\pi$. The sector is $\\frac{72}{360} = \\frac{1}{5}$ of the circle, so its area is $20\\pi$. The remaining area is $100\\pi - 20\\pi = 80\\pi$. The choice $20\\pi$ is the sector that was cut out, not the remaining part."
+      "explanation": "The whole area is $\\pi \\times 10^2 = 100\\pi$. The sector is $\\frac{72}{360} = \\frac{1}{5}$ of the circle, so its area is $20\\pi$. The remaining area is $100\\pi - 20\\pi = 80\\pi$. The choice $20\\pi$ is the sector that was cut out, not the remaining part. The choice $100\\pi$ is the whole circle. The choice $28\\pi$ subtracts the angle from the area number: $100 - 72 = 28$."
     }
   ]
 }

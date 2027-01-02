@@ -741,7 +741,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Area of a triangle $= \\frac{1}{2} \\times$ base $\\times$ height $= \\frac{1}{2} \\times 10 \\times 6 = 30$ in$^2$. The choice $60$ in$^2$ forgets the $\\frac{1}{2}$ and treats the triangle like a parallelogram. The choice $16$ in$^2$ adds base and height. The choice $32$ in$^2$ is a perimeter-style mix of the side lengths."
+      "explanation": "Area of a triangle $= \\frac{1}{2} \\times$ base $\\times$ height $= \\frac{1}{2} \\times 10 \\times 6 = 30$ in$^2$. The choice $60$ in$^2$ forgets the $\\frac{1}{2}$ and treats the triangle like a parallelogram. The choice $16$ in$^2$ adds base and height. The choice $32$ in$^2$ uses $2 \\times (10 + 6) = 32$. The height is not a side, so that computation is not the triangle's area."
     },
     {
       "id": "q3",
@@ -771,7 +771,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Area of a parallelogram $=$ base $\\times$ height $= 12 \\times 5 = 60$ ft$^2$. The height is the perpendicular distance, 5 ft, not the slanted side. The choice $84$ ft$^2$ wrongly uses the slanted side: $12 \\times 7 = 84$. The choice $34$ ft$^2$ adds the given lengths. The choice $30$ ft$^2$ takes half of the correct area, which would be the triangle formula."
+      "explanation": "Area of a parallelogram $=$ base $\\times$ height $= 12 \\times 5 = 60$ ft$^2$. The height is the perpendicular distance, 5 ft, not the slanted side. The choice $84$ ft$^2$ wrongly uses the slanted side: $12 \\times 7 = 84$. The choice $34$ ft$^2$ uses $2 \\times (12 + 5) = 34$, doubling the base and the height. The choice $30$ ft$^2$ takes half of the correct area, which would be the triangle formula."
     },
     {
       "id": "q9",
@@ -861,7 +861,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "The garden area is length $\\times$ width $= 15 \\times 8 = 120$ square feet. Each bag covers 20 square feet, so the number of bags is $\\frac{120}{20} = 6$. The choice 5 bags uses a perimeter mix such as $15 + 8 = 23$ and then rounds. The choice 4 bags divides $120$ by $30$. The choice 8 bags uses the width as if it were the number of bags."
+      "explanation": "The garden area is length $\\times$ width $= 15 \\times 8 = 120$ square feet. Each bag covers 20 square feet, so the number of bags is $\\frac{120}{20} = 6$. The choice 5 bags divides $120$ by $24$: $\\frac{120}{24} = 5$. The choice 4 bags divides $120$ by $30$. The choice 8 bags uses the width as if it were the number of bags."
     },
     {
       "id": "q6",
@@ -891,7 +891,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "The height may fall outside the triangle if an angle is obtuse. You still use the perpendicular height, 4 cm. Area $= \\frac{1}{2} \\times 9 \\times 4 = 18$ cm$^2$. The choice $22.5$ cm$^2$ wrongly uses the slanted side 5: $\\frac{1}{2} \\times 9 \\times 5 = 22.5$. The choice $36$ cm$^2$ forgets the $\\frac{1}{2}$. The choice $20$ cm$^2$ adds 9, 4, and a leftover 7."
+      "explanation": "The height may fall outside the triangle if an angle is obtuse. You still use the perpendicular height, 4 cm. Area $= \\frac{1}{2} \\times 9 \\times 4 = 18$ cm$^2$. The choice $22.5$ cm$^2$ wrongly uses the slanted side 5: $\\frac{1}{2} \\times 9 \\times 5 = 22.5$. The choice $36$ cm$^2$ forgets the $\\frac{1}{2}$. The choice $20$ cm$^2$ multiplies the height by the slanted side: $4 \\times 5 = 20$."
     },
     {
       "id": "q10",
@@ -921,7 +921,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "The area of a triangle is $\\frac{1}{2} \\times \\text{base} \\times \\text{height} = \\frac{1}{2} \\times 14 \\times 9 = 63$ square meters. Forgetting the $\\frac{1}{2}$ would give $126$ m$^2$, which is the area of a parallelogram with the same base and height."
+      "explanation": "The area of a triangle is $\\frac{1}{2} \\times \\text{base} \\times \\text{height} = \\frac{1}{2} \\times 14 \\times 9 = 63$ square meters. The choice $23$ m$^2$ adds the base and the height: $14 + 9 = 23$. Forgetting the $\\frac{1}{2}$ would give $126$ m$^2$, which is the area of a parallelogram with the same base and height. The choice $46$ m$^2$ uses $2 \\times (14 + 9) = 46$."
     },
     {
       "id": "q7",
@@ -951,7 +951,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Area of a parallelogram $=$ base $\\times$ height, so $96 = 12 \\times h$. Divide: $h = \\frac{96}{12} = 8$ inches. The choice 4 inches takes half, as if the figure were a triangle. The choice 16 inches doubles the height. The choice 84 inches subtracts the base from the area."
+      "explanation": "Area of a parallelogram $=$ base $\\times$ height, so $96 = 12 \\times h$. Divide: $h = \\frac{96}{12} = 8$ inches. The choice 4 inches is half of the correct height: $\\frac{8}{2} = 4$. Using the triangle area formula backward would give $h = \\frac{2 \\times 96}{12} = 16$, which is choice $c$. The choice 84 inches subtracts the base from the area."
     },
     {
       "id": "q8",
@@ -980,7 +980,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "The difference of the bases is $17 - 7 = 10$, so each end overhangs by 5 cm. The overhang 5 and the slanted side 13 form a right triangle. The height $h$ satisfies $h^2 + 5^2 = 13^2$, so $h^2 = 169 - 25 = 144$, and $h = 12$. Area $= \\frac{12}{2} \\times (7 + 17) = 6 \\times 24 = 144$ cm$^2$. The choice $156$ cm$^2$ wrongly uses 13 as the height: $\\frac{13}{2} \\times 24 = 156$. The choice $120$ cm$^2$ uses height 10, mixing the base difference with the height. The choice $78$ cm$^2$ forgets to add both bases correctly and uses only part of the formula."
+      "explanation": "The difference of the bases is $17 - 7 = 10$, so each end overhangs by 5 cm. The overhang 5 and the slanted side 13 form a right triangle. The height $h$ satisfies $h^2 + 5^2 = 13^2$, so $h^2 = 169 - 25 = 144$, and $h = 12$. Area $= \\frac{12}{2} \\times (7 + 17) = 6 \\times 24 = 144$ cm$^2$. The choice $156$ cm$^2$ wrongly uses 13 as the height: $\\frac{13}{2} \\times 24 = 156$. The choice $120$ cm$^2$ uses height 10, mixing the base difference with the height. The choice $78$ cm$^2$ uses the slanted side in place of the sum of the bases: $\\frac{12}{2} \\times 13 = 78$."
     },
     {
       "id": "q11",
@@ -1040,7 +1040,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "The legs of a right triangle are perpendicular, so one leg can be the base and the other the height. Area $= \\frac{1}{2} \\times 9 \\times 12 = 54$ cm$^2$. The hypotenuse is $15$ cm, but the legs, not the hypotenuse, are the perpendicular pair. Forgetting the $\\frac{1}{2}$ would give $108$ cm$^2$."
+      "explanation": "The legs of a right triangle are perpendicular, so one leg can be the base and the other the height. Area $= \\frac{1}{2} \\times 9 \\times 12 = 54$ cm$^2$. The choice $21$ cm$^2$ adds the legs: $9 + 12 = 21$. The hypotenuse is $15$ cm, but the legs, not the hypotenuse, are the perpendicular pair. Forgetting the $\\frac{1}{2}$ would give $108$ cm$^2$."
     }
   ]
 }

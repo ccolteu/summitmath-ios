@@ -431,7 +431,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Add the known fractions: $\\frac{1}{5} + \\frac{1}{2} = \\frac{2}{10} + \\frac{5}{10} = \\frac{7}{10}$. The whole is $\\frac{10}{10}$, so the leftover is $\\frac{10}{10} - \\frac{7}{10} = \\frac{3}{10}$. The choice $\\frac{7}{10}$ is the sum of walking and bus, not the leftover. The choice $\\frac{2}{7}$ subtracts the fractions in the wrong order or with unlike denominators. The choice $\\frac{1}{10}$ is only $\\frac{1}{2} - \\frac{1}{5}$."
+      "explanation": "Add the known fractions: $\\frac{1}{5} + \\frac{1}{2} = \\frac{2}{10} + \\frac{5}{10} = \\frac{7}{10}$. The whole is $\\frac{10}{10}$, so the leftover is $\\frac{10}{10} - \\frac{7}{10} = \\frac{3}{10}$. The choice $\\frac{7}{10}$ is the sum of walking and bus, not the leftover. The choice $\\frac{2}{7}$ adds the numerators and adds the denominators: $\\frac{1+1}{5+2} = \\frac{2}{7}$. The choice $\\frac{1}{10}$ subtracts $\\frac{1}{2} - \\frac{2}{5} = \\frac{5}{10} - \\frac{4}{10} = \\frac{1}{10}$, using $\\frac{2}{5}$ instead of $\\frac{1}{5}$."
     },
     {
       "id": "q5",
@@ -576,7 +576,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "A circle has $360^\\circ$. $25\\%$ of $360^\\circ$ is $0.25 \\times 360 = 90^\\circ$. The choice $25^\\circ$ copies the percent number and forgets to take that percent of $360^\\circ$."
+      "explanation": "A circle has $360^\\circ$. $25\\%$ of $360^\\circ$ is $0.25 \\times 360 = 90^\\circ$. The choice $25^\\circ$ copies the percent number and forgets to take that percent of $360^\\circ$. The choice $75^\\circ$ uses $100 - 25 = 75$. The choice $180^\\circ$ is half the circle, not $25\\%$ of the circle."
     },
     {
       "id": "q11",

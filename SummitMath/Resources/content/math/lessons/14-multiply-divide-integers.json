@@ -414,7 +414,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "$(-2)^3$ means $(-2) \\times (-2) \\times (-2)$. First $(-2) \\times (-2) = 4$, then $4 \\times (-2) = -8$. Then $(-8) \\times (-5) = 40$. A negative times a negative is positive. The choice $-40$ forgets that $(-2)^3$ is already negative and then mishandles the second sign."
+      "explanation": "$(-2)^3$ means $(-2) \\times (-2) \\times (-2)$. First $(-2) \\times (-2) = 4$, then $4 \\times (-2) = -8$. Then $(-8) \\times (-5) = 40$. A negative times a negative is positive. The choice $-40$ forgets that $(-2)^3$ is already negative: $8 \\times (-5) = -40$. Mishandling only the second sign also gives $-40$: $(-8) \\times 5 = -40$."
     },
     {
       "id": "q12",
@@ -443,7 +443,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "A fall of $4^\\circ$C is $-4$. Over $5$ hours the total change is $(-4) \\times 5 = -20$. The temperature changes by $-20^\\circ$C. The choice $20^\\circ$C drops the negative sign. Adding $-4 + 5 = 1$ does not match a repeated change."
+      "explanation": "A fall of $4^\\circ$C is $-4$. Over $5$ hours the total change is $(-4) \\times 5 = -20$. The temperature changes by $-20^\\circ$C. The choice $20^\\circ$C drops the negative sign. The choice $-9^\\circ$C adds the fall and the hours: $-4 + (-5) = -9$. The choice $-1^\\circ$C adds $-4 + 5 = 1$ and then keeps a negative sign."
     }
   ]
 }

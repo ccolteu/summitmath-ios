@@ -543,7 +543,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Lengths scale by the scale factor $k$. Here $k = 3$, so the matching larger side is $4 \\times 3 = 12$. The choice $7$ adds 3. The choice $36$ squares the side and then multiplies, which is an area-style mistake. The choice $4$ leaves the side unchanged."
+      "explanation": "Lengths scale by the scale factor $k$. Here $k = 3$, so the matching larger side is $4 \\times 3 = 12$. The choice $7$ adds 3. The choice $36$ multiplies the side by the square of the scale factor: $4 \\times 3^2 = 36$, which is an area-style mistake. The choice $4$ leaves the side unchanged."
     },
     {
       "id": "q9",
@@ -659,7 +659,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "A 90° counterclockwise turn about the origin sends $(x, y)$ to $(-y, x)$. Here $x = 3$ and $y = -2$, so $-y = 2$ and the image is $(2, 3)$. Check the distance: $3^2 + (-2)^2 = 13$ and $2^2 + 3^2 = 13$. The choice $(-2, -3)$ is the 90° clockwise image, because a clockwise turn sends $(x, y)$ to $(y, -x)$. The choice $(-3, 2)$ reflects through the origin in one coordinate only. The choice $(2, -3)$ swaps the coordinates without the sign change required by the rule."
+      "explanation": "A 90° counterclockwise turn about the origin sends $(x, y)$ to $(-y, x)$. Here $x = 3$ and $y = -2$, so $-y = 2$ and the image is $(2, 3)$. Check the distance: $3^2 + (-2)^2 = 13$ and $2^2 + 3^2 = 13$. The choice $(-2, -3)$ is the 90° clockwise image, because a clockwise turn sends $(x, y)$ to $(y, -x)$. The choice $(-3, 2)$ is the image after a reflection through the origin, which sends $(x, y)$ to $(-x, -y)$. The choice $(2, -3)$ reflects $(3, -2)$ across the line $y = -x$, which sends $(x, y)$ to $(-y, -x)$. Swapping the coordinates of $(3, -2)$ gives $(-2, 3)$, which is not a choice."
     },
     {
       "id": "q10",
@@ -775,7 +775,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Areas of similar figures scale by the square of the side ratio. The side ratio from larger to smaller is $\\frac{2}{5}$, so the area ratio is $\\left(\\frac{2}{5}\\right)^2 = \\frac{4}{25}$. The smaller area is $75 \\times \\frac{4}{25} = 12$. Scaling area by $\\frac{2}{5}$ would give $30$, which uses the length factor only once."
+      "explanation": "Areas of similar figures scale by the square of the side ratio. The side ratio from larger to smaller is $\\frac{2}{5}$, so the area ratio is $\\left(\\frac{2}{5}\\right)^2 = \\frac{4}{25}$. The smaller area is $75 \\times \\frac{4}{25} = 12$. Scaling area by $\\frac{2}{5}$ would give $30$, which uses the length factor only once. The choice $15$ divides $75$ by $5$. The choice $187.5$ scales by $\\frac{5}{2}$: $75 \\times \\frac{5}{2} = 187.5$."
     },
     {
       "id": "q12",

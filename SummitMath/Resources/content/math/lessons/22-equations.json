@@ -356,7 +356,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Subtract $3x$ from both sides: $4x - 4 = 12$. Add $4$: $4x = 16$. Divide by $4$: $x = 4$. Check the left side: $7 \\times 4 - 4 = 28 - 4 = 24$. Check the right side: $3 \\times 4 + 12 = 12 + 12 = 24$. Both sides equal $24$. The choice $x = 2$ comes from $4x = 8$ after adding $4$ to $4$ instead of to $12$. The choice $x = 8$ stops at $4x = 32$ after adding $12 + 4 + 16$ incorrectly, or from $16 \\div 2$."
+      "explanation": "Subtract $3x$ from both sides: $4x - 4 = 12$. Add $4$: $4x = 16$. Divide by $4$: $x = 4$. Check the left side: $7 \\times 4 - 4 = 28 - 4 = 24$. Check the right side: $3 \\times 4 + 12 = 12 + 12 = 24$. Both sides equal $24$. The choice $x = 2$ comes from $4x = 8$ after adding $4$ to $4$ instead of to $12$. The choice $x = 8$ divides $16$ by $2$ instead of by $4$. The choice $x = 1.6$ divides $16$ by $10$: $\\frac{16}{10} = 1.6$. The $10$ can come from adding the coefficients $7 + 3$."
     },
     {
       "id": "q10",
@@ -414,7 +414,7 @@
         }
       ],
       "answerId": "a",
-      "explanation": "Subtract $2x$ from both sides: $3x + 7 = 19$. Subtract $7$: $3x = 12$. Divide by $3$: $x = 4$. Check: $5 \\times 4 + 7 = 27$ and $2 \\times 4 + 19 = 27$. The choice $x = 3$ comes from $3x = 9$ after subtracting $7$ from $7$ instead of from $19$."
+      "explanation": "Subtract $2x$ from both sides: $3x + 7 = 19$. Subtract $7$: $3x = 12$. Divide by $3$: $x = 4$. Check: $5 \\times 4 + 7 = 27$ and $2 \\times 4 + 19 = 27$. The choice $x = 3$ matches $3x = 9$. After $3x + 7 = 19$, one way to get $3x = 9$ is $19 - 7 = 12$ and then $12 - 3 = 9$, subtracting the coefficient $3$ as well as the constant $7$."
     },
     {
       "id": "q12",

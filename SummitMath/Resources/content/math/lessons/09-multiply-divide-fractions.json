@@ -173,7 +173,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "The reciprocal of a nonzero number $\\frac{a}{b}$ is $\\frac{b}{a}$. So the reciprocal of $\\frac{7}{3}$ is $\\frac{3}{7}$. Check: $\\frac{7}{3} \\times \\frac{3}{7} = \\frac{21}{21} = 1$. Choice $a$ leaves the fraction unchanged. Choice $c$ takes the reciprocal of the numerator only. Choice $d$ takes the reciprocal of a related whole number."
+      "explanation": "The reciprocal of a nonzero number $\\frac{a}{b}$ is $\\frac{b}{a}$. So the reciprocal of $\\frac{7}{3}$ is $\\frac{3}{7}$. Check: $\\frac{7}{3} \\times \\frac{3}{7} = \\frac{21}{21} = 1$. Choice $a$ leaves the fraction unchanged. Choice $c$ takes the reciprocal of the numerator only. Choice $d$ keeps the numerator $7$ and drops the denominator."
     },
     {
       "id": "q3",
@@ -231,7 +231,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Multiply the numerators and multiply the denominators: $\\frac{2}{3} \\times \\frac{3}{4} = \\frac{6}{12}$. Simplify $\\frac{6}{12} = \\frac{1}{2}$. Adding numerators and denominators would give $\\frac{5}{7}$, which is not the product. The choice $\\frac{5}{12}$ adds the first numerator to the second denominator."
+      "explanation": "Multiply the numerators and multiply the denominators: $\\frac{2}{3} \\times \\frac{3}{4} = \\frac{6}{12}$. Simplify $\\frac{6}{12} = \\frac{1}{2}$. Adding numerators and denominators would give $\\frac{5}{7}$, which is not the product. The choice $\\frac{5}{12}$ adds the numerators and multiplies the denominators: $\\frac{2+3}{3 \\times 4} = \\frac{5}{12}$. The choice $\\frac{8}{9}$ divides instead of multiplying: $\\frac{2}{3} \\div \\frac{3}{4} = \\frac{2}{3} \\times \\frac{4}{3} = \\frac{8}{9}$."
     },
     {
       "id": "q4",
@@ -260,7 +260,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Multiply: $\\frac{3}{8} \\times \\frac{4}{9} = \\frac{12}{72}$. Factor $12 = 2 \\times 2 \\times 3$ and $72 = 2 \\times 2 \\times 2 \\times 3 \\times 3$. Cut two $2$s and one $3$. The top keeps $1$. The bottom keeps $2 \\times 3 = 6$. So the product is $\\frac{1}{6}$. You can also cancel first: cut a $3$ from $3$ and $9$, and cut a $4$ from $4$ and $8$, leaving $\\frac{1}{2} \\times \\frac{1}{3} = \\frac{1}{6}$. Choice $a$ repeats the first factor. Choice $c$ adds. Choice $d$ divides $\\frac{3}{8}$ by $\\frac{4}{9}$."
+      "explanation": "Multiply: $\\frac{3}{8} \\times \\frac{4}{9} = \\frac{12}{72}$. Factor $12 = 2 \\times 2 \\times 3$ and $72 = 2 \\times 2 \\times 2 \\times 3 \\times 3$. Cut two $2$s and one $3$. The top keeps $1$. The bottom keeps $2 \\times 3 = 6$. So the product is $\\frac{1}{6}$. You can also cancel first: cut a $3$ from $3$ and $9$, and cut a $4$ from $4$ and $8$, leaving $\\frac{1}{2} \\times \\frac{1}{3} = \\frac{1}{6}$. Choice $a$ repeats the first factor. Choice $c$ adds the numerators and adds the denominators: $\\frac{3 + 4}{8 + 9} = \\frac{7}{17}$. Choice $d$ divides $\\frac{3}{8}$ by $\\frac{4}{9}$: $\\frac{3}{8} \\times \\frac{9}{4} = \\frac{27}{32}$."
     },
     {
       "id": "q5",
@@ -285,11 +285,11 @@
         },
         {
           "id": "d",
-          "text": "$\\frac{6}{13}$"
+          "text": "$1$"
         }
       ],
       "answerId": "b",
-      "explanation": "Dividing by a fraction is multiplying by its reciprocal. The reciprocal of $\\frac{9}{8}$ is $\\frac{8}{9}$, so $\\frac{3}{4} \\div \\frac{9}{8} = \\frac{3}{4} \\times \\frac{8}{9} = \\frac{24}{36}$. Simplify: cut a $12$, or cut two $2$s and a $3$, to get $\\frac{2}{3}$. Check: $\\frac{2}{3} \\times \\frac{9}{8} = \\frac{18}{24} = \\frac{3}{4}$. Choice $a$ multiplies without taking the reciprocal. Choice $c$ takes the reciprocal of the first fraction. Choice $d$ adds."
+      "explanation": "Dividing by a fraction is multiplying by its reciprocal. The reciprocal of $\\frac{9}{8}$ is $\\frac{8}{9}$, so $\\frac{3}{4} \\div \\frac{9}{8} = \\frac{3}{4} \\times \\frac{8}{9} = \\frac{24}{36}$. Simplify: cut a $12$, or cut two $2$s and a $3$, to get $\\frac{2}{3}$. Check: $\\frac{2}{3} \\times \\frac{9}{8} = \\frac{18}{24} = \\frac{3}{4}$. Choice $a$ multiplies without taking the reciprocal: $\\frac{3}{4} \\times \\frac{9}{8} = \\frac{27}{32}$. Choice $c$ takes the reciprocal of the first fraction: $\\frac{4}{3} \\times \\frac{9}{8} = \\frac{36}{24} = \\frac{3}{2}$. Choice $d$ adds the numerators and adds the denominators: $\\frac{3+9}{4+8} = \\frac{12}{12} = 1$."
     },
     {
       "id": "q6",
@@ -318,7 +318,7 @@
         }
       ],
       "answerId": "c",
-      "explanation": "Taking $\\frac{3}{4}$ of a batch means multiply: $\\frac{2}{3} \\times \\frac{3}{4} = \\frac{6}{12} = \\frac{1}{2}$. Cancel first: the $3$ on the top and the $3$ on the bottom cut, leaving $\\frac{2}{1} \\times \\frac{1}{4} = \\frac{2}{4} = \\frac{1}{2}$. Choice $a$ adds. Choice $b$ divides $\\frac{2}{3}$ by $\\frac{3}{4}$. Choice $d$ repeats the fraction of a batch instead of the flour amount."
+      "explanation": "Taking $\\frac{3}{4}$ of a batch means multiply: $\\frac{2}{3} \\times \\frac{3}{4} = \\frac{6}{12} = \\frac{1}{2}$. Cancel first: the $3$ on the top and the $3$ on the bottom cut, leaving $\\frac{2}{1} \\times \\frac{1}{4} = \\frac{2}{4} = \\frac{1}{2}$. Choice $a$ adds the numerators and adds the denominators: $\\frac{2 + 3}{3 + 4} = \\frac{5}{7}$. Choice $b$ divides $\\frac{2}{3}$ by $\\frac{3}{4}$: $\\frac{2}{3} \\times \\frac{4}{3} = \\frac{8}{9}$. Choice $d$ repeats the fraction of a batch instead of the flour amount."
     },
     {
       "id": "q10",
@@ -347,7 +347,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Dividing by a fraction is multiplying by its reciprocal. The reciprocal of $\\frac{2}{3}$ is $\\frac{3}{2}$, so $\\frac{5}{6} \\div \\frac{2}{3} = \\frac{5}{6} \\times \\frac{3}{2} = \\frac{15}{12} = \\frac{5}{4}$. Multiplying by $\\frac{2}{3}$ instead of the reciprocal would give $\\frac{10}{18}$. The choice $\\frac{4}{5}$ swaps the quotient."
+      "explanation": "Dividing by a fraction is multiplying by its reciprocal. The reciprocal of $\\frac{2}{3}$ is $\\frac{3}{2}$, so $\\frac{5}{6} \\div \\frac{2}{3} = \\frac{5}{6} \\times \\frac{3}{2} = \\frac{15}{12} = \\frac{5}{4}$. Multiplying by $\\frac{2}{3}$ instead of the reciprocal would give $\\frac{10}{18}$. The choice $\\frac{4}{5}$ swaps the quotient. The choice $\\frac{7}{9}$ adds the numerators and adds the denominators: $\\frac{5 + 2}{6 + 3} = \\frac{7}{9}$."
     },
     {
       "id": "q7",
@@ -376,7 +376,7 @@
         }
       ],
       "answerId": "b",
-      "explanation": "Ask how many times $\\frac{1}{4}$ fits into $\\frac{5}{6}$: compute $\\frac{5}{6} \\div \\frac{1}{4}$. The reciprocal of $\\frac{1}{4}$ is $4$, so $\\frac{5}{6} \\times 4 = \\frac{20}{6} = \\frac{10}{3}$. That is $3$ full bottles with $\\frac{1}{3}$ of a bottle left in the sense of the improper fraction, or $3\\frac{1}{3}$ bottles. The question asks how many bottles can be filled, and the exact quotient is $\\frac{10}{3}$. Check: $\\frac{10}{3} \\times \\frac{1}{4} = \\frac{10}{12} = \\frac{5}{6}$. Choice $a$ multiplies. Choice $c$ takes the reciprocal of the quotient. Choice $d$ adds."
+      "explanation": "Ask how many times $\\frac{1}{4}$ fits into $\\frac{5}{6}$: compute $\\frac{5}{6} \\div \\frac{1}{4}$. The reciprocal of $\\frac{1}{4}$ is $4$, so $\\frac{5}{6} \\times 4 = \\frac{20}{6} = \\frac{10}{3}$. That is $3$ full bottles with $\\frac{1}{3}$ of a bottle left in the sense of the improper fraction, or $3\\frac{1}{3}$ bottles. The question asks how many bottles can be filled, and the exact quotient is $\\frac{10}{3}$. Check: $\\frac{10}{3} \\times \\frac{1}{4} = \\frac{10}{12} = \\frac{5}{6}$. Choice $a$ multiplies. Choice $c$ takes the reciprocal of the quotient. Choice $d$ ($\\frac{7}{12}$) subtracts: $\\frac{5}{6} - \\frac{1}{4} = \\frac{7}{12}$. Adding gives $\\frac{5}{6} + \\frac{1}{4} = \\frac{13}{12}$."
     },
     {
       "id": "q8",

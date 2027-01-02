@@ -274,7 +274,7 @@
         { "id": "d", "text": "$60\\%$" }
       ],
       "answerId": "c",
-      "explanation": "The change is $60 - 50 = 10$. A percent increase uses the original amount as the denominator: $\\frac{10}{50} = \\frac{1}{5} = 20\\%$. Using the new amount as the denominator would give $\\frac{10}{60}$, which is not the percent increase from the original amount."
+      "explanation": "The change is $60 - 50 = 10$. A percent increase uses the original amount as the denominator: $\\frac{10}{50} = \\frac{1}{5} = 20\\%$. The choice $10\\%$ copies the change and forgets to divide by the original amount. Using the new amount as the denominator gives $\\frac{10}{60} = \\frac{1}{6} = 16\\frac{2}{3}\\%$, which is choice $b$. The choice $60\\%$ copies the new price."
     },
     {
       "id": "q10",
@@ -304,7 +304,7 @@
         { "id": "d", "text": "$\\$132.00$" }
       ],
       "answerId": "b",
-      "explanation": "The discount is $25\\%$ of $120$: $\\frac{1}{4}$ of $120$ is $30$. The sale price is $120 - 30 = 90$. Tax is $10\\%$ of the sale price: $0.10 \\times 90 = 9$. The total is $90 + 9 = 99$. Charging tax on the original $\\$120$ would be wrong, because tax is charged on the sale price."
+      "explanation": "The discount is $25\\%$ of $120$: $\\frac{1}{4}$ of $120$ is $30$. The sale price is $120 - 30 = 90$. Tax is $10\\%$ of the sale price: $0.10 \\times 90 = 9$. The total is $90 + 9 = 99$. The choice $\\$90.00$ stops before tax. The choice $\\$102.00$ charges tax on the original price and adds it to the sale price: $0.10 \\times 120 = 12$, then $90 + 12 = 102$. The choice $\\$132.00$ adds that same tax to the original price: $120 + 12 = 132$."
     },
     {
       "id": "q8",
@@ -334,7 +334,7 @@
         { "id": "d", "text": "$\\$84.00$" }
       ],
       "answerId": "b",
-      "explanation": "The discount is $20\\%$ of $80$: $0.20 \\times 80 = 16$. The sale price is $80 - 16 = 64$. Tax is $5\\%$ of the sale price: $0.05 \\times 64 = 3.20$. The total is $64 + 3.20 = 67.20$. The choice $\\$64$ stops before tax. Charging tax on the original $\\$80$ would be a different, incorrect total."
+      "explanation": "The discount is $20\\%$ of $80$: $0.20 \\times 80 = 16$. The sale price is $80 - 16 = 64$. Tax is $5\\%$ of the sale price: $0.05 \\times 64 = 3.20$. The total is $64 + 3.20 = 67.20$. The choice $\\$64$ stops before tax. The choice $\\$68.00$ charges tax on the original price and adds it to the sale price: $0.05 \\times 80 = 4$, then $64 + 4 = 68$. The choice $\\$84.00$ adds that same tax to the original price: $80 + 4 = 84$."
     },
     {
       "id": "q12",
