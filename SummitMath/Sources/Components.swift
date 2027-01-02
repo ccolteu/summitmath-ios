@@ -118,11 +118,7 @@ func gradeChipLabel(_ grades: [Int]) -> String? {
     let sorted = Array(Set(grades)).sorted()
     if sorted.isEmpty { return nil }
     if sorted.count == 1 { return "Grade \(sorted[0])" }
-    let consecutive = sorted.last! - sorted.first! + 1 == sorted.count
-    if consecutive {
-        return "Grades \(sorted.first!)–\(sorted.last!)"
-    }
-    return "Grades " + sorted.map(String.init).joined(separator: ", ")
+    return "Grades \(sorted.first!)–\(sorted.last!)"
 }
 
 struct GradeChip: View {

@@ -173,6 +173,7 @@ private struct PracticeTab: View {
     @State private var startedComplete = false
     @State private var previousScore: SetScore?
     @State private var celebrate = false
+    @State private var celebrateToken = 0
 
     var body: some View {
         let allExercises = lesson.exercises.sorted { difficultyRank($0.difficulty) < difficultyRank($1.difficulty) }
@@ -217,6 +218,8 @@ private struct PracticeTab: View {
                         firstWrongId = nil
                         score = 0
                         finished = false
+                        celebrate = false
+                        celebrateToken += 1
                     }
                 }
                 if let nextId {
@@ -303,7 +306,14 @@ private struct PracticeTab: View {
             .onChange(of: answeredCorrect) { value in
                 if value {
                     celebrate = true
-                    DispatchQueue.main.asyncAfter(deadline: .now() + 1.4) { celebrate = false }
+                    celebrateToken += 1
+                    let token = celebrateToken
+                    DispatchQueue.main.asyncAfter(deadline: .now() + 1.4) {
+                        if celebrateToken == token { celebrate = false }
+                    }
+                } else {
+                    celebrate = false
+                    celebrateToken += 1
                 }
             }
         }
@@ -345,6 +355,8 @@ private struct PracticeTab: View {
             checked = false
             attempts = 0
             firstWrongId = nil
+            celebrate = false
+            celebrateToken += 1
         }
     }
 }
