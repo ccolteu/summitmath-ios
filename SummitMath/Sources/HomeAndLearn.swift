@@ -325,10 +325,12 @@ struct AboutScreen: View {
             ScreenBar(title: "About", onBack: onBack)
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
-                    Text("Summit Math")
-                        .font(.system(size: 30, weight: .bold))
-                        .foregroundColor(Palette.ink)
-                    ForEach(Array(about.intro.enumerated()), id: \.offset) { _, paragraph in
+                    if let headline = about.intro.first {
+                        Text(headline)
+                            .font(.system(size: 24, weight: .bold))
+                            .foregroundColor(Palette.ink)
+                    }
+                    ForEach(Array(about.intro.dropFirst().enumerated()), id: \.offset) { _, paragraph in
                         Text(paragraph)
                             .font(.system(size: 16))
                             .foregroundColor(Palette.ink)
